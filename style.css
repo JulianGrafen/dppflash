@@ -1813,6 +1813,14 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-height:none;
   max-width:min(140px,22vw);
 }
+.hero-trust-press .press-mention--grokypedia img{
+  height:clamp(40px,4.2vw,56px);
+  width:auto;
+  max-height:none;
+  max-width:min(160px,24vw);
+  object-fit:contain;
+  filter:brightness(0) invert(1);
+}
 .hero-trust-press .press-mention--cbherald img{
   max-height:clamp(72px,8vw,92px);
   max-width:clamp(72px,8vw,92px);
@@ -3569,8 +3577,8 @@ a.badge:focus-visible{
   color:#fff;
   line-height:1.1;
 }
-.press-mention--grokypedia .press-mention__wordmark{
-  font-family:Inter,system-ui,sans-serif;
+.press-mention--grokypedia img{
+  object-fit:contain;
 }
 .press-mention--banner.press-mention--twelve img{
   max-height:40px;
