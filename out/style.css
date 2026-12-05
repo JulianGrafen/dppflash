@@ -1847,12 +1847,18 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-height:92px;
   max-width:92px;
 }
+.hero-trust-press .press-mention--1live{
+  line-height:0;
+}
 .hero-trust-press .press-mention--1live img{
+  display:block;
   height:clamp(44px,5vw,68px);
   width:auto;
   max-height:none;
   max-width:min(220px,34vw);
+  margin:0;
   object-fit:contain;
+  object-position:center center;
 }
 .hero-trust-press .press-mention--ksta img{
   height:clamp(28px,3vw,40px);
@@ -1861,10 +1867,10 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-width:min(140px,22vw);
 }
 .hero-trust-press .press-mention--grokypedia img{
-  height:clamp(40px,4.2vw,56px);
+  height:clamp(52px,5.5vw,72px);
   width:auto;
   max-height:none;
-  max-width:min(160px,24vw);
+  max-width:min(200px,30vw);
   object-fit:contain;
   filter:brightness(0) invert(1);
 }
@@ -1893,12 +1899,18 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   border-radius:50%;
   object-fit:cover;
 }
+.press-mention--1live{
+  line-height:0;
+}
 .press-mention--1live img{
+  display:block;
   height:clamp(36px,4.2vw,56px);
   width:auto;
   max-height:none;
   max-width:min(200px,42vw);
+  margin:0;
   object-fit:contain;
+  object-position:center center;
 }
 .press-mention--ksta img{
   height:clamp(22px,2.8vw,32px);
@@ -1950,6 +1962,10 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   .hero-trust-press .press-mention--1live img{
     height:clamp(56px,6vw,88px);
     max-width:min(280px,100%);
+  }
+  .hero-trust-press .press-mention--grokypedia img{
+    height:clamp(72px,8vw,112px);
+    max-width:min(260px,100%);
   }
   .hero-trust-press .press-mention--ksta img{
     height:clamp(32px,3.2vw,44px);
@@ -3687,6 +3703,16 @@ html:lang(fr) .benefits-intro{
     font-size:clamp(1.85rem,8.5vw,2.75rem);
   }
 }
+@media (min-width:900px) and (max-width:1199px){
+  html:lang(en) .hero-profile-card-mount,
+  html:lang(fr) .hero-profile-card-mount{
+    width:min(300px,100%);
+  }
+  html:lang(en) .hero-pass-profile-card .profile-card,
+  html:lang(fr) .hero-pass-profile-card .profile-card{
+    width:min(300px,100%);
+  }
+}
 .site-footer__bar{
   display:flex;
   flex-wrap:wrap;
@@ -3846,20 +3872,25 @@ html:lang(fr) .benefits-intro{
     display:grid;
     grid-template-columns:minmax(0,1fr) minmax(260px,min(340px,34vw));
     gap:clamp(28px,3.5vw,40px) clamp(32px,4vw,72px);
-    align-items:center;
+    align-items:start;
   }
   .hero-copy{
     grid-column:1;
     grid-row:1;
     min-width:0;
     max-width:none;
+    position:relative;
+    z-index:2;
   }
   .hero-card{
     grid-column:2;
     grid-row:1;
     width:100%;
+    min-width:0;
     justify-self:stretch;
     padding:clamp(36px,4vw,52px);
+    position:relative;
+    z-index:1;
   }
   .hero-card--profile{
     padding:0;
@@ -3877,8 +3908,21 @@ html:lang(fr) .benefits-intro{
     text-wrap:wrap;
   }
   .hero-title__line{
-    white-space:nowrap;
+    white-space:normal;
     max-width:100%;
+    text-wrap:balance;
+  }
+  html:lang(de) .hero-title__line{
+    white-space:nowrap;
+  }
+  html:lang(en) .hero-inner,
+  html:lang(fr) .hero-inner{
+    grid-template-columns:minmax(0,1.08fr) minmax(240px,min(300px,31vw));
+    column-gap:clamp(28px,3.5vw,56px);
+  }
+  html:lang(en) .hero-title,
+  html:lang(fr) .hero-title{
+    font-size:clamp(1.95rem,1.75vw + 1rem,3.35rem);
   }
   .hero .subtitle{font-size:clamp(1.1rem,1.4vw,1.35rem)}
   .hero-card-title{font-size:clamp(1.4rem,2vw,1.85rem)}
