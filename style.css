@@ -1847,10 +1847,6 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-height:92px;
   max-width:92px;
 }
-.hero-trust-press .press-mention--1live{
-  background:#fff;
-  padding:14px 18px;
-}
 .hero-trust-press .press-mention--1live img{
   height:clamp(28px,3vw,40px);
   width:auto;
@@ -1896,10 +1892,6 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-width:68px;
   border-radius:50%;
   object-fit:cover;
-}
-.press-mention--1live{
-  background:#fff;
-  padding:12px 16px;
 }
 .press-mention--1live img{
   height:clamp(24px,2.8vw,36px);
