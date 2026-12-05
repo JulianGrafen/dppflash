@@ -1848,10 +1848,10 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   max-width:92px;
 }
 .hero-trust-press .press-mention--1live img{
-  height:clamp(28px,3vw,40px);
+  height:clamp(44px,5vw,68px);
   width:auto;
   max-height:none;
-  max-width:min(110px,20vw);
+  max-width:min(220px,34vw);
   object-fit:contain;
 }
 .hero-trust-press .press-mention--ksta img{
@@ -1894,10 +1894,10 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
   object-fit:cover;
 }
 .press-mention--1live img{
-  height:clamp(24px,2.8vw,36px);
+  height:clamp(36px,4.2vw,56px);
   width:auto;
   max-height:none;
-  max-width:min(100px,28vw);
+  max-width:min(200px,42vw);
   object-fit:contain;
 }
 .press-mention--ksta img{
@@ -1948,8 +1948,8 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
     max-width:clamp(88px,9vw,118px);
   }
   .hero-trust-press .press-mention--1live img{
-    height:clamp(32px,3.2vw,44px);
-    max-width:min(130px,100%);
+    height:clamp(56px,6vw,88px);
+    max-width:min(280px,100%);
   }
   .hero-trust-press .press-mention--ksta img{
     height:clamp(32px,3.2vw,44px);
