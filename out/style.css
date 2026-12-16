@@ -3371,6 +3371,90 @@ a.badge:focus-visible{
 }
 
 
+.partner-carousel{
+  position:relative;
+  z-index:2;
+  padding-block:clamp(28px,4vw,44px) clamp(20px,3vw,32px);
+  border-top:1px solid rgba(255,255,255,0.08);
+}
+.partner-carousel__inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(14px,2.5vw,22px);
+  text-align:center;
+  max-width:var(--max-w-wide);
+  margin-inline:auto;
+}
+.partner-carousel__label{
+  margin:0;
+  color:var(--muted);
+  font-size:.85rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.partner-carousel__marquee{
+  width:100%;
+  max-width:min(100%,1100px);
+}
+.partner-carousel__strip{
+  gap:clamp(14px,2.2vw,20px);
+}
+.partner-carousel__marquee .benefits-marquee__track{
+  gap:clamp(14px,2.2vw,20px);
+}
+.partner-carousel__affiliate{
+  margin:0;
+  font-size:.92rem;
+  font-weight:600;
+  color:var(--muted);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+.partner-carousel__affiliate a{
+  color:var(--accent-b);
+  text-decoration:none;
+}
+.partner-carousel__affiliate a:hover{text-decoration:underline}
+.partner-carousel__affiliate-sep{opacity:.45}
+.press-mention--fazier img,
+.press-mention--startupbase img,
+.press-mention--launchnest img,
+.press-mention--nicklaunches img{
+  width:auto;
+  max-height:46px;
+  height:auto;
+  display:block;
+  object-fit:contain;
+}
+.press-mention--nicklaunches img{max-height:52px;max-width:min(244px,42vw)}
+.press-mention--fazier img{max-width:min(250px,40vw)}
+.press-mention--startupbase img{max-height:55px}
+.press-mention--larajohanna{
+  background:#fff;
+  border-color:rgba(255,255,255,0.14);
+}
+.press-mention--larajohanna:hover{background:#fff}
+.press-mention--larajohanna img{
+  max-height:38px;
+  width:auto;
+  max-width:min(220px,40vw);
+}
+.press-mention--kutting{
+  background:#fff;
+  border-color:rgba(255,255,255,0.14);
+}
+.press-mention--kutting:hover{background:#fff}
+.press-mention--kutting img{
+  max-height:52px;
+  width:auto;
+  max-width:min(56px,12vw);
+}
+
 .mentioned-banner{
   position:relative;
   z-index:2;
