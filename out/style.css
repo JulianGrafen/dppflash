@@ -3371,22 +3371,51 @@ a.badge:focus-visible{
 }
 
 
-.partner-carousel{
+.partners{
   position:relative;
   z-index:2;
-  padding-block:clamp(28px,4vw,44px) clamp(20px,3vw,32px);
+  padding-block:clamp(36px,5vw,56px) clamp(28px,4vw,40px);
   border-top:1px solid rgba(255,255,255,0.08);
 }
-.partner-carousel__inner{
+.partners__inner{
   display:flex;
   flex-direction:column;
-  align-items:center;
-  gap:clamp(14px,2.5vw,22px);
-  text-align:center;
+  align-items:stretch;
+  gap:clamp(28px,4vw,40px);
   max-width:var(--max-w-wide);
   margin-inline:auto;
 }
-.partner-carousel__label{
+.partners__header{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  text-align:center;
+  max-width:52ch;
+  margin-inline:auto;
+}
+.partners__title{
+  font-size:clamp(2rem,5vw,3.2rem);
+  font-weight:900;
+  line-height:1.08;
+  margin:0;
+  color:var(--text);
+  text-wrap:balance;
+}
+.partners__intro{
+  margin:0;
+  color:var(--muted);
+  font-weight:500;
+  line-height:1.65;
+  font-size:clamp(1rem,1.2vw,1.05rem);
+}
+.partners__block{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(12px,2vw,18px);
+  text-align:center;
+}
+.partners__group-label{
   margin:0;
   color:var(--muted);
   font-size:.85rem;
@@ -3394,67 +3423,86 @@ a.badge:focus-visible{
   letter-spacing:.08em;
   text-transform:uppercase;
 }
-.partner-carousel__marquee{
-  width:100%;
-  max-width:min(100%,1100px);
-}
-.partner-carousel__strip{
-  gap:clamp(14px,2.2vw,20px);
-}
-.partner-carousel__marquee .benefits-marquee__track{
-  gap:clamp(14px,2.2vw,20px);
-}
-.partner-carousel__affiliate{
+.partners__grid{
+  list-style:none;
   margin:0;
-  font-size:.92rem;
-  font-weight:600;
-  color:var(--muted);
+  padding:0;
+  width:100%;
+  display:grid;
+  gap:clamp(8px,1.5vw,14px);
+  align-items:stretch;
+}
+.partners__grid--collab{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  max-width:min(100%,440px);
+  margin-inline:auto;
+}
+.partners__grid--directories{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  max-width:min(100%,920px);
+  margin-inline:auto;
+}
+@media (min-width:640px){
+  .partners__grid--directories{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:1024px){
+  .partners__grid--directories{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 16px}
+}
+.partners__item{margin:0;min-width:0}
+.partners__logo{
   display:flex;
-  flex-wrap:wrap;
   align-items:center;
   justify-content:center;
-  gap:10px;
+  min-height:64px;
+  height:100%;
+  padding:14px clamp(12px,2vw,20px);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:10px;
+  background:rgba(255,255,255,0.02);
+  text-decoration:none;
+  transition:border-color .2s ease,background .2s ease;
 }
-.partner-carousel__affiliate a{
+.partners__logo:hover{
+  border-color:rgba(255,255,255,0.2);
+  background:rgba(255,255,255,0.04);
+}
+.partners__logo:focus-visible{
+  outline:2px solid var(--accent-a);
+  outline-offset:2px;
+}
+.partners__logo img{
+  display:block;
+  width:auto;
+  height:auto;
+  max-height:28px;
+  max-width:min(120px,78%);
+  object-fit:contain;
+  object-position:center;
+  filter:brightness(0) invert(1);
+  opacity:.78;
+  transition:opacity .2s ease;
+}
+.partners__logo:hover img{opacity:1}
+.partners__logo--wide img{max-width:min(148px,92%)}
+.partners__logo--mark img{
+  max-height:36px;
+  max-width:min(40px,70%);
+}
+.partners__logo--square img{
+  max-height:32px;
+  max-width:32px;
+}
+.partners__program{
+  margin:0;
+  text-align:center;
+  font-size:.95rem;
+  font-weight:600;
+}
+.partners__program a{
   color:var(--accent-b);
   text-decoration:none;
 }
-.partner-carousel__affiliate a:hover{text-decoration:underline}
-.partner-carousel__affiliate-sep{opacity:.45}
-.press-mention--fazier img,
-.press-mention--startupbase img,
-.press-mention--launchnest img,
-.press-mention--nicklaunches img{
-  width:auto;
-  max-height:46px;
-  height:auto;
-  display:block;
-  object-fit:contain;
-}
-.press-mention--nicklaunches img{max-height:52px;max-width:min(244px,42vw)}
-.press-mention--fazier img{max-width:min(250px,40vw)}
-.press-mention--startupbase img{max-height:55px}
-.press-mention--larajohanna{
-  background:#fff;
-  border-color:rgba(255,255,255,0.14);
-}
-.press-mention--larajohanna:hover{background:#fff}
-.press-mention--larajohanna img{
-  max-height:38px;
-  width:auto;
-  max-width:min(220px,40vw);
-}
-.press-mention--kutting{
-  background:#fff;
-  border-color:rgba(255,255,255,0.14);
-}
-.press-mention--kutting:hover{background:#fff}
-.press-mention--kutting img{
-  max-height:52px;
-  width:auto;
-  max-width:min(56px,12vw);
-}
-
+.partners__program a:hover{text-decoration:underline}
 .mentioned-banner{
   position:relative;
   z-index:2;

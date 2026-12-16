@@ -321,6 +321,12 @@ const EN = {
   'industryRollout.tyres.status': 'Regulation in preparation',
   'industryRollout.tyres.img': 'Tyres',
 
+  'partners.title': 'Partners',
+  'partners.intro':
+    'Brands, agencies, and studios we work with to grow DPP-Flash.',
+  'partners.collab.title': 'Our partners',
+  'partners.programCta': 'Affiliate partner program',
+
   'contact.title': 'Free pilot phase: Digital Product Passport for SMBs',
   'contact.intro':
     'Interested in DPP-Flash? Send us a short message, we will get back to you soon for a no-obligation call.',

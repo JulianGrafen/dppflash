@@ -300,6 +300,12 @@ export const FR = {
   'industryRollout.tyres.status': 'Réglementation en préparation',
   'industryRollout.tyres.img': 'Pneumatiques',
 
+  'partners.title': 'Partenaires',
+  'partners.intro':
+    'Marques, agences et studios avec lesquels nous faisons évoluer DPP-Flash.',
+  'partners.collab.title': 'Nos partenaires',
+  'partners.programCta': 'Programme partenaires (affiliation)',
+
   'contact.title': 'Phase pilote gratuite : passeport produit numérique pour PME',
   'contact.intro':
     'Intéressé par DPP-Flash ? Envoyez-nous un court message — nous vous recontactons rapidement pour un échange sans engagement.',
