@@ -55,7 +55,7 @@ export function PassHero({
             aria-label="DPP-Flash"
           >
             <Image
-              src="/assets/logo-dpp-flash.png"
+              src="/assets/logo-dpp-flash.png?v=9"
               alt=""
               width={120}
               height={36}
