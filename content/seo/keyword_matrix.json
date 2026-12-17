@@ -2693,7 +2693,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 118,
@@ -2716,7 +2716,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 119,
@@ -2739,7 +2739,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Haftung & Bußgelder vermeiden",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 120,
@@ -2762,7 +2762,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "QR-Code Kennzeichnung auf Verpackung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 121,
@@ -2785,7 +2785,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 122,
@@ -2808,7 +2808,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Software-Vergleich",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 123,
@@ -2831,7 +2831,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Lieferantendaten einsammeln",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 124,
@@ -2854,7 +2854,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "CO2-Fußabdruck dokumentieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 125,
@@ -2877,7 +2877,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 126,
@@ -2900,7 +2900,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Datenträger QR-Code vs. NFC",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 127,
