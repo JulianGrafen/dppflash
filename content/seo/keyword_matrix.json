@@ -2463,7 +2463,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 108,
@@ -2486,7 +2486,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 109,
@@ -2509,7 +2509,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 110,
@@ -2532,7 +2532,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Haftung & Bußgelder vermeiden",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 111,
@@ -2555,7 +2555,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "QR-Code Kennzeichnung auf Verpackung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 112,
@@ -2578,7 +2578,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Fristen und Zeitplan",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 113,
@@ -2601,7 +2601,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Kosten und Aufwand",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 114,
@@ -2624,7 +2624,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Excel-Vorlage und Datenstruktur",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 115,
@@ -2647,7 +2647,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 116,
@@ -2670,7 +2670,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 117,
@@ -2693,7 +2693,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 118,
@@ -2716,7 +2716,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 119,
@@ -2739,7 +2739,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "Haftung & Bußgelder vermeiden",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 120,
@@ -2762,7 +2762,7 @@
       "dim_b_produkt": "Stapler- und Traktionsbatterien",
       "dim_c_problem": "QR-Code Kennzeichnung auf Verpackung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 121,
@@ -2785,7 +2785,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 122,
@@ -2808,7 +2808,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Software-Vergleich",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 123,
@@ -2831,7 +2831,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Lieferantendaten einsammeln",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 124,
@@ -2854,7 +2854,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "CO2-Fußabdruck dokumentieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 125,
@@ -2877,7 +2877,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 126,
@@ -2900,7 +2900,7 @@
       "dim_b_produkt": "Fahrzeugbatterien (EV)",
       "dim_c_problem": "Datenträger QR-Code vs. NFC",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 127,
@@ -2923,7 +2923,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 128,
@@ -2946,7 +2946,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 129,
@@ -2969,7 +2969,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 130,
@@ -2992,7 +2992,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 131,
@@ -3015,7 +3015,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Haftung & Bußgelder vermeiden",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 132,
@@ -3038,7 +3038,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "QR-Code Kennzeichnung auf Verpackung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 133,
@@ -3061,7 +3061,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 134,
@@ -3084,7 +3084,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Fristen und Zeitplan",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 135,
@@ -3107,7 +3107,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Kosten und Aufwand",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 136,
@@ -3130,7 +3130,7 @@
       "dim_b_produkt": "Spielzeug",
       "dim_c_problem": "Zollabfertigung & Marktüberwachung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 137,
@@ -3153,7 +3153,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 138,
@@ -3176,7 +3176,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 139,
@@ -3199,7 +3199,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 140,
@@ -3222,7 +3222,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Haftung & Bußgelder vermeiden",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 141,
@@ -3245,7 +3245,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "QR-Code Kennzeichnung auf Verpackung",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 142,
@@ -3268,7 +3268,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 143,
@@ -3291,7 +3291,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Fristen und Zeitplan",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 144,
@@ -3314,7 +3314,7 @@
       "dim_b_produkt": "Waschmittel und Detergenzien",
       "dim_c_problem": "Lieferantendaten einsammeln",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 145,
@@ -3337,7 +3337,7 @@
       "dim_b_produkt": "Eisen und Stahl",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 146,
@@ -3360,7 +3360,7 @@
       "dim_b_produkt": "Eisen und Stahl",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 147,
