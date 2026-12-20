@@ -13,10 +13,29 @@ const nextConfig = {
       { source: '/experience', destination: '/experience.html', permanent: false },
     ];
   },
+  // Nur `next dev`: statische Marketing-Unterseiten (Ordner mit index.html aus public/) erreichbar machen.
+  // Auf GitHub Pages liefert der Host index.html selbst aus; im Static Export werden Rewrites nicht genutzt.
+  ...(staticExport
+    ? {}
+    : {
+        async rewrites() {
+          return {
+            // KI-FAQ: Worker erlaubt per CORS nur dppflash.de; lokal deshalb serverseitig durchreichen.
+            beforeFiles: [{ source: '/api/faq-chat', destination: 'https://dppflash-faq-chat.kontakt-e16.workers.dev' }],
+            fallback: [
+              { source: '/:section(blog|pricing|ueber-uns|karriere|plattform)', destination: '/:section/index.html' },
+              {
+                source: '/:section(blog|pricing|ueber-uns|karriere|plattform)/:rest*',
+                destination: '/:section/:rest*/index.html',
+              },
+            ],
+          };
+        },
+      }),
   ...(staticExport ? { output: 'export', trailingSlash: true } : {}),
   outputFileTracingRoot: path.join(__dirname),
   typescript: {
-    // Legacy Supabase repos — sample DPP route builds independently
+    // Legacy Supabase repos, sample DPP route builds independently
     ignoreBuildErrors: true,
   },
   images: {

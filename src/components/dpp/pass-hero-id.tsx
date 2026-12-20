@@ -55,7 +55,7 @@ export function PassHeroId({ passUuid }: { passUuid: string }) {
       <span className="shrink-0 text-[0.6rem] font-bold uppercase tracking-wide text-white/75">
         ID
       </span>
-      <span className="min-w-0 flex-1 truncate font-mono text-[0.65rem] leading-none text-white/95 select-all sm:text-xs">
+      <span className="min-w-0 flex-1 truncate tabular-nums text-[0.65rem] leading-none text-white/95 select-all sm:text-xs">
         {passUuid}
       </span>
       <span
