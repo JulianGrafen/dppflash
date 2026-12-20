@@ -5,6 +5,7 @@ import { FOCUS_RING, ROUTES } from '../tokens';
 const LANGUAGES: { locale: Locale; short: string; name: string }[] = [
   { locale: 'de', short: 'DE', name: 'Deutsch' },
   { locale: 'en', short: 'EN', name: 'English' },
+  { locale: 'fr', short: 'FR', name: 'Français' },
 ];
 
 interface LanguageSwitchProps {

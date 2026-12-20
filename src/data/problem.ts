@@ -54,6 +54,23 @@ export const PROBLEM_CARDS: Record<Locale, ProblemSectionContent['cards']> = {
       text: 'Requesting missing values from upstream suppliers, chasing them and assigning them to the right item in an auditable way quickly overwhelms spreadsheets and unstructured folders.',
     },
   ],
+  fr: [
+    {
+      category: 'Risque commercial & distribution',
+      title: 'Accès au marché & commandes menacés',
+      text: 'Sans passeport QR vérifiable à l’échéance, les clients professionnels peuvent suspendre leurs commandes, les places de marché déréférencer les produits et la surveillance du marché intervenir.',
+    },
+    {
+      category: 'Quotidien des achats',
+      title: 'Des PDF dispersés au lieu de données de référence propres',
+      text: 'Les données obligatoires sur la capacité, la chimie, l’empreinte carbone et les rapports d’essai se trouvent dans des fiches techniques, des FDS et des e-mails fournisseurs – la ressaisie manuelle mobilise des semaines.',
+    },
+    {
+      category: 'Maillon fournisseur',
+      title: 'Allers-retours d’e-mails pour les preuves manquantes',
+      text: 'Réclamer les valeurs manquantes aux fournisseurs, les relancer et les rattacher de façon vérifiable au bon article dépasse vite les tableurs et les dossiers non structurés.',
+    },
+  ],
 };
 
 export const PROBLEM_SECTION: Record<Locale, ProblemSectionContent> = {
@@ -73,5 +90,13 @@ export const PROBLEM_SECTION: Record<Locale, ProblemSectionContent> = {
       'From 18 February 2027, the digital product passport becomes mandatory for newly placed LMT, EV and industrial batteries over 2 kWh. In practice, implementation rarely fails for lack of will – it fails in day-to-day document and supplier work.',
     cards: PROBLEM_CARDS.en,
     transition: 'This is exactly the gap DPP-Flash closes – without having to start an ERP project first.',
+  },
+  fr: {
+    label: 'Contexte',
+    title: 'Pas de passeport batterie, pas d’accès au marché – et les données sont rarement dans l’ERP.',
+    intro:
+      'À partir du 18 février 2027, le passeport numérique devient obligatoire pour les batteries LMT, VE et industrielles de plus de 2 kWh nouvellement mises sur le marché. En pratique, la mise en œuvre échoue rarement par manque de volonté – elle bute sur le quotidien des documents et des fournisseurs.',
+    cards: PROBLEM_CARDS.fr,
+    transition: 'C’est exactement la lacune que comble DPP-Flash – sans devoir lancer d’abord un projet ERP.',
   },
 };

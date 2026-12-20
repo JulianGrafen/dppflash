@@ -8,6 +8,7 @@ import { CONTAINER, FOCUS_RING, NUMERIC, ROUTES } from '../tokens';
 const LANGUAGES: { locale: Locale; short: string; name: string }[] = [
   { locale: 'de', short: 'DE', name: 'Deutsch' },
   { locale: 'en', short: 'EN', name: 'English' },
+  { locale: 'fr', short: 'FR', name: 'Français' },
 ];
 
 const UTILITY_LINK = cn('rounded-ctl text-ink-muted transition-colors hover:text-ink', FOCUS_RING);

@@ -35,4 +35,13 @@ export const PROOF_POINTS: Record<Locale, ProofPointStripContent> = {
       { value: '100 %', label: 'Open data export (JSON-LD / CSV)' },
     ],
   },
+  fr: {
+    label: 'Chiffres clés',
+    items: [
+      { value: '31+', label: 'Champs obligatoires de l’annexe XIII couverts' },
+      { value: '18.02.2027', label: 'Échéance du règlement européen sur les batteries' },
+      { value: '3', label: 'Niveaux d’accès : public, intérêt légitime (par ex. recycleurs), autorités' },
+      { value: '100 %', label: 'Export ouvert des données (JSON-LD / CSV)' },
+    ],
+  },
 };

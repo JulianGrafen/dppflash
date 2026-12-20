@@ -6,6 +6,7 @@ import { CONTAINER, FOCUS_RING, LABEL } from '../tokens';
 const COPY = {
   de: { label: 'Partner und Verzeichnisse', partners: 'Partner', listed: 'Eingetragen in' },
   en: { label: 'Partners and directories', partners: 'Partners', listed: 'Listed on' },
+  fr: { label: 'Partenaires et annuaires', partners: 'Partenaires', listed: 'Référencé sur' },
 } satisfies Record<Locale, unknown>;
 
 const LOGO_LINK = cn(

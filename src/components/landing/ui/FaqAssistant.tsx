@@ -45,6 +45,17 @@ const COPY = {
     disclaimer: 'Based on public website content. Not legal advice.',
     suggestions: ['What is a digital product passport?', 'How does AI extraction work?'],
   },
+  fr: {
+    title: 'Interrogez l’assistant DPP-Flash',
+    intro: 'Réponses sur DPP-Flash, l’ESPR, les tarifs et le déroulement.',
+    placeholder: 'Votre question …',
+    send: 'Envoyer la question',
+    thinking: 'Un instant …',
+    error: `Erreur technique. Veuillez réessayer plus tard ou écrire à ${CONTACT}.`,
+    rateLimit: `Trop de demandes. Veuillez réessayer plus tard ou écrire à ${CONTACT}.`,
+    disclaimer: 'Basé sur le contenu public du site. Ne constitue pas un conseil juridique.',
+    suggestions: ['Qu’est-ce qu’un passeport numérique de produit ?', 'Comment fonctionne l’extraction IA ?'],
+  },
 } satisfies Record<Locale, unknown>;
 
 interface Exchange {

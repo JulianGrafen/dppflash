@@ -83,4 +83,37 @@ export const ROLE_TABS: Record<Locale, RoleTabsContent> = {
       },
     ],
   },
+  fr: {
+    label: 'Bénéfices par rôle',
+    title: 'Ce que la plateforme prend en charge pour vos décideurs.',
+    tabs: [
+      {
+        id: 'procurement',
+        label: 'Achats',
+        points: [
+          'Aucune saisie manuelle : téléversez fiches techniques et certificats, vérifiez immédiatement les champs obligatoires structurés.',
+          'Demandes ciblées : ne réclamez aux fournisseurs que les valeurs réellement manquantes, via un lien – sans compte, sans chaînes d’e-mails.',
+          'Toujours en mesure de répondre : chaque valeur reste liée au PDF d’origine et au numéro de page – plus de recherches dans la messagerie quand un client ou une autorité pose une question.',
+        ],
+      },
+      {
+        id: 'quality',
+        label: 'Qualité & conformité',
+        points: [
+          'Chaque valeur justifiée par son document source et sa page PDF – répondez à la surveillance du marché sans nouvelles recherches.',
+          'Journal de validation avec personne et horodatage pour chaque décision, entièrement traçable.',
+          'Les champs obligatoires ouverts restent signalés au lieu d’être estimés – aucune valeur non vérifiée dans le passeport publié.',
+        ],
+      },
+      {
+        id: 'management',
+        label: 'Direction',
+        points: [
+          'Avancement par produit suivi par rapport à l’échéance du 18/02/2027 – identifiez les risques tôt, pas juste avant la date limite.',
+          'Démarrage sans projet ERP ni interface : votre équipe travaille avec les documents dont elle dispose déjà.',
+          'Aucune dépendance : export complet en JSON-LD / CSV, contrat de sous-traitance selon l’art. 28 RGPD en standard.',
+        ],
+      },
+    ],
+  },
 };

@@ -20,7 +20,7 @@ export interface TrustLogo {
   /** Link zum Beitrag; ohne Link wird das Logo nicht verlinkt. */
   href?: string;
   /** Optionaler Zusatz neben dem Logo (z. B. Art des Presseberichts). */
-  caption?: { de: string; en: string };
+  caption?: { de: string; en: string; fr: string };
 }
 
 /** Medienberichte über DPP-Flash. Jeder Sender genau einmal. */

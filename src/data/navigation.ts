@@ -202,4 +202,80 @@ const en: SiteNavigation = {
   serviceTitle: 'Service',
 };
 
-export const NAVIGATION: Record<Locale, SiteNavigation> = { de, en };
+const fr: SiteNavigation = {
+  utility: {
+    label: 'Navigation de service',
+    notice: {
+      text: 'Règlement européen sur les batteries (UE) 2023/1542 · Échéance 18/02/2027',
+      short: 'Échéance 18/02/2027',
+      cta: 'Faire le readiness check',
+      href: ROUTES.readinessCheck,
+    },
+    links: [
+      { label: 'Documentation', href: ROUTES.ratgeber },
+      { label: 'Sécurité', href: ROUTES.security },
+      { label: 'Contact', href: homeAnchor(ANCHORS.contact, 'fr') },
+    ],
+  },
+  main: [
+    {
+      kind: 'group',
+      label: 'Plateforme',
+      intro: {
+        text: 'Comment les passeports batterie naissent de vos documents existants.',
+        link: { label: 'Aperçu de la plateforme', href: homeAnchor(ANCHORS.platform, 'fr') },
+      },
+      items: [
+        { label: 'Voir un exemple de passeport batterie', href: ROUTES.samplePass, description: 'Passeport finalisé tel qu’affiché après le scan du QR code' },
+        { label: 'Extraire automatiquement les données des PDF', href: ROUTES.ingestion, description: 'Comment les valeurs sont reprises des fiches techniques (en allemand)' },
+        { label: 'Demander les données manquantes aux fournisseurs', href: homeAnchor(ANCHORS.supplier, 'fr'), description: 'Lien de téléversement, sans compte fournisseur' },
+        { label: 'Bénéfices pour achats, qualité et direction', href: homeAnchor(ANCHORS.roles, 'fr'), description: 'Ce que chaque service y gagne' },
+      ],
+    },
+    {
+      kind: 'group',
+      label: 'Normes',
+      intro: {
+        text: 'Les normes que nous couvrons et la protection de vos données.',
+        link: { label: 'Toutes les normes', href: homeAnchor(ANCHORS.standards, 'fr') },
+      },
+      items: [
+        { label: 'Flux de données du document au QR code', href: homeAnchor(ANCHORS.architecture, 'fr'), description: 'Architecture en trois étapes' },
+        { label: 'Sécurité, hébergement et prestataires', href: ROUTES.security, description: 'Trust & Security Center (en allemand)' },
+        { label: 'Contrat de sous-traitance (DPA)', href: `${ROUTES.security}#avv`, description: 'Contenu selon l’art. 28 RGPD (en allemand)' },
+      ],
+    },
+    { kind: 'link', label: 'Secteurs', href: homeAnchor(ANCHORS.industries, 'fr') },
+    { kind: 'link', label: 'Tarifs', href: ROUTES.pricing },
+    { kind: 'link', label: 'Blog', href: ROUTES.blog },
+    {
+      kind: 'group',
+      label: 'Entreprise',
+      intro: {
+        text: 'Qui se cache derrière DPP-Flash et comment nous joindre.',
+        link: { label: 'À propos', href: ROUTES.about },
+      },
+      items: [
+        { label: 'Contact et rendez-vous démo', href: homeAnchor(ANCHORS.contact, 'fr'), description: 'Formulaire, e-mail, NDA sur demande' },
+        ...(SITE_FLAGS.showCareers
+          ? [{ label: 'Carrières', href: ROUTES.careers, description: 'Aucun poste ouvert · candidatures spontanées (en allemand)' }]
+          : []),
+        ...(SITE_FLAGS.showInvestors
+          ? [{ label: 'Investisseurs', href: ROUTES.investors, description: 'Modèle économique, marché et contact (en allemand)' }]
+          : []),
+        ...(SITE_FLAGS.showPartnerProgram
+          ? [{ label: 'Programme partenaires', href: ROUTES.partnerProgram, description: 'Recommander des clients et percevoir une commission (en allemand)' }]
+          : []),
+      ],
+    },
+  ],
+  account: {
+    signIn: { label: 'Se connecter', href: ROUTES.login },
+    demo: { label: 'Demander une démo', href: homeAnchor(ANCHORS.contact, 'fr') },
+  },
+  overviewLabel: 'Aperçu',
+  submenuLabel: 'Sous-menu',
+  serviceTitle: 'Service',
+};
+
+export const NAVIGATION: Record<Locale, SiteNavigation> = { de, en, fr };

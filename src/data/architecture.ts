@@ -55,4 +55,21 @@ export const ARCHITECTURE_FLOW: Record<Locale, ArchitectureFlowContent> = {
     ],
     cta: { label: 'Open Trust & Security Center', href: ROUTES.security },
   },
+  fr: {
+    label: 'Architecture',
+    title: 'Flux de données du document au passeport publié',
+    description:
+      'Les PDF existants, rapports d’essai et téléversements fournisseurs entrent dans la plateforme DPP-Flash. Ils y sont extraits, reliés à leur source, validés et protégés par des droits d’accès selon les rôles. En sortie : un QR code prêt à imprimer et un export ouvert JSON-LD ou CSV.',
+    stages: [
+      { id: 'input', label: 'Entrée', title: 'Vos documents', items: ['PDF & rapports d’essai existants', 'Lien de téléversement fournisseur'] },
+      {
+        id: 'platform',
+        label: 'Traitement',
+        title: 'Plateforme DPP-Flash',
+        items: ['Extraction', 'Preuve de source (page PDF)', 'Journal de validation', 'Contrat de sous-traitance / droits par rôle'],
+      },
+      { id: 'output', label: 'Sortie', title: 'Publication', items: ['QR code prêt à imprimer', 'Export JSON-LD / CSV'] },
+    ],
+    cta: { label: 'Ouvrir le Trust & Security Center', href: ROUTES.security },
+  },
 };

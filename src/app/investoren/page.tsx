@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils';
 import { CtaBand } from '@/components/landing/page/CtaBand';
 import { PageHero } from '@/components/landing/page/PageHero';
 import { SitePage, pageMetadata } from '@/components/landing/page/SitePage';
-import { FactList, SplitText, StepCards } from '@/components/landing/page/blocks';
+import { SplitText, StepCards } from '@/components/landing/page/blocks';
 import { CONTACT_CONFIG, DISPLAY, ROUTES } from '@/components/landing/tokens';
 import { ButtonLink } from '@/components/landing/ui/Button';
 import { CheckList } from '@/components/landing/ui/CheckList';
@@ -28,16 +28,6 @@ export default function InvestorsPage() {
         label="Investor Relations"
         title="Regulierung schafft eine Kategorie. Wir automatisieren die Compliance."
         intro="DPP-Flash ist B2B-SaaS für den EU-Digitalen Produktpass: KI extrahiert Daten aus PDFs, schließt Lücken in der Lieferkette und veröffentlicht Pässe mit GS1 Digital Link und QR-Code."
-        aside={
-          <FactList
-            items={[
-              { value: '18.02.2027', label: 'Pflicht Batteriepass' },
-              { value: 'ab 79 €', label: 'Veröffentlichte Preise / Monat' },
-              { value: '21 Tage', label: 'Self-Service-Pilot' },
-              { value: 'NDA', label: 'Deck & Kennzahlen' },
-            ]}
-          />
-        }
       />
 
       <EnterpriseSection tone="muted" labelledBy="markt">

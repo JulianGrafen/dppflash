@@ -1,6 +1,6 @@
 // Typisiertes Inhaltsmodell der Startseite (DE/EN). Komponenten enthalten keine Texte.
 
-export type Locale = 'de' | 'en';
+export type Locale = 'de' | 'en' | 'fr';
 
 export interface Link {
   label: string;

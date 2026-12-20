@@ -22,4 +22,10 @@ export const PRE_FOOTER_CTA: Record<Locale, PreFooterCtaContent> = {
     primary: { label: 'Request a demo', href: homeAnchor(ANCHORS.contact, 'en') },
     secondary: { label: 'Open live sample passport', href: ROUTES.samplePass },
   },
+  fr: {
+    title: 'Préparez votre gamme de batteries pour le 18 février 2027.',
+    text: 'Démarrez directement à partir de vos documents existants – sans projet ERP.',
+    primary: { label: 'Demander une démo', href: homeAnchor(ANCHORS.contact, 'fr') },
+    secondary: { label: 'Ouvrir l’exemple de passeport', href: ROUTES.samplePass },
+  },
 };

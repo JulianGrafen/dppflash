@@ -42,7 +42,7 @@ export const SITE_FLAGS = {
 export const SITE_URL = 'https://dppflash.de';
 
 export const ROUTES = {
-  home: { de: '/', en: '/en/' },
+  home: { de: '/', en: '/en/', fr: '/fr/' },
   samplePass: '/p/voltstride-720/',
   pricing: '/pricing/',
   blog: '/blog/',

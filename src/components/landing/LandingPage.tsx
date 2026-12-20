@@ -22,7 +22,7 @@ import { StandardsSection } from './sections/StandardsSection';
 import { TrustGrid } from './sections/TrustGrid';
 import { FOCUS_RING, ROUTES, SITE_URL } from './tokens';
 
-const SKIP_LINK_LABEL: Record<Locale, string> = { de: 'Zum Inhalt springen', en: 'Skip to content' };
+const SKIP_LINK_LABEL: Record<Locale, string> = { de: 'Zum Inhalt springen', en: 'Skip to content', fr: 'Aller au contenu' };
 
 export function landingMetadata(locale: Locale): Metadata {
   const { meta } = getLandingContent(locale);
@@ -32,7 +32,7 @@ export function landingMetadata(locale: Locale): Metadata {
     metadataBase: new URL(SITE_URL),
     alternates: {
       canonical: ROUTES.home[locale],
-      languages: { de: ROUTES.home.de, en: ROUTES.home.en, 'x-default': ROUTES.home.de },
+      languages: { de: ROUTES.home.de, en: ROUTES.home.en, fr: ROUTES.home.fr, 'x-default': ROUTES.home.de },
     },
     openGraph: { title: meta.title, description: meta.description, url: ROUTES.home[locale], type: 'website' },
   };
