@@ -7,7 +7,7 @@ import type { Link } from '@/data/landing/types';
 import { ICON_PROPS } from '../icons';
 import { CONTAINER, DISPLAY, FOCUS_RING } from '../tokens';
 import { Label } from '../ui/EnterpriseSection';
-import { HeroBackdrop } from '../ui/HeroBackdrop';
+import { HeroBackdrop, HeroImageMobile } from '../ui/HeroBackdrop';
 
 interface PageHeroProps {
   /** Pfad ab der Startseite; das letzte Element ist die aktuelle Seite. */
@@ -63,6 +63,7 @@ export function PageHero({ breadcrumb, label, title, intro, actions, meta, aside
           {aside && <div className="lg:col-span-5">{aside}</div>}
         </div>
 
+        {backdrop && <HeroImageMobile image={backdrop} className="mt-10" />}
         {children}
       </div>
     </section>

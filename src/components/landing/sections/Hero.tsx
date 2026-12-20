@@ -5,7 +5,7 @@ import officeNight from '../assets/hero/office-night.jpg';
 import { ICON_PROPS } from '../icons';
 import { ANCHORS, CONTAINER, DISPLAY, FOCUS_RING, NUMERIC, ROUTES, anchor } from '../tokens';
 import { ButtonLink } from '../ui/Button';
-import { HeroBackdrop } from '../ui/HeroBackdrop';
+import { HeroBackdrop, HeroImageMobile } from '../ui/HeroBackdrop';
 import { ComplianceConsole } from './ComplianceConsole';
 
 interface HeroProps {
@@ -26,7 +26,7 @@ export function Hero({ hero }: HeroProps) {
           >
             {hero.title}
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">{hero.subline}</p>
+          <p className="mt-6 max-w-xl text-lg font-medium leading-relaxed text-ink [text-shadow:0_0_14px_rgb(255_255_255),0_0_4px_rgb(255_255_255)]">{hero.subline}</p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href={anchor(ANCHORS.contact)} size="lg">
@@ -39,6 +39,8 @@ export function Hero({ hero }: HeroProps) {
 
           <ResultBar items={hero.results} />
         </div>
+
+        <HeroImageMobile image={officeNight} />
 
         <div className="flex lg:col-span-6 lg:justify-end">
           <ComplianceConsole console={hero.console} />
