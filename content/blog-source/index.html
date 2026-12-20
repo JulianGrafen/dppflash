@@ -1,0 +1,1413 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <title>Blog, DPP-Flash | Digitaler Produktpass Ratgeber</title>
+  <meta name="description" content="DPP-Flash Blog: Artikel und Ratgeber zu Digitalem Produktpass, ESPR-Verordnung und Nachhaltigkeit für KMU.">
+  <link rel="canonical" href="https://dppflash.de/blog/" />
+  <meta property="og:title" content="DPP-Flash Blog: Digitaler Produktpass Tipps & Ratgeber">
+  <meta property="og:description" content="Lesen Sie unseren Ratgeber zum Digitalen Produktpass, ESPR Compliance und DPP-Implementierung.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dppflash.de/blog/">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="/assets/bg-scene.js" as="script">
+  <style>
+    .blog-sections {
+      display: grid;
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+
+    .section-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+      border-radius: 16px;
+      padding: 2rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: all 0.3s ease;
+    }
+
+    .section-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(124, 92, 255, 0.2);
+      box-shadow: 0 12px 40px rgba(124, 92, 255, 0.1);
+    }
+
+    .section-card h2 {
+      margin-top: 0;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.5rem;
+    }
+
+    .section-card p {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+
+    .btn-explore {
+      display: inline-block;
+      background: linear-gradient(90deg, #7C5CFF, #00D4FF);
+      color: #061022;
+      padding: 0.8rem 1.5rem;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: all 0.2s;
+      font-weight: 700;
+      box-shadow: 0 8px 30px rgba(124, 92, 255, 0.18);
+    }
+
+    .btn-explore:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(124, 92, 255, 0.25);
+    }
+  </style>
+<!-- lenis:assets -->
+<link rel="stylesheet" href="/assets/lenis.css?v=1" />
+<script src="/assets/lenis-scroll.js" defer></script>
+<!-- /lenis:assets -->
+
+<!-- ld-json:bundle -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.dppflash.de/#organization",
+      "name": "DPP-Flash",
+      "url": "https://www.dppflash.de/",
+      "legalName": "DPP-Flash",
+      "description": "DPP-Flash ist ein B2B-SaaS für die Erstellung und Verwaltung Digitaler Produktpässe.",
+      "foundingDate": "2026",
+      "email": "mailto:kontakt@dppflash.de",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pfarrer-Reinartz-Str. 11",
+        "postalCode": "53925",
+        "addressLocality": "Kall",
+        "addressCountry": "DE"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/dpp-flash/"
+      ],
+      "employee": [
+        {
+          "@id": "https://www.dppflash.de/ueber-uns/#nico-bergstreiser"
+        },
+        {
+          "@id": "https://www.dppflash.de/ueber-uns/#julian-graefen"
+        },
+        {
+          "@id": "https://www.dppflash.de/ueber-uns/#nick-schmitz"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dppflash.de/#website",
+      "url": "https://www.dppflash.de/",
+      "name": "DPP-Flash",
+      "publisher": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "inLanguage": [
+        "de-DE",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.dppflash.de/#software",
+      "name": "DPP-Flash",
+      "url": "https://www.dppflash.de/",
+      "description": "B2B-SaaS für die Erstellung und Verwaltung Digitaler Produktpässe.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "RegTech",
+      "operatingSystem": "Web",
+      "featureList": [
+        "KI-gestützte Extraktion aus PDFs und technischen Dokumenten",
+        "Erkennung fehlender Produktdaten",
+        "Lieferantenkommunikation",
+        "QR-Codes",
+        "Strukturierte Produktdaten"
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "KMU und größere Hersteller"
+      },
+      "provider": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "creator": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "offers": {
+        "@id": "https://www.dppflash.de/pricing/#offers"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.dppflash.de/ueber-uns/#nico-bergstreiser",
+      "name": "Nico Bergstreiser",
+      "jobTitle": "Co-CEO & CMO",
+      "worksFor": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "url": "https://www.dppflash.de/ueber-uns/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.dppflash.de/ueber-uns/#julian-graefen",
+      "name": "Julian Gräfen",
+      "jobTitle": "CEO",
+      "worksFor": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "url": "https://www.dppflash.de/ueber-uns/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.dppflash.de/ueber-uns/#nick-schmitz",
+      "name": "Nick Schmitz",
+      "jobTitle": "CTO",
+      "worksFor": {
+        "@id": "https://www.dppflash.de/#organization"
+      },
+      "url": "https://www.dppflash.de/ueber-uns/"
+    }
+  ]
+}
+</script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://www.dppflash.de/blog/#webpage",
+  "url": "https://www.dppflash.de/blog/",
+  "name": "Blog | DPP-Flash",
+  "description": "Fachartikel und Informationen zu Digitalen Produktpässen, EU-ESPR, Produktdaten und regulatorischen Anforderungen.",
+  "isPartOf": {
+    "@id": "https://www.dppflash.de/#website"
+  },
+  "publisher": {
+    "@id": "https://www.dppflash.de/#organization"
+  },
+  "inLanguage": [
+    "de-DE",
+    "en"
+  ]
+}
+</script>
+<!-- /ld-json:bundle -->
+</head>
+<body>
+  <div id="bgCanvas" class="color-bends-container bg-canvas" aria-hidden="true"></div>
+  <script src="/assets/bg-scene.js" defer></script>
+  
+  <script src="/assets/site-header.js" defer></script>
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <div class="site-header__start">
+        <a class="logo" href="/" aria-label="DPP-Flash"><img class="logo__img" src="/assets/logo-dpp-flash.png?v=9" alt="" height="72" decoding="async"></a>
+      </div>
+      <nav class="nav-desktop site-header__center" aria-label="Hauptnavigation">
+        <div class="nav-dropdown">
+          <a class="nav-link nav-dropdown__trigger" href="/plattform/ingestion/">Plattform</a>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-link" href="/#vorteile" role="menuitem">Vorteile</a>
+            <a class="nav-link" href="/experience.html" role="menuitem">Demo</a>
+            <a class="nav-link" href="/scan.html" role="menuitem">Readiness-Check</a>
+          </div>
+        </div>
+        <a class="nav-link" href="/ueber-uns/">Über uns</a>
+        <div class="nav-dropdown">
+          <a class="nav-link nav-dropdown__trigger" href="/#faq">Häufige Fragen</a>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-link active" href="/blog/" role="menuitem">Blog</a>
+            <a class="nav-link" href="/#kontakt" role="menuitem">Kontakt</a>
+          </div>
+        </div>
+        <a class="nav-link" href="/pricing">Preise</a>
+      </nav>
+
+    <div class="site-header__end">
+        <button id="navOpenBtn" class="nav-toggle site-header__menu-btn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menü öffnen"><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="mobileMenu" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="nav-mobile-inner">
+        <button id="navCloseBtn" class="nav-close" aria-label="Schließen">Schließen</button>
+        <nav class="mobile-links mobile-menu">
+            <div class="mobile-nav-group">
+              <span class="mobile-nav-label">Plattform</span>
+              <a class="nav-link nav-link--sub" href="/#vorteile">Vorteile</a>
+              <a class="nav-link nav-link--sub" href="/experience.html">Demo</a>
+              <a class="nav-link nav-link--sub" href="/scan.html">Readiness-Check</a>
+            </div>
+            <a class="nav-link" href="/ueber-uns/">Über uns</a>
+            <div class="mobile-nav-group">
+              <a class="nav-link" href="/#faq">Häufige Fragen</a>
+              <a class="nav-link nav-link--sub active" href="/blog/">Blog</a>
+              <a class="nav-link nav-link--sub" href="/#kontakt">Kontakt</a>
+            </div>
+            <a class="nav-link" href="/pricing">Preise</a>
+          </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="max-width: 1100px; margin: 0 auto; padding: 3rem clamp(14px, 2.2vw, 18px);">
+      <h1 style="font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; color: #F6FBFF; margin-bottom: 1rem;">DPP-Flash Blog</h1>
+      <p style="font-size: 1.1rem; color: #9AA6B9; margin-bottom: 3rem; font-weight: 600;">Aktuelle Artikel, Ratgeber und Tipps zum Digitalen Produktpass und ESPR-Compliance.</p>
+
+      <div class="blog-sections">
+        <div class="section-card">
+          <h2>Ratgeber: Digitaler Produktpass</h2>
+          <p>Umfassende Anleitungen zur DPP-Implementierung, Checklisten für 2027 Compliance, ROI-Analysen für KMU und KI-gestützte Automation.</p>
+          <a href="/blog/ratgeber/" class="btn-explore">Zum Ratgeber →</a>
+        </div>
+
+        <div class="section-card" id="compliance-ratgeber">
+          <h2>Compliance-Ratgeber (Batterie & ESPR)</h2>
+          <p>Praxisartikel für Importeure, Produktmanager und Geschäftsführer — Pflichten, Datenfelder und Umsetzung mit DPP-Flash.</p>
+          <div class="post-list" style="margin-top: 1rem;">
+<!-- pseo:article-list -->
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-stahl-hersteller/">Digitaler Produktpass Pflicht Stahl Hersteller: Vorbereitung ohne Fantasie-Schema</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Eisen und Stahl (Vorprodukte)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stahlhersteller: ESPR-Vorprodukt-Pass vorbereiten ohne Pflichtfelder zu erfinden. Delegierter Akt ausstehend, 18 Monate Übergang, COM(2025) 187 Planung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-stahl-importeur/">Digitaler Produktpass Pflicht Stahl Importeur: ESPR ohne festes Datum</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Eisen und Stahl (Vorprodukte)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stahlimporteure: ESPR-DPP frühestens 18 Monate nach Akt — delegierter Rechtsakt Nov. 2026 nicht erlassen. Keine festen Felder, COM(2025) 187 nur Planung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-waschmittel-amazon/">Digitaler Produktpass Pflicht Waschmittel Amazon und Private Label</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Private Label Waschmittel auf Amazon: Herstellerpflichten DPP ab 23.09.2029. VO 2026/405, Etikett-QR, kein ESPR — Marktplatz ersetzt nicht den Pass.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-waschmittel-hersteller/">Digitaler Produktpass Pflicht Waschmittel Hersteller: VO (EU) 2026/405</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Hersteller von Detergenzien: Pass, Datenträger und 10 Jahre Verfügbarkeit ab 23.09.2029. VO 2026/405, Anhang VI Teil A, Art. 21 Akt ausstehend.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-waschmittel-importeur/">Digitaler Produktpass Pflicht Waschmittel Importeur ab 23.09.2029</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Waschmittel-Importeure: digitaler Produktpass ab 23.09.2029 vor Inverkehrbringen nach VO 2026/405. Anhang VI, Datenträger, Haftung — kein ESPR.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-waschmittel-etikett/">Digitaler Produktpass QR-Code auf dem Waschmittel-Etikett</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Datenträger ab 23.09.2029 auf Waschmittel-Etikett: VO 2026/405, Scan-Hinweis, Art. 21 Akt. QR üblich; NFC ersetzt QR nicht.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-waschmittel-aus-sdb-pdf-erstellen/">Digitaler Produktpass Waschmittel aus SDB PDF erstellen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">SDB und Rezeptur-PDFs in den Detergenzien-DPP ab 23.09.2029: VO 2026/405, Anhang VI Teil A, Extraktion und menschliche Freigabe.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-waschmittel-bussgeld-importeur/">Digitaler Produktpass Waschmittel: Sanktionen und Haftung für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Waschmittel-Importeure ab 23.09.2029: fehlender DPP stoppt Inverkehrbringen. Keine BattDG-Bußgelder; Marktüberwachung und Haftung ohne erfundene Beträge.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-waschmittel-frist-2029/">Digitaler Produktpass Waschmittel Frist 2029: 23.09.2029 in der VO (EU) 2026/405</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stichtag 23.09.2029 für Detergenzien-DPP: VO 2026/405, kein ESPR-Termin. Art. 21 Akt ausstehend — Vorbereitung mit SDB und Etikettdaten.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-waschmittel-lieferantendaten-einsammeln/">Digitaler Produktpass Waschmittel: Lieferantendaten einsammeln</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. Dezember 2026 · Wasch- und Reinigungsmittel (Detergenzien)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Tensid- und Rezepturlieferanten: Daten für VO 2026/405 Pass ab 23.09.2029 einsammeln. SDB-PDFs, Tickets, Anhang VI — kein Ordner-Chaos.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bevollmaechtigter-spielzeug/">Bevollmächtigter und digitaler Produktpass bei Spielzeug</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bevollmächtigte für nicht-EU-Spielzeughersteller: Pass, Register und Kommunikation mit Marktüberwachung ab 01.08.2030 klar regeln.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-kosten-spielzeug-importeur/">Kosten des digitalen Produktpasses für Spielzeug-Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Kosten pro Spielzeugmodell: Daten, Freigabe, Hosting, Datenträger, Register ab 01.08.2030 — Sortimentsbreite früh kalkulieren.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-spielzeug-amazon/">Digitaler Produktpass Pflicht bei Amazon-Spielzeug und Eigenmarken</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Amazon-FBA und Private Label Spielzeug: ab 01.08.2030 Herstellerpflichten für Pass, Register und Datenträger — nicht der Marktplatz.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-spielzeug-hersteller/">Digitaler Produktpass für Spielzeughersteller: Konformitätserklärung wird digital</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Spielzeughersteller: Pass ersetzt EU-Konformitätserklärung ab 01.08.2030. Zehn Jahre Verfügbarkeit, Modellbezug, Register und Datenträger-Vorbereitung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-spielzeug-importeur/">Digitaler Produktpass-Pflicht für Spielzeug-Importeure ab 01.08.2030</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Spielzeug-Importeure: digitaler Produktpass ab 01.08.2030 je Modell, Register vor Inverkehrbringen. Kein ESPR — Pflichtdaten und Haftung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-spielzeug-importeur/">QR-Code und Datenträger für den Spielzeug-Digitalen Produktpass</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Datenträger für Spielzeug-DPP ab 01.08.2030: QR-Code oft praktikabel, Format erst per Art.-49-Akt. NFC ersetzt QR nicht.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-spielzeug-aus-pdf-erstellen-importeur/">Digitalen Produktpass für Spielzeug aus PDFs erstellen: Importeur-Workflow</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Importeure: EN-71, REACH und Konformität aus Lieferanten-PDFs in den Spielzeug-DPP ab 01.08.2030 überführen — strukturiert statt Ordner.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-spielzeug-bussgeld-importeur/">Digitaler Produktpass Spielzeug: Sanktionen und Haftung für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Spielzeug-Importeure ab 01.08.2030: fehlender Pass, Register oder Datenträger — Marktüberwachung, Rückruf, Zoll. Keine erfundenen Bußgeldbeträge.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-spielzeug-frist-2030/">Frist 01.08.2030: Digitaler Produktpass für Spielzeug im Zeitplan</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Festes Datum 01.08.2030 für Spielzeug-DPP — kein ESPR-Schätzdatum. Altware nach 2009/48/EG, Art.-49-Akt und Vorbereitung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-spielzeug-zoll-einfuhr/">Zoll und Einfuhr: Digitaler Produktpass bei Spielzeugimporten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. Dezember 2026 · Spielzeug</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Ab 01.08.2030: Zoll und Marktüberwachung können Pass und Registerreferenz bei Spielzeugeinfuhr prüfen — Stammdaten vor Anmeldung klären.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-co2-fussabdruck-fahrzeugbatterie/">Batteriepass und CO₂-Fußabdruck bei Fahrzeugbatterien: Was ab 18.02.2027 wirklich Pflicht ist</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">CO2-Erklärung Art. 7: ohne Rechtsakte kein Pass-Pflichtfeld 18.02.2027. Batteriepass Art. 77 bleibt Pflicht — keine falschen 2027-CO2-Angaben.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-fahrzeugbatterie-aus-pdf-erstellen-hersteller/">Batteriepass Fahrzeugbatterie aus PDF erstellen: Hersteller-Workflow bis 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Fahrzeugbatterie-Pass aus Zell-PDFs und Prüfdossiers: Art. 38, Anhang XIII, Freigabe und QR ab 18.02.2027 für OEMs.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-fulfilment-dienstleister-fahrzeugbatterie/">Batteriepass und Fulfilment-Dienstleister: Art. 43 bei Fahrzeugbatterien ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">3PL und Fulfilment für EV-Batterien: Art. 43 Voraussetzungen, keine Pass-Erstellungspflicht, Sperre ohne Pass ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-lieferantendaten-einsammeln-fahrzeugbatterie/">Batteriepass Lieferantendaten einsammeln: EV-Hersteller und Art. 39 bis 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Zell- und Moduldaten für Anhang XIII: Art. 39, Art. 38, Fristen bis 18.02.2027, Nachverfolgung und Freigabe für Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-staplerbatterie-hersteller/">Batteriepass-Pflicht für Staplerbatterie-Hersteller: Art. 38 und Industriebatterien über 2 kWh ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Traktions- und Staplerbatterien (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Hersteller Stapler-/Traktionspack &gt;2 kWh: Industriebatterie-Pass ab 18.02.2027, Art. 38, QR Art. 13, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-oder-nfc-fahrzeugbatterie/">Batteriepass: QR-Code oder NFC bei Fahrzeugbatterien — was Art. 13 ab 18.02.2027 verlangt</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">NFC ersetzt QR nicht: Art. 13 Abs. 7 für Fahrzeugbatterien ab 18.02.2027, Kennzeichnung auf dem Gehäuse, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-staplerbatterie-importeur/">Batteriepass QR-Code Staplerbatterie: Kennzeichnungspflicht für Importeure ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Traktions- und Staplerbatterien (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">QR auf Staplerpack &gt;2 kWh: Art. 13 Abs. 7, Gehäusepflicht, Importeur-Checkliste ab 18.02.2027, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-software-vergleich-hersteller/">Batteriepass-Software im Vergleich: Auswahlkriterien für Fahrzeugbatterie-Hersteller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Tools für EV-Batteriepass ab 18.02.2027: Pflichten Art. 38, menschliche Freigabe Art. 77 Abs. 4, Hosting Art. 78 — Kriterien für Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-staplerbatterie-aus-pdf-erstellen-importeur/">Batteriepass für Staplerbatterien aus PDF erstellen: Importeur-Workflow bis 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Traktions- und Staplerbatterien (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Industriebatterie &gt;2 kWh: Pass aus UN-38.3, Spec und SDB extrahieren, Art. 41, Freigabe und QR ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-staplerbatterie-bussgeld-importeur/">Batteriepass Staplerbatterie Bußgeld: Was Importeure nach § 60 BattDG ab 18.02.2027 riskieren</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. Dezember 2026 · Traktions- und Staplerbatterien (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Fehlender Pass oder QR bei Staplerpack &gt;2 kWh: § 60 BattDG bis 10.000 €, Marktüberwachung. Importeur-Haftung ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-bevollmaechtigter-fahrzeugbatterie/">Batteriepass und Bevollmächtigter bei Fahrzeugbatterien: Aufgaben und Haftungsgrenzen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 40 Bevollmächtigter für EV-Batteriepass: Aufgaben, Grenzen, Art. 77 Abs. 4. Pass ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-excel-vorlage-fahrzeugbatterie/">Batteriepass Excel-Vorlage für Fahrzeugbatterien: Grenzen und Pflichtsystem</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Excel für EV-Anhang XIII: intern möglich, aber kein Pass nach Art. 77. QR, Hosting, Freigabe ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-fahrzeugbatterie-aus-pdf-erstellen-importeur/">Batteriepass für Fahrzeugbatterien aus PDF erstellen: Importeur-Workflow bis 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Fahrzeugbatterie-Pass aus UN-38.3, Spec und SDB: Mapping auf Anhang XIII, Freigabe und QR ab 18.02.2027 für Importeure.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-fahrzeugbatterie-bussgeld-importeur/">Batteriepass Fahrzeugbatterie: Bußgelder und Haftung für Importeure nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für EV-Batterie-Importeure: 10.000 € Pass/QR, 100.000 € ohne ear, 500.000 € Due Diligence ab 18.08.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-fristen-fahrzeugbatterie-2027/">Batteriepass-Fristen für Fahrzeugbatterien 2027: Stichtage und Abgrenzungen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stichtage EV-Batterie: Pass 18.02.2027, Due Diligence 18.08.2027, CO₂ nicht Pass-Pflicht 2027. Inverkehrbringen je Einheit.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-kosten-fahrzeugbatterie-importeur/">Batteriepass-Kosten für Fahrzeugbatterie-Importeure: Aufwand, Hosting und Risiko</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Kosten EV-Batteriepass: Daten, Freigabe, QR, Hosting ab 18.02.2027 vs. Bußgelder § 60. Vergleich Aufwand je Modell.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-fahrzeugbatterie-hersteller/">Batteriepass-Pflicht für Fahrzeugbatterie-Hersteller: Was OEMs und Pack-Bauer bis 18.02.2027 liefern müssen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Hersteller von EV-Batteriesystemen: Pass, QR und Art. 38/44 ab 18.02.2027. Zulieferdaten, Anhang XIII und Haftung in der EU.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-fahrzeugbatterie-importeur/">Batteriepass-Pflicht für Fahrzeugbatterien: Pflichtfelder und Haftung für Importeure ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">EV-Batterie-Import: Batteriepass und QR ab 18.02.2027, Anhang XIII, Art. 41/77, § 60 bis 10.000 €. Checkliste für Pack-Importeure.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-staplerbatterie-importeur/">Batteriepass-Pflicht für Staplerbatterien: Importeure von Traktionspacks über 2 kWh ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Traktions- und Staplerbatterien (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stapler-/Traktionsbatterie &gt;2 kWh: Industriebatterie-Pass ab 18.02.2027, Art. 41, QR Art. 13, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-fahrzeugbatterie-importeur/">Batteriepass QR-Code auf Fahrzeugbatterien: Kennzeichnungspflicht für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Dezember 2026 · Elektrofahrzeug-Batterien (EV)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">QR auf der EV-Batterie ab 18.02.2027: Art. 13 Abs. 7, Verpackungsausnahme, § 60 bis 10.000 €. Kein NFC-Ersatz.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-matratzen-moebel-importeur-reparatur/">Reparatur und Ersatzteile: Möbel- und Matratzenimporteure zwischen Montage-PDF und ESPR-DPP</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">22. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelimporteure: Reparatur- und Ersatzteilinfos aus Montage-PDFs in maschinenlesbare Daten. ESPR Akt Möbel/Matratzen noch offen.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-reparatur-ersatzteile-hersteller/">Reparatur und Ersatzteile: Mittelständische Möbelhersteller und der Digitale Produktpass</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">22. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelhersteller: Reparatur- und Ersatzteildaten für ESPR-DPP aus CAD und PDF. Möbel-Akt indikativ 2028, Freigabe beim Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-zoll-einfuhr/">Möbel Zoll und Einfuhr: Register-Abgleich und Marktüberwachung vorbereiten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">22. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel-Import: ESPR Art. 13, VO 2019/1020, Feuer- und Holznachweise. Möbel-Akt indikativ 2028, DPP frühestens 18 Monate danach.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-moebel/">QR-Code und Digitaler Produktpass für Möbel: Kennzeichnung auf Produkt und Verpackung planen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">22. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelimporteure: ESPR-QR vorbereiten auf Produkt, Etikett, Verpackung. Akt indikativ 2028, Matratzen 2029, 18 Monate Frist.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-zoll-einfuhr/">Textilien Zoll und Einfuhr: Produktkennung für den künftigen ESPR-DPP vorbereiten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">22. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilimport: ESPR Art. 13 Register, Produktkennung, VO 2019/1020. Textil-Akt indikativ 2027, DPP frühestens 18 Monate danach.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-aus-pdf-erstellen-hersteller/">Digitalen Produktpass für Möbel aus PDF erstellen — Hersteller im Werk</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelwerk: REACH, FEU und Montage-PDFs in DPP-Daten. KI-Extraktion, Freigabe und ESPR-Vorbereitung Möbel indikativ 2028.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-aus-pdf-erstellen-zulieferer/">Digitaler Produktpass Möbel aus PDF erstellen: Zulieferer an den OEM</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel-Zulieferer: SDB, FEU und Specs aus PDF für Werkskunden. ESPR Möbel indikativ 2028, KI-Extraktion mit Freigabe.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-bussgeld-hersteller/">Digitaler Produktpass Möbel: Bußgelder und Haftung für Hersteller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelhersteller: keine ESPR-Bußgeld-Eurobeträge erfinden. FEU, REACH, Marktüberwachung und Pass-Vorbereitung im Werk.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-bussgeld-importeur/">Digitaler Produktpass Möbel: Bußgelder und Haftung für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelimporteure: ESPR-Sanktionen noch offen, GPSR und FEU-Haftung real. Keine Fantasie-Bußgelder, DPP aus PDF vorbereiten.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-zulieferer-daten/">Digitaler Produktpass Möbel: Welche Daten Zulieferer an Kunden liefern müssen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel-OEM: Platten, Polster, Beschläge — Datenpaket für ESPR-DPP. Indikativ 2028, menschliche Freigabe, keine Fantasiefelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-textilien-zulieferer/">Digitaler Produktpass-Pflicht für Textil-Zulieferer: Daten an den Inverkehrbringer</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textil-OEM: Kunden fragen nach Materialdaten vor ESPR-Akt. Art. 22-Kette, Checkliste, keine Fantasiefelder, Daten an Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-textilien-etikett/">QR-Code und Digitaler Produktpass für Textilien: Etikett und Verpackung planen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilkennzeichnung: ESPR-Produkt-ID und QR auf Etikett vorbereiten. Akt offen, Art. 25, stabile URLs, keine Pflicht vor Akt.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-aus-pdf-erstellen-zulieferer/">Digitalen Produktpass für Textilien aus PDF erstellen — Zulieferer-Workflow</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textil-Zulieferer: OEKO-TEX und REACH-PDFs per KI für Kunden exportieren. ESPR-Vorbereitung, Freigabe beim Zulieferer.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-bussgeld-hersteller/">Digitaler Produktpass Textilien: Bußgelder und Haftung für Hersteller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilhersteller: ESPR-DPP-Sanktionen nicht spekulieren. Art. 25, Etiketten-Haftung, Marktüberwachung und PDF-Prozesse.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-bussgeld-importeur/">Digitaler Produktpass Textilien: Bußgelder und Haftung für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">21. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilimporteure: keine erfundenen ESPR-Bußgelder. GPSR, Art. 25 seit 19.07.2026, Marktüberwachung und DPP-Vorbereitung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-reparierbarkeit-hersteller/">Digitaler Produktpass Elektronik Reparierbarkeit: Hersteller zwischen Service-PDF und ESPR</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Mittelständische Elektronik-Hersteller: Reparaturinfos, QR ab 18.02.2027 und ESPR-DPP. Matrix, Haftung und PDF-Workflow ohne Fantasie-Pflichtfelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-moebel-aus-pdf-erstellen-importeur/">Digitaler Produktpass Möbel aus PDF erstellen: Importeur-Workflow</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Möbel und Einrichtung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel-Importeure: Montage-PDFs, REACH und Feuerprüfungen per KI in DPP-Vorbereitung. ESPR Möbel indikativ 2028, Freigabe beim Wirtschaftsakteur.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-moebel-amazon/">Digitaler Produktpass-Pflicht für Möbel auf Amazon: FBA, Eigenmarke und ESPR-Horizont</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel auf Amazon: ESPR-DPP für Möbel indikativ 2028, Eigenmarke als Hersteller. Checkliste für FBA, Materialdaten und Marktüberwachung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-moebel-hersteller/">Digitaler Produktpass-Pflicht für Möbelhersteller: ESPR-Fahrplan und Werkdaten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Möbel und Matratzen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbelhersteller: ESPR-DPP indikativ 2028, Matratzen 2029. Pflichtdaten, Art. 22 Haftung und Werk-Vorbereitung ohne Fantasie-Bußgelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-moebel-importeur/">Digitaler Produktpass Pflicht Möbel Importeur: ESPR-Zeitplan und Lieferketten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Möbel und Einrichtung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Möbel-Importeure: ESPR-DPP frühestens 18 Monate nach Akt (Möbel indikativ 2028, Matratzen 2029). Haftung, Matrix und Lieferanten-PDFs strukturieren.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-textilien-hersteller/">Digitaler Produktpass-Pflicht für Textilhersteller: ESPR, Art. 25 und Werkdaten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilhersteller: delegierter ESPR-Akt indikativ 2027, Art. 25 seit 19.07.2026. Pflichtdaten-Matrix, Werkprozesse und DPP-Vorbereitung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-textilien-importeur/">Digitaler Produktpass Pflicht Textilien Importeur: Vernichtungsverbot und ESPR-Fristen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textil-Importeure China/Asien: Vernichtungsverbot ab 19.07.2026, ESPR-DPP frühestens 18 Monate nach Akt. Pflichten, Matrix und Daten aus Lieferanten-PDFs.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-amazon-eigenmarke/">Digitaler Produktpass für Textilien unter Amazon-Eigenmarke: FBA, ESPR und Vernichtungsverbot</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">FBA Textilien Eigenmarke: ESPR-DPP nach delegiertem Akt, Vernichtungsverbot Art. 25 seit 19.07.2026. Haftung, Checkliste, Datenmodell.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-aus-pdf-erstellen-hersteller/">Digitalen Produktpass für Textilien aus PDF erstellen — Hersteller im Werkalltag</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textilwerk: OEKO-TEX, REACH und Techpacks aus PDF in DPP-Daten. KI-Extraktion, Freigabe und ESPR-Vorbereitung ohne erfundene Felder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-textilien-aus-pdf-erstellen-importeur/">Digitaler Produktpass Textilien aus PDF erstellen: Importeur-Workflow</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">20. November 2026 · Textilien und Bekleidung</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Textil-Importeure: OEKO-TEX, REACH und Prüfberichte als PDF in DPP-Vorbereitung überführen. KI-Extraktion, Freigabe und ESPR ohne Fantasie-Felder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-sicherheitsdatenblatt/">Sicherheitsdatenblätter im Digitalen Produktpass für Bauprodukte: Herstellerpflichten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bauprodukthersteller: SDB und Verarbeitungshinweise im CPR-Kontext, künftig über DPP. Revisionen, DoPC-Kopplung, DPP-Flash.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-zoll-einfuhr/">Digitaler Produktpass und Zoll: Bauprodukt-Importeure unter CPR und Marktüberwachung</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bauprodukt-Import: CPR-DoPC, Zoll und Marktüberwachung VO 2019/1020. DPP später nach delegiertem Akt. Checkliste Importeure.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-aus-pdf-erstellen-zulieferer/">Digitaler Produktpass für Elektronik aus PDF — Datenpakete für OEM-Zulieferer</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">OEM-Zulieferer: Lieferanten-PDFs in Art.-13-Daten für Kunden. Kein voller Gerätepass 2027. Schritt-für-Schritt mit DPP-Flash.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-reparaturanleitung-importeur/">Reparaturanleitungen und Service-Daten: Elektronik-Importeure und der künftige ESPR-DPP</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Importeure: Service-PDFs, Ersatzteillisten und ESPR-Vorbereitung neben Art. 13 QR. Strukturierung mit DPP-Flash, keine Fantasie-ESPR-Felder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-zoll-einfuhr/">Zoll und Marktüberwachung: Elektronik-Importeure zwischen Batterie-QR und künftigem ESPR-DPP</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Import: Art. 13 QR, ear, EPREL und Marktüberwachung VO 2019/1020. Kein ESPR-DPP 2027. Checkliste für Importeure.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-bauprodukte-hersteller/">QR-Code und Digitaler Produktpass für Bauprodukthersteller: Kennzeichnung planen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Mittelständische Bauprodukthersteller: CPR-DoPC, künftiger DPP-QR nach delegiertem Akt. Kennzeichnung auf Produkt, Verpackung, Begleitpapier.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/ersatzteile-reparaturinfos-elektronik-amazon-eigenmarke-dpp/">Ersatzteile und Reparaturinfos für Amazon-Eigenmarken-Elektronik im DPP-Kontext</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">FBA Eigenmarke: Reparaturinfos, Ersatzteile und Art. 13 QR. Art. 44 Herstellerrolle, ESPR-Vorbereitung ohne Fantasiefelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/qr-code-akku-pflicht-2027-amazon-elektronik/">QR-Code-Pflicht für Gerätebatterien bei Amazon-Elektronik und Eigenmarke ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">FBA und Eigenmarke: Art. 44 als Hersteller, Art. 13 QR ab 18.02.2027. ear, EPREL und § 60 BattDG für Amazon-Elektronik.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/qr-code-batterie-elektronikgeraet-pflicht-2027-importeur/">QR-Code-Pflicht für Gerätebatterien in importierter Elektronik ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Importeure Elektronik: Art. 13 QR ab 18.02.2027, kein voller Gerätepass. § 60 BattDG, Zoll und DPP-Flash-Workflow.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/qr-code-geraetebatterie-pflicht-2027-hersteller/">QR-Code für Gerätebatterien: Pflichten mittelständischer Elektronikhersteller ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">19. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronikhersteller EU: Art. 38 und Art. 13 QR ab 18.02.2027, EPREL, RoHS, Hosting Art. 78. Mittelstand ohne voller Pass.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/bauproduktenverordnung-2024-haftung-baustoffhaendler/">Bauproduktenverordnung 2024: Haftung von Baustoffhändlern und Großhandel</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Baustoffhandel: CPR 2024/3110 seit 08.01.2026, DoPC-Pflicht, Händler Art. 37. Haftung ohne erfundene Bußgelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-bussgeld-hersteller/">Digitaler Produktpass Bauprodukte: Sanktionen und Haftung für Hersteller nach CPR 2024/3110</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bauprodukte-Hersteller: CPR seit 08.01.2026, DoPC-Pflicht, DPP ab delegiertem Akt. Haftung ohne erfundene Bußgeldbeträge.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-daten-vorlieferant/">Digitaler Produktpass Bauprodukte: Pflichtdaten vom Vorlieferanten strukturieren</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Vorlieferant Bauprodukte: PDFs in strukturierte CPR-Daten, DoPC-Beitrag, Vorbereitung DPP nach delegiertem Akt Q2 2027 Plan.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-bussgeld-amazon/">Digitaler Produktpass Elektronik auf Amazon: Bußgelder für FBA und Private Label</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Amazon FBA Elektronik: Art. 13 QR ab 18.02.2027, § 60 BattDG, Delisting-Risiko. Eigenmarke Art. 44 und ear-Registrierung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-bussgeld-hersteller/">Digitaler Produktpass Elektronik: Bußgelder und Kennzeichnung für Hersteller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Hersteller EU: Art. 13 QR ab 18.02.2027, § 60 BattDG, Art. 38 Pflichten. Kein voller Pass, ESPR später.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-bussgeld-importeur/">Digitaler Produktpass Elektronik: Bußgelder und Haftung für Importeure nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Importeure: QR ab 18.02.2027, § 60 BattDG bis 10.000 € Pass/QR, 100.000 € ohne ear. Prävention vor Marktüberwachung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-bauprodukte-zulieferer/">Digitaler Produktpass für Bauprodukt-Zulieferer: DoPC-Daten und künftiger CPR-DPP</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">OEM-Zulieferer Bauprodukte: DoPC seit 08.01.2026, Daten für Hersteller, CPR-DPP ab delegiertem Akt. Checkliste Vorlieferant.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-elektronik-grosshaendler/">Digitaler Produktpass für Elektronik-Großhändler: QR 2027 und Mehrfach-Regime</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Großhandel: Batterie-QR ab 18.02.2027, EPREL, ElektroG, ESPR später. Prüfpflichten Händler Art. 42.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-elektronik-zulieferer/">Digitaler Produktpass für Elektronik-Zulieferer: Batteriedaten und künftiges ESPR-Regime</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">OEM-Zulieferer Elektronik: Art. 39 Batteriedaten, Art. 13 QR ab 18.02.2027 beim Kunden. ESPR-DPP später, keine Fantasiefelder.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-qr-code-bauprodukte-importeur/">QR-Code und Digitaler Produktpass für Bauprodukt-Importeure: CPR-Vorbereitung</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">18. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bauprodukt-Importeure: CPR DoPC seit 08.01.2026, künftiger DPP-QR nach delegiertem Akt. Kennzeichnung und Datenträger planen.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-aus-pdf-erstellen-importeur/">Digitalen Produktpass für Bauprodukte aus PDF erstellen — Importeur-Workflow</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">DoPC und DPP-Vorbereitung: CPR-Daten aus Lieferanten-PDFs extrahieren. Importeure strukturieren Leistungserklärungen vor dem Passport-Akt.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-bauprodukte-pflicht-hersteller/">Digitaler Produktpass-Pflicht für Bauprodukthersteller: CPR und DPP-Fahrplan</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Mittelständische Bauprodukt-Hersteller: DoPC, CE und CPR-DPP-Vorbereitung seit 08.01.2026. Pflichtfelder und Haftung ohne Spekulation.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-baustoffhandel/">Digitaler Produktpass im Baustoffhandel: Händlerpflichten und DPP-Vorbereitung</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Großhändler: DoPC abrufen, CPR-DPP vorbereiten, Händlerpflichten Art. 37. Risiken bei fehlenden Passdaten seit 08.01.2026.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-aus-pdf-erstellen-hersteller/">Digitalen Produktpass für Elektronik aus PDF erstellen — Hersteller im OEM-Alltag</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">OEM: RoHS-, Akku- und EPREL-Daten aus Lieferanten-PDFs für QR ab 18.02.2027. Workflow mit Freigabe und DPP-Flash.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-elektronik-aus-pdf-erstellen-importeur/">Digitalen Produktpass für Elektronik aus PDF erstellen — Pflichten für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Lieferanten-PDFs in strukturierte Elektronik-Daten: QR 18.02.2027, RoHS, Akku-Felder. Schritt-für-Schritt für Importeure mit DPP-Flash.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-bauprodukte-importeur/">Digitaler Produktpass für Bauprodukt-Importeure: DoPC jetzt, CPR-DPP ab delegiertem Akt</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Bauprodukt-Importeure: DoPC seit 08.01.2026, DPP ab delegiertem Akt. Checkliste, Haftung und Vorbereitung strukturierter Daten statt PDF.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-elektronik-amazon/">Digitaler Produktpass-Pflicht für Elektronik auf Amazon: FBA, Eigenmarke und QR 2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Amazon-Elektronik: Batterie-QR ab 18.02.2027, Art. 44 Eigenmarke, Fulfilment Art. 43. Checkliste für FBA und Private Label.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-elektronik-hersteller/">Digitaler Produktpass-Pflicht für Elektronikhersteller: QR 2027 und ESPR-Horizont</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Hersteller: QR für Gerätebatterien ab 18.02.2027, ESPR-DPP später. Pflichtmatrix, Haftung Art. 38 und Vorbereitung.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/digitaler-produktpass-pflicht-elektronik-importeur/">Digitaler Produktpass für Elektronik-Importeure: Batterie-QR 2027 und ESPR-Vorbereitung</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Elektronik- und Elektrogeräte</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Elektronik-Importeure: Batterie-QR ab 18.02.2027, ESPR-DPP später. Pflichten, Haftung und Checkliste für Datensätze aus Lieferanten-PDFs.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/leistungserklaerung-dpp-aus-pdf-erstellen-bauprodukte/">Leistungserklärung und DPP aus PDF erstellen — Bauprodukthersteller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">17. November 2026 · Bauprodukte und Baustoffe</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Hersteller: DoPC und CPR-Daten aus Prüf-PDFs in strukturierte Pass-Vorbereitung. Schritte mit DPP-Flash vor dem delegierten DPP-Akt.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-demontageanleitung-e-bike-akku/">Batteriepass Demontageanleitung E-Bike Akku: Pflichtfelder für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Anh. XIII Nr. 2: Demontageanleitung im Batteriepass ab 18.02.2027 — Importeure müssen Lieferanten-PDFs bündeln.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-bike-zoll-einfuhr/">Batteriepass E-Bike Zoll Einfuhr: Aussetzung und Importeurpflichten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">VO 2019/1020 Art. 25–28: E-Bike-Akkus ohne Pass/QR können an der Grenze ausgesetzt werden — Art. 41 ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-haftung-haendler-e-bike/">Batteriepass Haftung Händler E-Bike: Inverkehrbringen und § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42: E-Bike-Großhändler haften für falsche Passdaten ab 18.02.2027 — § 60 bis 10.000 €, Rückruf und Delisting.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-heimspeicher-sicherheitsdatenblatt-hersteller/">Batteriepass Heimspeicher Sicherheitsdatenblatt Hersteller: Brandschutz im Pass</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Sicherheitsdaten ins Batteriepass für Speicher &gt;2 kWh ab 18.02.2027 — Hersteller Art. 38, Anh. XIII.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-bike-hersteller/">Batteriepass QR-Code E-Bike Hersteller: Kennzeichnung in der Linie</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 13 Abs. 7: QR auf E-Bike-Akku ab 18.02.2027, Verpackung nur Ausnahme — § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-stromspeicher-hersteller/">Batteriepass QR-Code Stromspeicher Hersteller: Kennzeichnung am Gehäuse</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 13 auf Speicher &gt;2 kWh: QR auf Batterie ab 18.02.2027 — Verpackung nur Ausnahme, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-sicherheitsdatenblatt-e-bike-akku-hersteller/">Batteriepass Sicherheitsdatenblatt E-Bike Akku Hersteller: Gefahrstoffe im Pass</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Gefahrstoffe und SDB ins Batteriepass ab 18.02.2027 — E-Bike-Hersteller Anh. XIII 1b, Art. 38.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-demontage-sicherheitshinweise/">Batteriepass Stromspeicher Demontage Sicherheitshinweise: Recycler und Importeur</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Demontage und Sicherheit für Speicher &gt;2 kWh im Pass ab 18.02.2027 — Anh. XIII, Importeur Art. 41.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-haftung-haendler-installateur/">Batteriepass Stromspeicher Haftung Händler Installateur: Pflichten vor Übergabe</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42 für Speicher &gt;2 kWh: Installateure und Großhändler haften ab 18.02.2027 — § 60 bis 10.000 € bei falschem Pass.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-zoll-einfuhr/">Batteriepass Stromspeicher Zoll Einfuhr: Grenze und Importeur</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Zoll Art. 26 VO 2019/1020: Speicher &gt;2 kWh ohne Pass/QR — Aussetzung möglich, Importeur Art. 41 ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-batteriemodul-daten-zulieferer-speicher/">Batteriemodul-Daten Zulieferer Speicher: Von PDF zu Anhang XIII</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Modul-PDFs für Speicher &gt;2 kWh in Anhang XIII mappen — Art. 39 + 77, Pflicht ab 18.02.2027, Bußgeld bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-daten-zulieferer-akkupack-zellen/">Batteriepass Daten Zulieferer Akkupack Zellen: E-Bike LMT aus Lieferanten-PDFs</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 39 für E-Bike-Akkupacks: UN 38.3 und Specs nur als PDF — Mapping in Anhang XIII bis 18.02.2027, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-zoll-einfuhr/">Batteriepass E-Scooter Zoll Einfuhr: Aussetzung und Importeurpflichten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">VO 2019/1020 Art. 25–28: Scooter-Akkus ohne Pass/QR können an der Grenze ausgesetzt werden — Art. 41 Importeur ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-haftung-haendler-e-scooter/">Batteriepass Haftung Händler E-Scooter: Inverkehrbringen und § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42: Großhändler haften für falsche Passdaten ab 18.02.2027 — § 60 bis 10.000 €, Rückruf und Delisting vor Bußgeld.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-balkonkraftwerk-speicher/">Batteriepass QR-Code Balkonkraftwerk-Speicher: FBA über 2 kWh</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Speicher &gt;2 kWh als Industriebatterie: QR auf Akku ab 18.02.2027, Art. 44 FBA — § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-bike-amazon/">Batteriepass QR-Code E-Bike Amazon: FBA und Private Label ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 44 Eigenmarke: QR auf E-Bike-Akku vor FBA ab 18.02.2027 — Art. 13, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-bike-importeur/">Batteriepass QR-Code E-Bike Importeur: Kennzeichnung vor Containerausgang</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 41 Importeur: QR auf E-Bike-Akku ab 18.02.2027, Art. 13 + Anh. XIII — § 60 bis 10.000 € bei Kennzeichnungsmängeln.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-scooter-hersteller/">Batteriepass QR-Code E-Scooter Hersteller: Kennzeichnung in der Linie</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 13 Abs. 7: QR auf Scooter-Akku ab 18.02.2027, Verpackung nur Ausnahme — § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-stromspeicher-importeur/">Batteriepass QR-Code Stromspeicher Importeur: Industriebatterien über 2 kWh</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Industriebatterie &gt;2 kWh: QR auf Rack/Modul ab 18.02.2027 — Art. 13, Art. 41, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-zellen-module-zulieferer-pflichten-speicher/">Batteriepass Zellen und Module: Zuliefererpflichten für stationäre Speicher ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">15. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">OEM-Zulieferer für Speicher &gt;2 kWh: Art. 39 Datenlieferung, Anhang XIII Kernfelder ab 18.02.2027 — CO₂ erst ab 18.08.2028.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-balkonkraftwerk-speicher-amazon-bussgeld/">Batteriepass Balkonkraftwerk-Speicher: Amazon-Bußgeld ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Industriebatterie &gt;2 kWh unter Eigenmarke: Pass + QR ab 18.02.2027, § 60 bis 10.000 €, ear bis 100.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-daten-akkupack-zulieferer-e-bike/">Batteriepass E-Bike: Datenpflichten für Akkupack-Zulieferer (Art. 39)</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 39 für E-Bike Zell-/Modul-Lieferanten: Anhang-XIII-Daten bis 18.02.2027, CO₂ ab 18.08.2028.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-bike-bussgeld-amazon/">Batteriepass E-Bike: Bußgeld und Amazon-FBA-Risiko für Eigenmarken ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 44 + § 60 BattDG: bis 10.000 € Pass/QR, bis 100.000 € ohne ear — E-Bike-Eigenmarken auf Amazon ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-bike-bussgeld-hersteller/">Batteriepass E-Bike: Bußgelder für Hersteller nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 38 + § 60 BattDG für E-Bike-Pack-Hersteller: Pass/QR bis 10.000 € ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-akku-zulieferer-daten/">Batteriepass E-Scooter: Datenpflichten für Akku-Zulieferer (Art. 39)</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 39 für Zell- und Modullieferanten: welche Anhang-XIII-Felder bis 18.02.2027, CO₂ erst 18.08.2028.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pruefpflichten-fahrradgrosshandel/">Batteriepass E-Bike: Prüfpflichten für Fahrradgroßhandel ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42 für Fahrradgroßhandel: Pass, QR und ear vor Weitergabe von E-Bike-LMT ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-scooter-amazon/">Batteriepass QR-Code: Amazon FBA für E-Scooter-Eigenmarken ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 44 + Art. 13: QR auf Scooter-Akku vor FBA-Inbound ab 18.02.2027, § 60 bis 10.000 €.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-qr-code-e-scooter-importeur/">Batteriepass QR-Code: Pflichten für E-Scooter-Importeure ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 13: QR auf der Batterie, Pass pro Einheit — E-Scooter-Importeure ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-bussgeld-hersteller/">Batteriepass Stromspeicher: Bußgelder für Hersteller ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Industriebatterie &gt;2 kWh: Pass, QR, ear — Bußgelder § 60 BattDG für Hersteller ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-grosshandel-pruefpflichten/">Batteriepass Stromspeicher: Prüfpflichten im Großhandel ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">14. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42 + &gt;2 kWh Industriebatterie: Pass und QR vor B2B-Weitergabe ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-daten-zellhersteller-e-bike-hersteller/">Batteriepass-Daten von Zellherstellen: E-Bike-Hersteller und PDF-Lieferanten</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Zell-PDFs in Passdaten für E-Bike-Hersteller: Art. 39, UN 38.3 und Anhang XIII bis 18.02.2027 strukturieren.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-bike-bussgeld-importeur/">Batteriepass E-Bike: Bußgelder und Haftung für Importeure nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für E-Bike-Importeure: 10.000 € Pass/QR, 100.000 € ohne ear, 500.000 € nur Due Diligence ab 18.08.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-bussgeld-amazon/">Batteriepass E-Scooter: Bußgelder für Amazon FBA und Eigenmarke nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für Amazon-Seller: 10.000 € Pass/QR, 100.000 € ohne ear — Bußgelder und FBA-Risiko ab 18.02.2027 für E-Scooter.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-bussgeld-hersteller/">Batteriepass E-Scooter: Bußgelder für Hersteller nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für E-Scooter-Werke: 10.000 € Pass/QR, 100.000 € ohne ear — Bußgelder ab 18.02.2027 für Pack-Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-haendler-pruefpflicht/">Batteriepass E-Scooter: Prüfpflicht für Großhändler ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 42 für Großhändler: Batteriepass, QR und ear-Prüfung vor Weitergabe von E-Scooter-LMT ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-bike-hersteller/">Batteriepass-Pflicht für E-Bike-Hersteller: Produktion und QR ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Mittelständische E-Bike-Pack-Hersteller: Batteriepass, QR in der Linie und Art. 39-Daten bis 18.02.2027 für LMT.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-stromspeicher-hersteller/">Batteriepass-Pflicht für Stromspeicher-Hersteller: Checkliste ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Heim- und Gewerbespeicher über 2 kWh: Batteriepass, Art. 12 und Werkspflichten ab 18.02.2027 für mittelständische Hersteller.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-powerstation-speicher-daten-aus-pdf/">Batteriepass-Daten aus PDF für Powerstation und Speicher: Amazon-Eigenmarken ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stecker-Powerstations über 2 kWh brauchen ab 18.02.2027 einen Batteriepass. PDF-Lieferanten nach Anhang XIII für Amazon-Eigenmarken mappen.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-aus-pdf-erstellen-hersteller/">Batteriepass für Stromspeicher aus PDF: Hersteller-Workflow ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Rack-PDFs in Batteriepass für Werke: Anhang XIII, Art. 12 und KI-Extraktion ab 18.02.2027 für Speicher über 2 kWh.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-bussgeld-importeur/">Batteriepass Stromspeicher: Bußgelder für Importeure nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">13. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für Speicher-Importeure über 2 kWh: 10.000 € Pass/QR, 100.000 € ohne ear ab 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-aus-un-38-3-pruefbericht-erstellen/">Batteriepass aus UN-38.3-Prüfbericht: Feld-Mapping für E-Bike-Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">UN 38.3 ersetzt keinen Batteriepass. So mappen Importeure Prüfbericht-Felder auf Anhang XIII für E-Bike-Akkus bis 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-balkonkraftwerk-speicher/">Batteriepass für Balkonkraftwerk-Speicher: Industriebatterie-Pflicht für Amazon-Seller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stecker-Speicher über 2 kWh sind Industriebatterien: Batteriepass, Art. 12 und Amazon-Pflichten ab 18.02.2027 für Eigenmarken.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-bike-akku-amazon-eigenmarke-daten/">Batteriepass-Daten für E-Bike-Eigenmarken: Feld-Mapping, Lieferanten und Audit-Trail</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 39, Feld-Mapping und Audit-Trail: So sichern Amazon-Eigenmarken Pass-Daten für E-Bike-Akkus vor dem 18.02.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-e-scooter-bussgeld-importeur/">Batteriepass E-Scooter: Bußgelder und Haftung für Importeure nach § 60 BattDG</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">§ 60 BattDG für E-Scooter-Importeure: 10.000 € Pass/QR, 100.000 € ohne ear, 500.000 € nur Due Diligence ab 18.08.2027.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-bike-amazon/">Batteriepass-Pflicht für E-Bike-Akkus auf Amazon: Rechtliche Pflichten für FBA-Seller</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 44, Art. 62, FBA und Delisting: E-Bike-Eigenmarken brauchen ab 18.02.2027 Batteriepass, QR und stiftung-ear vor Versand.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-bike-importeur/">Batteriepass-Pflicht für E-Bike-Akkus: Was Importeure bis zum 18.02.2027 umsetzen müssen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Bike- und Leichtfahrzeug-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Ab 18.02.2027 braucht jeder E-Bike-Akku einen Batteriepass. Pflichtfelder, Haftung und Bußgelder für Importeure. Jetzt Checkliste prüfen.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-scooter-amazon/">Batteriepass-Pflicht für E-Scooter auf Amazon: FBA, Eigenmarke und Delisting-Risiko</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Art. 44, Art. 62 und FBA-Logistik: E-Scooter-Akkus brauchen ab 18.02.2027 Batteriepass, QR und stiftung-ear vor dem Listing.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-scooter-hersteller/">Batteriepass-Pflicht für E-Scooter-Hersteller: Produktion und QR ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Mittelständische Pack-Hersteller: Batteriepass, QR in der Linie und Art. 39-Daten bis 18.02.2027 für E-Scooter-LMT.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-e-scooter-importeur/">Batteriepass für E-Scooter-Akkus: Pflichten für Importeure ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · E-Scooter-Batterien (LMT)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">E-Scooter-Akkus brauchen ab 18.02.2027 einen Batteriepass und QR. Pflichtfelder, Zollrisiko und Bußgelder für Asia-Importeure im Überblick.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-pflicht-stromspeicher-importeur/">Batteriepass-Pflicht für Stromspeicher: Checkliste für Importeure ab 18.02.2027</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Stationäre Speicher über 2 kWh sind Industriebatterien mit Batteriepass ab 18.02.2027. Art. 12, QR und Bußgelder für Importeure erklärt.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/batteriepass-stromspeicher-aus-pdf-erstellen-importeur/">Batteriepass aus Speicher-PDFs: Extraktions-Workflow für Importeure</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">12. November 2026 · Stationäre Batteriespeicher (Industriebatterien &gt; 2 kWh)</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">IEC-, Brand- und Zell-PDFs in Passdaten für Industriebatterien &gt; 2 kWh überführen. Art. 12 und Anhang XIII für Importeure bis 18.02.2027.</p>
+            </article>
+          <!-- /pseo:article-list -->
+          </div>
+        </div>
+
+        <div class="section-card">
+          <h2>Aktuelle Artikel</h2>
+          <p>Neuste Beiträge zum Thema ESPR-Verordnung, Nachhaltigkeit und Compliance Updates.</p>
+          <div id="posts" class="post-list" style="margin-top: 1rem;">
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/dppflash-wird-mit-kleap-award-ausgezeichnet/">DPP-Flash wird mit Kleap Award ausgezeichnet</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">27. November 2026 · Unternehmen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Die Kleap-Community hat DPP-Flash zur Website des Monats gewählt — Anerkennung für unseren Webauftritt neben Entrepreneur Award, Global Recognition Award und Business Champion.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/ratgeber/digitaler-produktpass-praxisbeispiele-branchen/">Digitale Produktpässe: 5 Praxisbeispiele aus verschiedenen Branchen</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">11. November 2026 · Ratgeber</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Konkrete DPP-Muster für Batterie, Textil, Elektronik, Bau und Werkstoffe — ohne diese Beispiele als verbindliche Pflichtfeldliste zu missverstehen.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/dpp-flash-wdr-lokalzeit-koeln-2026/">DPP-Flash im WDR: Gründer Nico Bergstreiser live in der Lokalzeit Köln</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">8. November 2026 · Medien</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Drehtag am 5. November und Live-Auftritt am 6. November — KI-Start-up, Unternehmertum und Digitaler Produktpass bei WDR Lokalzeit aus Köln.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/dpp-flash-koelner-stadt-anzeiger-2026/">Kölner Stadt-Anzeiger: Porträt Nico Bergstreiser</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">3. Februar 2026 · Medien</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Klarstellung: Der KStA-Beitrag betraf ein separates KI-Projekt, nicht DPP-Flash — mit Kontext und Disclaimer.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/dpp-flash-business-champion-2026/">DPP-Flash als Business Champion ausgezeichnet</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">16. Oktober 2026 · Unternehmen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">DISQTrust und ntv würdigen unternehmerische Leistung, dritte Auszeichnung im Herbst 2026; Einladung zum Deutschen Exzellenz-Preis 2027 in Hamburg.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/">Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten?</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">30. September 2026 · Ratgeber</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Schrittweise DPP-Pflicht, Batterien ab 18. Februar 2027, 10 Vorbereitungsschritte, Checkliste und FAQ für Hersteller und KMU.</p>
+            </article>
+            <article style="margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+              <h3 style="margin:0 0 0.5rem;font-size:1.15rem;font-weight:800">
+                <a href="/blog/zwei-auszeichnungen-dpp-flash-2026/">Zwei Auszeichnungen in einer Woche: Anerkennung für unsere Arbeit an DPP-Flash</a>
+              </h3>
+              <p style="margin:0 0 0.35rem;color:#9AA6B9;font-size:0.9rem;font-weight:600">29. September 2026 · Unternehmen</p>
+              <p style="margin:0;color:var(--muted);font-weight:600;line-height:1.55">Entrepreneur Award 2026 (Automotive Technology) und Global Recognition Award für Co-Founder Nico Bergstreiser.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-legal" id="impressum">
+          <p>Julian Gräfen | Pfarrer-Reinartz-Str. 11 | 53925 Kall</p>
+          <p>E-Mail: <a href="mailto:kontakt@dppflash.de">kontakt@dppflash.de</a></p>
+        </div>
+        <div class="footer-social" aria-label="Social Media">
+          <a class="social-btn" href="https://www.linkedin.com/company/dpp-flash/" target="_blank" rel="noopener noreferrer" aria-label="DPP-Flash auf LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a-2.116 2.116 0 0 1-2.063-2.065 2.116 2.116 0 0 1 2.063-2.064 2.11 2.11 0 0 1 2.064 2.063 2.116 2.116 0 0 1-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a class="social-btn" href="https://www.instagram.com/dppflash.de?stkn=ZWpsYmR3ZW1wMzlo" target="_blank" rel="noopener noreferrer" aria-label="DPP-Flash auf Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a class="social-btn" href="https://x.com/dppflash?s=11" target="_blank" rel="noopener noreferrer" aria-label="DPP-Flash auf X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a class="social-btn" href="https://www.facebook.com/share/14qSuesCs5S/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="DPP-Flash auf Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a class="social-btn" href="https://youtube.com/@dpp-flash?si=iwCJUt9Vmsm2CpRL" target="_blank" rel="noopener noreferrer" aria-label="DPP-Flash auf YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+
+        <nav class="footer-nav" aria-label="Rechtliches">
+          <a href="/impressum.html">Impressum</a>
+          <a href="/datenschutz.html">Datenschutzerklärung</a>
+          <a href="/agb.html">Allgemeine Geschäftsbedingungen (AGB)</a>
+          <a href="/partner/">Partnerprogramm (Affiliate)</a>
+        </nav>
+
+
+        <div class="footer-actions">
+          <a href="/">← Zurück zur Startseite</a>
+        </div>
+      </div>
+      <p class="footer-copyright">© 2026 DPP-Flash | Alle Rechte vorbehalten</p>
+    </div>
+  </footer>
+<script src="/assets/blog-sort-posts.js" defer></script>
+<!-- cookie-banner:inline -->
+<script>
+"use strict";(()=>{var l="dpp_cookie_notice_v1",m={de:{title:"Wir verwenden erforderliche Cookies \u{1F36A}",body:"Wir verwenden ausschlie\xDFlich technisch erforderliche Cookies, die f\xFCr den sicheren und zuverl\xE4ssigen Betrieb von DPP-Flash notwendig sind. Diese Cookies k\xF6nnen nicht deaktiviert werden.",privacyLead:"Weitere Informationen finden Sie in unserer",privacyLink:"Datenschutzerkl\xE4rung",accept:"Verstanden"},en:{title:"We use essential cookies \u{1F36A}",body:"We only use technically essential cookies required for the secure and reliable operation of DPP-Flash. These cookies cannot be disabled.",privacyLead:"For more information, see our",privacyLink:"Privacy policy",accept:"Got it"}};function b(){let e=window.DppI18n?.getLang?.();return e==="en"||e==="de"?e:document.documentElement.lang?.slice(0,2)?.toLowerCase()==="en"?"en":"de"}function c(e,n){let i=`cookie.${e}`,t=window.DppI18n?.t?.(i);return t&&t!==i?t:m[n]?.[e]??m.de[e]}function k(){let e=window.location.pathname||"/";return e.includes("/blog/")&&!e.startsWith("/blog/"),"/datenschutz.html"}function h(){try{if(localStorage.getItem(l)==="1")return}catch{}let e=b(),n=document.createElement("div");n.className="cookie-banner",n.id="cookieBanner",n.setAttribute("role","dialog"),n.setAttribute("aria-modal","false"),n.setAttribute("aria-labelledby","cookieBannerTitle"),n.setAttribute("aria-describedby","cookieBannerDesc");let i=document.createElement("div");i.className="cookie-banner__inner";let t=document.createElement("div");t.className="cookie-banner__copy";let a=document.createElement("p");a.className="cookie-banner__title",a.id="cookieBannerTitle",a.textContent=c("title",e);let r=document.createElement("p");r.className="cookie-banner__text",r.id="cookieBannerDesc",r.textContent=c("body",e);let d=document.createElement("p");d.className="cookie-banner__text cookie-banner__privacy";let s=document.createElement("a");s.href=k(),s.className="cookie-banner__link",s.textContent=c("privacyLink",e),d.append(`${c("privacyLead",e)} `,s,"."),t.append(a,r,d);let o=document.createElement("button");o.type="button",o.className="cookie-banner__accept btn-faq-primary",o.textContent=c("accept",e),i.append(t,o),n.appendChild(i),document.body.appendChild(n);function p(){try{localStorage.setItem(l,"1")}catch{}n.classList.remove("is-visible"),n.classList.add("is-hidden"),window.setTimeout(()=>n.remove(),320)}o.addEventListener("click",p),requestAnimationFrame(()=>{n.classList.add("is-visible")})}function u(){h()}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",u):u();})();
+</script>
+<!-- /cookie-banner:inline -->
+</body>
+</html>

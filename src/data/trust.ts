@@ -3,11 +3,12 @@
 //  - Presse nur, wenn der Beitrag tatsächlich DPP-Flash betrifft.
 //    Kölner Stadt-Anzeiger NICHT aufnehmen: Der Beitrag (03.02.2026) betraf ein separates KI-Projekt,
 //    siehe blog/dpp-flash-koelner-stadt-anzeiger-2026/.
-//  - Keine Vanity-Awards, keine Verzeichnisse, keine Affiliate-Programme.
+//  - Keine Vanity-Awards. Verzeichnis-Einträge nur in der Partnerleiste über dem Footer (DIRECTORY_BADGES).
 // Logos liegen monochrom (Navy, transparent) unter src/components/landing/assets.
 import type { StaticImageData } from 'next/image';
 import kutting from '@/components/landing/assets/partner-kutting.png';
 import laraJohanna from '@/components/landing/assets/partner-lara-johanna.png';
+import einslive from '@/components/landing/assets/press-1live.png';
 import wdr from '@/components/landing/assets/press-wdr.png';
 import { EXTERNAL } from './site';
 
@@ -30,6 +31,12 @@ export const PRESS_LOGOS: TrustLogo[] = [
     logo: wdr,
     href: EXTERNAL.wdrArticle,
   },
+  {
+    id: '1live',
+    name: '1LIVE',
+    logo: einslive,
+    href: EXTERNAL.einslive,
+  },
 ];
 
 /**
@@ -49,4 +56,25 @@ export const PARTNER_LOGOS: TrustLogo[] = [
     logo: kutting,
     href: EXTERNAL.kutting,
   },
+];
+
+/** Verzeichnis-Badge (externes Bild des Anbieters), in der Partnerleiste monochrom dargestellt. */
+export interface DirectoryBadge {
+  name: string;
+  href: string;
+  src: string;
+  width: number;
+  height: number;
+}
+
+/** Einträge aus der alten Website-Version („Eingetragen in“). */
+export const DIRECTORY_BADGES: DirectoryBadge[] = [
+  { name: 'TinyLaunch', href: 'https://tinylaunch.com', src: 'https://tinylaunch.com/tinylaunch_badge_1.svg', width: 280, height: 64 },
+  { name: 'Fazier', href: 'https://fazier.com/launches/dppflash.de', src: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=dark', width: 250, height: 56 },
+  { name: 'StartupBase', href: 'https://startupbase.io/products/dpp-flash', src: 'https://statics.startupbase.io/site/badges/featured-on-sb-dark.svg', width: 200, height: 55 },
+  { name: 'LaunchNest', href: 'https://launchnest.io/p/dpp-l-sung-f-r-kmu-digitaler-produktpass-einfach-erstellen', src: 'https://launchnest.io/badge/dpp-l-sung-f-r-kmu-digitaler-produktpass-einfach-erstellen.svg?variant=featured', width: 220, height: 56 },
+  { name: 'Nick Launches', href: 'https://nicklaunches.com/products/dpp-flash/', src: 'https://nicklaunches.com/badges/featured-dark.png', width: 244, height: 56 },
+  { name: 'Twelve Tools', href: 'https://twelve.tools', src: 'https://twelve.tools/badge1-light.svg', width: 148, height: 40 },
+  { name: 'Expertenmarkt', href: 'https://www.expertenmarkt.de/experte/dpp-flash-kall', src: '/assets/expertenmarkt-logo.png', width: 72, height: 72 },
+  { name: 'webwiki', href: 'https://webwiki.de/dppflash.de', src: 'https://webwiki.de/siegel.webp', width: 150, height: 150 },
 ];

@@ -78,7 +78,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
         <ComparisonSection comparison={content.comparison} />
         <StandardsSection standards={content.standards} architecture={ARCHITECTURE_FLOW[locale]} />
         <EsprRoadmap roadmap={content.roadmap} />
-        <FaqSection faq={content.faq} />
+        <FaqSection faq={content.faq} locale={locale} />
         <ContactSection contact={content.contact} locale={locale} />
       </main>
 

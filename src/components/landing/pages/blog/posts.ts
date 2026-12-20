@@ -1,13 +1,15 @@
 // Blog-Quelle für die Next-Routen /blog/…
-// - pSEO-Artikel: Metadaten aus content/blog/*.json, Text aus dem bereits gerenderten blog/<slug>/index.html
-// - Handgeschriebene Beiträge und Ratgeber: Metadaten und Text aus dem statischen HTML
+// - pSEO-Artikel: Metadaten aus content/blog/*.json, Text aus content/blog-source/<slug>/index.html
+// - Handgeschriebene Beiträge und Ratgeber: Metadaten und Text aus dem statischen HTML in content/blog-source
+// content/blog-source ist der Stand der alten statischen Seiten. Nicht aus blog/ lesen: Dort liegt seit
+// dem Static Export die gerenderte Next-Ausgabe – ein erneuter Build fände darin keinen Artikeltext.
 // So bleiben URLs und Inhalte identisch; nur die Darstellung wird neu.
 import fs from 'node:fs';
 import path from 'node:path';
 import { cache } from 'react';
 
 const ROOT = process.cwd();
-const BLOG_DIR = path.join(ROOT, 'blog');
+const BLOG_DIR = path.join(ROOT, 'content', 'blog-source');
 const JSON_DIR = path.join(ROOT, 'content', 'blog');
 
 export type PostKind = 'pseo' | 'ratgeber' | 'news';

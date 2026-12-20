@@ -12,16 +12,14 @@ export interface BusinessPhone {
 interface ContactConfig {
   email: string;
   /**
-   * Festnetz- bzw. Geschäftsnummer mit Ortsvorwahl. `null` blendet die Telefonzeile aus,
-   * bis eine Geschäftsnummer vorliegt (keine Mobilnummer verwenden).
+   * Geschäftsnummer (Vorwahl + Rufnummer). `null` blendet die Telefonzeile aus.
    */
   phone: BusinessPhone | null;
 }
 
 export const CONTACT_CONFIG: ContactConfig = {
   email: 'kontakt@dppflash.de',
-  // TODO: Geschäftsnummer eintragen, z. B. { areaCode: '2441', subscriber: '123 45-0' }
-  phone: null,
+  phone: { areaCode: '15679', subscriber: '762646' },
 };
 
 /** DIN 5008 international: „+49 2441 123 45-0“. */
@@ -37,7 +35,8 @@ export const formatPhoneHref = ({ areaCode, subscriber }: BusinessPhone) =>
  */
 export const SITE_FLAGS = {
   showCareers: true,
-  showInvestors: false,
+  showInvestors: true,
+  showPartnerProgram: true,
 } as const;
 
 export const SITE_URL = 'https://dppflash.de';
@@ -53,6 +52,8 @@ export const ROUTES = {
   about: '/ueber-uns/',
   careers: '/karriere/',
   investors: '/investoren/',
+  /** Partner-/Affiliate-Programm (statische Seite aus dem Repo-Root). */
+  partnerProgram: '/partner/',
   ratgeber: '/blog/ratgeber/',
   /** Trust- & Security-Center (Grundgerüst: Hosting, Unterauftragsverarbeiter, AVV, NDA). */
   security: '/security/',
@@ -71,6 +72,7 @@ export const EXTERNAL = {
     'https://www.ardmediathek.de/video/lokalzeit-aus-koeln/wdr-lokalzeit-aus-koeln-oder-06-11-2026/wdr-koeln/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzM0MmQ0N2YtYWU2Ni00YzZiLWJjMmYtNDllZGQ3ZDkwMjgw',
   laraJohanna: 'https://laraundjohanna.de/',
   kutting: 'https://kutting.work/',
+  einslive: 'https://www1.wdr.de/radio/1live/index.html',
 } as const;
 
 /** Sprungmarken der Sektionen – gemeinsam genutzt von Header, Sektionen und Footer. */

@@ -429,6 +429,7 @@ export const en: LandingContent = {
           { label: 'About us', href: ROUTES.about },
           ...(SITE_FLAGS.showCareers ? [{ label: 'Careers', href: ROUTES.careers }] : []),
           ...(SITE_FLAGS.showInvestors ? [{ label: 'Investors', href: ROUTES.investors }] : []),
+          ...(SITE_FLAGS.showPartnerProgram ? [{ label: 'Partner program', href: ROUTES.partnerProgram }] : []),
           { label: 'Contact', href: homeAnchor(ANCHORS.contact, 'en') },
         ],
       },

@@ -108,6 +108,12 @@ const de: SiteNavigation = {
         ...(SITE_FLAGS.showCareers
           ? [{ label: 'Karriere', href: ROUTES.careers, description: 'Aktuell keine offenen Stellen · Initiativbewerbung' }]
           : []),
+        ...(SITE_FLAGS.showInvestors
+          ? [{ label: 'Investoren', href: ROUTES.investors, description: 'Geschäftsmodell, Markt und Kontakt' }]
+          : []),
+        ...(SITE_FLAGS.showPartnerProgram
+          ? [{ label: 'Partnerprogramm', href: ROUTES.partnerProgram, description: 'Kunden empfehlen und Provision erhalten' }]
+          : []),
       ],
     },
   ],
@@ -177,6 +183,12 @@ const en: SiteNavigation = {
         { label: 'Contact and demo appointment', href: homeAnchor(ANCHORS.contact, 'en'), description: 'Form, email, NDA on request' },
         ...(SITE_FLAGS.showCareers
           ? [{ label: 'Careers', href: ROUTES.careers, description: 'No open positions · speculative applications (German)' }]
+          : []),
+        ...(SITE_FLAGS.showInvestors
+          ? [{ label: 'Investors', href: ROUTES.investors, description: 'Business model, market and contact (German)' }]
+          : []),
+        ...(SITE_FLAGS.showPartnerProgram
+          ? [{ label: 'Partner program', href: ROUTES.partnerProgram, description: 'Refer customers and earn commission (German)' }]
           : []),
       ],
     },
