@@ -295,9 +295,14 @@ body{
 
 .site-header__menu-btn{
   display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
   margin-left:0;
+  padding:0;
   width:40px;
   height:40px;
+  min-width:40px;
   border-radius:10px;
   border:1px solid rgba(255,255,255,0.08);
   background:rgba(255,255,255,0.04);
@@ -490,9 +495,9 @@ body.nav-open .nav-mobile{display:flex;pointer-events:auto}
 .nav-mobile .nav-link:hover{background:rgba(124,92,255,0.06);border-radius:8px;padding-left:8px}
 .nav-mobile .nav-note{color:var(--muted);font-size:0.95rem}
 
-/* small screen: show nav-toggle */
+/* hide legacy nav-toggle on wider screens; keep header menu button until desktop nav */
 @media (min-width:700px){
-  .nav-toggle{display:none}
+  .nav-toggle:not(.site-header__menu-btn){display:none}
 }
 
 
@@ -3972,6 +3977,54 @@ html:lang(fr) .benefits-intro{
 .social-btn svg{width:20px;height:20px;display:block;fill:currentColor}
 .social-btn:hover{transform:translateY(-3px);background:var(--accent-grad);color:#061022}
 .social-btn:focus{outline:2px solid rgba(124,92,255,0.18);outline-offset:2px}
+
+/* mobile header: keep logo, language switch, and menu inside the bar */
+@media (max-width:1023px){
+  .site-header__inner{
+    width:100%;
+    max-width:100%;
+    padding-inline:10px 8px;
+    gap:clamp(6px,2vw,10px);
+  }
+
+  .site-header.is-scrolled .site-header__inner,
+  .site-header__inner.is-compact{
+    width:100%;
+    max-width:100%;
+  }
+
+  .site-header__start{
+    flex:1 1 auto;
+    min-width:0;
+    overflow:hidden;
+  }
+
+  .logo__img{
+    height:clamp(38px,10.5vw,52px);
+    max-width:min(48vw,210px);
+    object-position:left center;
+  }
+
+  .site-header__end{
+    gap:6px;
+    flex-shrink:0;
+  }
+
+  .lang-switch{
+    flex-shrink:1;
+    min-width:0;
+    max-width:max-content;
+  }
+
+  .lang-switch-btn{
+    padding:6px 6px;
+    font-size:0.68rem;
+  }
+
+  .nav-toggle.site-header__menu-btn{
+    margin-left:0;
+  }
+}
 
 /* small screens */
 @media (min-width:900px){
