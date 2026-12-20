@@ -54,7 +54,7 @@ body {
   z-index: 2;
 }
 
-/* Animated background — ColorBends shader container */
+/* Animated background, ColorBends shader container */
 .color-bends-container,
 .bg-canvas {
   position: fixed;
@@ -140,7 +140,7 @@ a:hover {
   background-clip: unset;
 }
 
-/* Site Header — inherits liquid glass from /style.css */
+/* Site Header, inherits liquid glass from /style.css */
 .site-header {
   z-index: 100;
 }

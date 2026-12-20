@@ -1,0 +1,518 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+5:I[4431,[],"OutletBoundary"]
+7:I[5278,[],"AsyncMetadataOutlet"]
+9:I[4431,[],"ViewportBoundary"]
+b:I[4431,[],"MetadataBoundary"]
+c:"$Sreact.suspense"
+e:I[7150,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/586e57b3d60ee73a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/abf18ca06aa7e40e.css","style"]
+:HL["/_next/static/css/15e2f03341e60b8d.css","style"]
+0:{"P":null,"b":"ian7rLHRkzWSrfuusmekW","p":"","c":["","blog","ratgeber","digitaler-produktpass-2027-unternehmen-vorbereiten",""],"i":false,"f":[[["",{"children":["blog",{"children":["ratgeber",{"children":[["slug","digitaler-produktpass-2027-unternehmen-vorbereiten","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/abf18ca06aa7e40e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/15e2f03341e60b8d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"de","suppressHydrationWarning":true,"className":"font-sans __variable_8eaea4","children":["$","body",null,{"className":"__className_7c7bf3","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["ratgeber",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","digitaler-produktpass-2027-unternehmen-vorbereiten","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L4",null,["$","$L5",null,{"children":["$L6",["$","$L7",null,{"promise":"$@8"}]]}]]}],{},null,false]},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$L9",null,{"children":"$La"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lb",null,{"children":["$","div",null,{"hidden":true,"children":["$","$c",null,{"fallback":null,"children":"$Ld"}]}]}]]}],false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+f:I[3352,["883","static/chunks/883-4bd0c01c74a0efa2.js","271","static/chunks/271-5d7fcdddc647952c.js","564","static/chunks/564-fb8b790078507b31.js","28","static/chunks/app/blog/ratgeber/%5Bslug%5D/page-4723f97d3e090a9a.js"],"default"]
+4:["$","div",null,{"lang":"de","className":"min-h-screen bg-surface text-ink antialiased","children":[["$","a",null,{"href":"#inhalt","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-ctl focus:bg-brand focus:px-4 focus:py-2 focus:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Zum Inhalt springen"}],[["$","div",null,{"className":"border-b border-line bg-surface-muted text-xs","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 flex h-8 items-center justify-between gap-6","children":[["$","a",null,{"href":"/readiness-check/","className":"group flex min-w-0 items-center gap-2 rounded-ctl text-ink-muted transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"className":"tabular-nums truncate text-ink","children":[["$","span",null,{"className":"hidden md:inline","children":"EU-Batterieverordnung (EU) 2023/1542 · Stichtag 18.02.2027"}],["$","span",null,{"className":"md:hidden","children":"Stichtag 18.02.2027"}]]}],["$","span",null,{"aria-hidden":"true","className":"text-line-strong","children":"·"}],["$","span",null,{"className":"flex shrink-0 items-center gap-1 font-medium text-brand group-hover:text-brand-hover","children":["Zum Readiness-Check",["$","$Lf",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3 transition-transform group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]]}]]}],["$","div",null,{"className":"hidden items-center gap-5 lg:flex","children":[["$","nav",null,{"aria-label":"Service-Navigation","children":["$","ul",null,{"className":"flex items-center gap-5","children":[["$","li","/blog/ratgeber/",{"children":["$","a",null,{"href":"/blog/ratgeber/","className":"rounded-ctl text-ink-muted transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Dokumentation"}]}],["$","li","/security/",{"children":["$","a",null,{"href":"/security/","className":"rounded-ctl text-ink-muted transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Sicherheit"}]}],["$","li","/#kontakt",{"children":["$","a",null,{"href":"/#kontakt","className":"rounded-ctl text-ink-muted transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Kontakt"}]}]]}]}],["$","nav",null,{"aria-label":"Sprache wählen","className":"border-l border-line pl-5","children":["$","ul",null,{"className":"tabular-nums flex items-center gap-1.5","children":[["$","li","de",{"className":"flex items-center gap-1.5","children":[false,["$","a",null,{"href":"/","hrefLang":"de","lang":"de","title":"Deutsch","aria-current":"page","className":"rounded-ctl transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand font-semibold text-ink","children":"DE"}]]}],["$","li","en",{"className":"flex items-center gap-1.5","children":[["$","span",null,{"aria-hidden":"true","className":"text-line-strong","children":"|"}],["$","a",null,{"href":"/en/","hrefLang":"en","lang":"en","title":"English","aria-current":"$undefined","className":"rounded-ctl text-ink-muted transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"EN"}]]}]]}]}]]}]]}]}],["$","header",null,{"className":"sticky top-0 z-40 border-b border-line bg-surface","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 relative flex h-16 items-center justify-between gap-6","children":[["$","a",null,{"href":"/","aria-label":"DPP-Flash – zur Startseite","className":"inline-flex shrink-0 items-center rounded-ctl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"$L10"}],"$L11","$L12"]}]}]],"$L13","$L14"]}]
+15:I[1356,["883","static/chunks/883-4bd0c01c74a0efa2.js","271","static/chunks/271-5d7fcdddc647952c.js","564","static/chunks/564-fb8b790078507b31.js","28","static/chunks/app/blog/ratgeber/%5Bslug%5D/page-4723f97d3e090a9a.js"],"Image"]
+16:I[7770,["883","static/chunks/883-4bd0c01c74a0efa2.js","271","static/chunks/271-5d7fcdddc647952c.js","564","static/chunks/564-fb8b790078507b31.js","28","static/chunks/app/blog/ratgeber/%5Bslug%5D/page-4723f97d3e090a9a.js"],"MainNav"]
+17:I[1131,["883","static/chunks/883-4bd0c01c74a0efa2.js","271","static/chunks/271-5d7fcdddc647952c.js","564","static/chunks/564-fb8b790078507b31.js","28","static/chunks/app/blog/ratgeber/%5Bslug%5D/page-4723f97d3e090a9a.js"],"MobileNav"]
+10:["$","$L15",null,{"src":{"src":"/_next/static/media/logo-mono.9ade8bb7.png","height":188,"width":899,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAACCAMAAABSSm3fAAAADFBMVEUJEB8JER8KEhwJEh8GbjFqAAAABHRSTlM4RQ1QLpjWRgAAAAlwSFlzAAALEgAACxIB0t1+/AAAABdJREFUCJljYGZiZGRgZGBgYGYCkYyMAAC9ABFjStLHAAAAAElFTkSuQmCC","blurWidth":8,"blurHeight":2},"alt":"","priority":true,"className":"h-7 w-auto sm:h-8"}]
+11:["$","$L16",null,{"navigation":{"utility":{"label":"Service-Navigation","notice":{"text":"EU-Batterieverordnung (EU) 2023/1542 · Stichtag 18.02.2027","short":"Stichtag 18.02.2027","cta":"Zum Readiness-Check","href":"/readiness-check/"},"links":[{"label":"Dokumentation","href":"/blog/ratgeber/"},{"label":"Sicherheit","href":"/security/"},{"label":"Kontakt","href":"/#kontakt"}]},"main":[{"kind":"group","label":"Plattform","intro":{"text":"So entstehen Batteriepässe aus Ihren vorhandenen Dokumenten.","link":{"label":"Plattform im Überblick","href":"/#plattform"}},"items":[{"label":"Beispiel-Batteriepass ansehen","href":"/p/voltstride-720/","description":"Fertiger Pass, wie er nach dem QR-Scan erscheint"},{"label":"Daten automatisch aus PDFs erfassen","href":"/plattform/ingestion/","description":"Wie Werte aus Datenblättern übernommen werden"},{"label":"Fehlende Daten bei Zulieferern anfordern","href":"/#lieferanten","description":"Upload-Link ohne Konto für Ihre Lieferanten"},{"label":"Nutzen für Einkauf, QM und Geschäftsführung","href":"/#rollen","description":"Was jede Abteilung konkret gewinnt"}]},{"kind":"group","label":"Standards","intro":{"text":"Welche Normen wir abbilden und wie Ihre Daten geschützt sind.","link":{"label":"Alle Standards","href":"/#standards"}},"items":[{"label":"Datenfluss vom Dokument zum QR-Code","href":"/#architektur","description":"Systemaufbau in drei Stufen"},{"label":"Sicherheit, Hosting und Dienstleister","href":"/security/","description":"Trust- & Security-Center"},{"label":"Vertrag zur Auftragsverarbeitung (AVV)","href":"/security/#avv","description":"Inhalte nach Art. 28 DSGVO"}]},{"kind":"link","label":"Branchen","href":"/#branchen"},{"kind":"link","label":"Preise","href":"/pricing/"},{"kind":"link","label":"Blog","href":"/blog/"},{"kind":"group","label":"Unternehmen","intro":{"text":"Wer hinter DPP-Flash steht und wie Sie uns erreichen.","link":{"label":"Über uns","href":"/ueber-uns/"}},"items":[{"label":"Kontakt und Demo-Termin","href":"/#kontakt","description":"Formular, E-Mail, NDA auf Wunsch"},{"label":"Karriere","href":"/karriere/","description":"Aktuell keine offenen Stellen · Initiativbewerbung"}]}],"account":{"signIn":{"label":"Anmelden","href":"/login/"},"demo":{"label":"Demo anfragen","href":"/#kontakt"}},"overviewLabel":"Überblick","submenuLabel":"Untermenü","serviceTitle":"Service"},"label":"Hauptnavigation"}]
+12:["$","div",null,{"className":"flex items-center gap-2 sm:gap-3","children":[["$","a",null,{"href":"/login/","className":"hidden h-10 items-center rounded-ctl px-3 text-sm font-medium text-ink-muted transition-colors hover:text-ink sm:inline-flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Anmelden"}],["$","a",null,{"className":"items-center justify-center gap-2 whitespace-nowrap rounded-ctl font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60 bg-brand text-white hover:bg-brand-hover h-10 px-4 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand hidden sm:inline-flex","href":"/#kontakt","children":"Demo anfragen"}],["$","$L17",null,{"navigation":"$11:props:navigation","header":{"homeLabel":"DPP-Flash – zur Startseite","navLabel":"Hauptnavigation","menuOpen":"Menü öffnen","menuClose":"Menü schließen","languageLabel":"Sprache wählen"},"locale":"de"}]]}]
+18:Td6d,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist der DPP ab 2027 für alle Produkte Pflicht?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Digitale Produktpass wird schrittweise für bestimmte Produktgruppen eingeführt. Welche Produkte betroffen sind und ab wann konkrete Pflichten gelten, hängt von der jeweiligen EU-Rechtsgrundlage und Produktgruppe ab."}},{"@type":"Question","name":"Ab wann ist der DPP Pflicht?","acceptedAnswer":{"@type":"Answer","text":"Ein wichtiger Stichtag ist der 18. Februar 2027. Ab diesem Datum gelten DPP-Anforderungen für bestimmte Batterien. Für andere Produktgruppen gelten andere Zeitpläne."}},{"@type":"Question","name":"Müssen KMU einen DPP erstellen?","acceptedAnswer":{"@type":"Answer","text":"KMU sind nicht pauschal von DPP-Anforderungen ausgenommen. Entscheidend ist, ob ihre konkreten Produkte unter die jeweilige EU-Regelung fallen."}},{"@type":"Question","name":"Was muss in einem DPP stehen?","acceptedAnswer":{"@type":"Answer","text":"Das hängt von der jeweiligen Produktgruppe und den geltenden gesetzlichen Anforderungen ab. Je nach Produkt können beispielsweise Informationen zu Materialien, Herkunft, Nachhaltigkeit, Reparierbarkeit, Wiederverwendung, Recycling oder weiteren Produkteigenschaften erforderlich sein."}},{"@type":"Question","name":"Ist ein QR-Code ein Digital Product Passport?","acceptedAnswer":{"@type":"Answer","text":"Nein. Ein QR-Code kann als Datenträger beziehungsweise Zugang zu einem DPP dienen. Der Digitale Produktpass selbst umfasst die dahinterliegenden strukturierten Produktinformationen und die damit verbundenen technischen Anforderungen."}},{"@type":"Question","name":"Wo werden die Daten des DPP gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Die Architektur des EU-Systems ist dezentral. Das EU-DPP-Register speichert insbesondere Registrierungsdaten, Identifikatoren und bestimmte Metadaten, während die detaillierten Produktinformationen grundsätzlich beim jeweiligen Wirtschaftsakteur oder einem DPP-Dienstleister gespeichert werden können."}},{"@type":"Question","name":"Gibt es bereits ein EU-DPP-Register?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Europäische Kommission hat das Digital Product Passport Registry am 20. Juli 2026 operativ gestartet. Zusätzlich steht eine Testumgebung zur Verfügung."}},{"@type":"Question","name":"Können Unternehmen einen DPP selbst erstellen?","acceptedAnswer":{"@type":"Answer","text":"Grundsätzlich hängt die konkrete Umsetzung von den jeweiligen Anforderungen ab. Unternehmen können DPP-Prozesse selbst entwickeln oder spezialisierte Software und DPP-Dienstleister einsetzen."}},{"@type":"Question","name":"Kann KI bei der Erstellung helfen?","acceptedAnswer":{"@type":"Answer","text":"Ja. KI kann unter anderem bei der Extraktion und Strukturierung von Informationen aus Dokumenten helfen. Die automatisierte Verarbeitung ersetzt jedoch nicht die Verantwortung des Unternehmens für die Richtigkeit der relevanten Produktdaten."}},{"@type":"Question","name":"Was sollten Unternehmen jetzt tun?","acceptedAnswer":{"@type":"Answer","text":"Unternehmen sollten zunächst prüfen, ob und wann ihre Produkte von DPP-Anforderungen betroffen sein können. Anschließend sollten sie Produktdaten, Lieferantendaten, bestehende IT-Systeme und interne Verantwortlichkeiten analysieren und einen Pilotprozess aufbauen."}}]}13:["$","main",null,{"id":"inhalt","className":"m-0 max-w-none p-0 [overflow-wrap:normal] [word-break:normal]","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten?\",\"description\":\"Digitaler Produktpass 2027: Schrittweise DPP-Pflicht, Batterien ab 18. Februar 2027. Was Unternehmen jetzt bei Produktdaten, Lieferkette und IT vorbereiten müssen.\",\"datePublished\":\"2026-09-30\",\"dateModified\":\"2026-09-30\",\"inLanguage\":\"de-DE\",\"articleSection\":\"Ratgeber\",\"mainEntityOfPage\":\"https://dppflash.de/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/\",\"author\":{\"@type\":\"Organization\",\"name\":\"DPP-Flash\",\"url\":\"https://dppflash.de\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"DPP-Flash\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://dppflash.de/favico.jpg\"}}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19","$L1a","$L1b","$L1c"]}]
+14:["$","footer",null,{"className":"border-t border-line bg-surface-muted","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 py-12 sm:py-14","children":[["$","div",null,{"className":"grid gap-10 lg:grid-cols-12","children":[["$","div",null,{"className":"lg:col-span-4","children":[["$","a",null,{"href":"/","aria-label":"DPP-Flash – zur Startseite","className":"inline-flex shrink-0 items-center rounded-ctl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":["$","$L15",null,{"src":"$10:props:src","alt":"","priority":false,"className":"h-7 w-auto sm:h-8"}]}],["$","p",null,{"className":"mt-4 max-w-xs text-sm leading-relaxed text-ink-muted","children":"Digitale Batteriepässe für Hersteller und Importeure."}]]}],["$","nav",null,{"aria-label":"Fußzeilen-Navigation","className":"lg:col-span-8","children":["$","div",null,{"className":"grid grid-cols-2 gap-8 sm:grid-cols-4","children":[["$","div","Produkt",{"children":[["$","h2",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Produkt"}],["$","ul",null,{"className":"mt-4 space-y-2.5 text-sm","children":[["$","li","Plattform",{"children":["$","a",null,{"href":"/#plattform","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Plattform"}]}],["$","li","KI-Ingestion",{"children":["$","a",null,{"href":"/plattform/ingestion/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"KI-Ingestion"}]}],["$","li","Preise",{"children":["$","a",null,{"href":"/pricing/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Preise"}]}],["$","li","Beispiel-Batteriepass",{"children":["$","a",null,{"href":"/p/voltstride-720/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Beispiel-Batteriepass"}]}],["$","li","Interaktive Demo",{"children":["$","a",null,{"href":"/demo/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Interaktive Demo"}]}]]}]]}],["$","div","Ressourcen",{"children":[["$","h2",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Ressourcen"}],["$","ul",null,{"className":"mt-4 space-y-2.5 text-sm","children":[["$","li","Blog",{"children":["$","a",null,{"href":"/blog/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Blog"}]}],["$","li","Readiness-Check",{"children":["$","a",null,{"href":"/readiness-check/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Readiness-Check"}]}],["$","li","Standards",{"children":["$","a",null,{"href":"/#standards","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Standards"}]}],["$","li","FAQ",{"children":["$","a",null,{"href":"/#faq","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"FAQ"}]}]]}]]}],["$","div","Unternehmen",{"children":[["$","h2",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Unternehmen"}],["$","ul",null,{"className":"mt-4 space-y-2.5 text-sm","children":[["$","li","Über uns",{"children":["$","a",null,{"href":"/ueber-uns/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Über uns"}]}],"$L1d","$L1e"]}]]}],"$L1f"]}]}]]}],"$L20"]}]}]
+19:["$","section",null,{"aria-labelledby":"page-title","className":"bg-surface pb-12 pt-8 sm:pb-16 sm:pt-10","children":["$undefined",["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Startseite\",\"item\":\"https://dppflash.de/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://dppflash.de/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ratgeber\",\"item\":\"https://dppflash.de/blog/ratgeber/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten?\",\"item\":\"https://dppflash.de/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/\"}]}"}}],["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 relative","children":[["$","nav",null,{"aria-label":"Brotkrumen","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5 text-sm text-ink-muted","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[false,["$","a",null,{"href":"/","className":"rounded-ctl hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Startseite"}]]}],["$","li","/blog/",{"className":"flex items-center gap-1.5","children":[["$","$Lf",null,{"ref":"$undefined","icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"size-3.5 text-slate-400","strokeWidth":1.5,"aria-hidden":true}],["$","a",null,{"href":"/blog/","className":"rounded-ctl hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Blog"}]]}],["$","li","/blog/ratgeber/",{"className":"flex items-center gap-1.5","children":[["$","$Lf",null,{"ref":"$undefined","icon":"$19:props:children:2:props:children:0:props:children:props:children:1:props:children:0:props:icon","className":"size-3.5 text-slate-400","strokeWidth":1.5,"aria-hidden":true}],["$","a",null,{"href":"/blog/ratgeber/","className":"rounded-ctl hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Ratgeber"}]]}],["$","li","/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/",{"className":"flex items-center gap-1.5","children":[["$","$Lf",null,{"ref":"$undefined","icon":"$19:props:children:2:props:children:0:props:children:props:children:1:props:children:0:props:icon","className":"size-3.5 text-slate-400","strokeWidth":1.5,"aria-hidden":true}],["$","span",null,{"aria-current":"page","className":"line-clamp-1 text-ink","children":"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten?"}]]}]]}]}],["$","div",null,{"className":"mt-8 grid grid-cols-1 gap-10 sm:mt-10","children":[["$","div",null,{"className":"max-w-4xl","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Ratgeber"}],["$","h1",null,{"id":"page-title","className":"mt-4 text-[2.25rem] leading-[1.08] sm:text-5xl lg:text-[3.25rem] font-semibold text-ink text-balance tracking-[-0.035em]","children":"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten?"}],"$undefined",["$","ul",null,{"className":"mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 tabular-nums text-xs text-ink-muted","children":[["$","li","30. September 2026",{"className":"flex items-center gap-3","children":[false,"30. September 2026"]}],["$","li","DPP-Flash Redaktion",{"className":"flex items-center gap-3","children":[["$","span",null,{"aria-hidden":"true","className":"text-line-strong","children":"/"}],"DPP-Flash Redaktion"]}]]}],"$undefined"]}],"$undefined"]}],"$undefined"]}]]}]
+21:T823d,<p>Der Digitale Produktpass (DPP) wird für immer mehr Produktgruppen zu einer konkreten regulatorischen Anforderung innerhalb der Europäischen Union. Unternehmen sollten deshalb bereits heute prüfen, welche Produkte betroffen sein können, welche Produktdaten vorhanden sind und wie sich die notwendigen Informationen künftig digital bereitstellen und verwalten lassen.</p>
+
+      <section>
+        <p>Der Digital Product Passport wird nicht für alle Produkte gleichzeitig verpflichtend. Die Europäische Union führt ihn schrittweise für bestimmte Produktgruppen ein. Zu den relevanten Bereichen gehören unter anderem Batterien, Textilien, Reifen, Aluminium, Eisen und Stahl, Möbel sowie weitere Produktgruppen. Für bestimmte Batterien gilt bereits ab dem <strong>18. Februar 2027</strong> eine verbindliche DPP-Anforderung. Für weitere Produktgruppen werden die konkreten Anforderungen über produktspezifische EU-Rechtsakte festgelegt.</p>
+        <p>Für Unternehmen bedeutet das: 2027 ist kein einheitlicher Stichtag für alle Produkte, aber ein wichtiger Zeitraum für die praktische Umsetzung des Digital Product Passport. Wer betroffen sein könnte, sollte deshalb nicht erst auf den konkreten Starttermin warten.</p>
+      </section>
+
+      <section>
+        <h2>Was ist der Digitale Produktpass?</h2>
+        <p>Der Digital Product Passport (DPP), auf Deutsch Digitaler Produktpass, ist ein digitaler Datensatz mit relevanten Informationen zu einem Produkt, seinen Bestandteilen und gegebenenfalls Materialien.</p>
+        <p>Ziel des DPP ist es, Produktinformationen innerhalb der Lieferkette und über den gesamten Produktlebenszyklus hinweg besser verfügbar, strukturiert und nachvollziehbar zu machen. Je nach Produktgruppe können beispielsweise Informationen über Materialien, Herkunft, Nachhaltigkeit, Reparierbarkeit, Wiederverwendung, Recycling oder weitere Produkteigenschaften relevant sein.</p>
+        <p>Der DPP ist damit mehr als ein einfacher QR-Code.</p>
+        <p>Ein QR-Code oder ein anderer Datenträger kann zwar verwendet werden, um den Zugang zu einem DPP zu ermöglichen. Der eigentliche DPP besteht jedoch aus den dahinterliegenden strukturierten Produktinformationen und der entsprechenden technischen und rechtlichen Infrastruktur.</p>
+        <p>Die Europäische Kommission beschreibt den DPP als digitalen Container für Produktinformationen. Dabei wird die eigentliche Produktinformation grundsätzlich dezentral beim jeweiligen Wirtschaftsakteur oder einem DPP-Dienstleister gespeichert, während das zentrale EU-DPP-Register unter anderem Identifikatoren und bestimmte Registrierungsdaten verwaltet.</p>
+      </section>
+
+      <section>
+        <h2>Warum wird der Digitale Produktpass eingeführt?</h2>
+        <p>Eine zentrale Grundlage für den Digital Product Passport ist die <strong>Ecodesign for Sustainable Products Regulation (ESPR)</strong>, also die EU-Verordnung über die umweltgerechte Gestaltung nachhaltiger Produkte.</p>
+        <p>Die ESPR schafft den regulatorischen Rahmen dafür, Nachhaltigkeits- und Produktanforderungen für bestimmte Produktgruppen festzulegen. Der Digital Product Passport soll dabei helfen, relevante Informationen entlang der Wertschöpfungskette digital verfügbar zu machen.</p>
+        <p>Für Unternehmen bedeutet das perspektivisch eine stärkere Digitalisierung von Produktinformationen.</p>
+        <p>Daten, die heute beispielsweise in:</p>
+        <ul>
+          <li>PDF-Datenblättern</li>
+          <li>Excel-Dateien</li>
+          <li>ERP-Systemen</li>
+          <li>Produktinformationssystemen</li>
+          <li>Zertifikaten</li>
+          <li>Prüfberichten</li>
+          <li>Lieferantendokumenten</li>
+          <li>technischen Dokumentationen</li>
+        </ul>
+        <p>gespeichert sind, müssen je nach Produktgruppe und konkreten gesetzlichen Anforderungen möglicherweise strukturiert zusammengeführt und digital bereitgestellt werden.</p>
+      </section>
+
+      <section>
+        <h2>Was ändert sich?</h2>
+        <p>Eine der wichtigsten Fragen lautet: Ist der Digitale Produktpass ab 2027 für alle Unternehmen Pflicht?</p>
+        <p>Die Antwort lautet: <strong>Nein.</strong></p>
+        <p>Der DPP wird schrittweise eingeführt. Welche Unternehmen tatsächlich betroffen sind, hängt unter anderem von der jeweiligen Produktgruppe, der einschlägigen EU-Rechtsgrundlage und den konkreten produktspezifischen Anforderungen ab.</p>
+        <p>Nach dem aktuellen Zeitplan der Europäischen Kommission sind unter anderem folgende Entwicklungen vorgesehen:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Zeitraum</th>
+              <th>Relevante Entwicklung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>2026</strong></td>
+              <td>Anforderungen unter anderem für Eisen und Stahl</td>
+            </tr>
+            <tr>
+              <td><strong>18. Februar 2027</strong></td>
+              <td>DPP wird für bestimmte Batterien verpflichtend</td>
+            </tr>
+            <tr>
+              <td><strong>2027</strong></td>
+              <td>Weitere produktgruppenspezifische Anforderungen, unter anderem für Textilien, Reifen und Aluminium</td>
+            </tr>
+            <tr>
+              <td><strong>2028</strong></td>
+              <td>Möbel</td>
+            </tr>
+            <tr>
+              <td><strong>2029</strong></td>
+              <td>unter anderem Matratzen und bestimmte IKT-Produkte</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Die konkreten Anforderungen werden dabei nicht allein durch die ESPR bestimmt. Für bestimmte Produktgruppen existieren beziehungsweise entstehen auch eigenständige EU-Rechtsakte, die Anforderungen an einen DPP vorgeben können. Dazu gehören beispielsweise die Batterieverordnung und weitere sektorale Rechtsakte.</p>
+        <p><strong>Wichtig:</strong> Der Zeitplan beschreibt die Einführung verschiedener Produktgruppen. Unternehmen sollten deshalb immer prüfen, welche konkrete Regelung für ihre Produkte gilt.</p>
+      </section>
+
+      <section>
+        <h2>Ab wann ist der DPP Pflicht?</h2>
+        <p>Es gibt nicht den einen DPP-Stichtag für alle Unternehmen.</p>
+        <p>Stattdessen werden die Anforderungen schrittweise eingeführt.</p>
+        <p>Ein besonders konkreter Termin ist der <strong>18. Februar 2027</strong>. Ab diesem Datum wird der Digital Product Passport für bestimmte große Batterien verpflichtend, darunter bestimmte Batterien für Elektrofahrzeuge, leichte Verkehrsmittel und industrielle Anwendungen.</p>
+        <p>Für andere Produktgruppen werden die konkreten Anforderungen über entsprechende Rechtsakte festgelegt.</p>
+        <p>Das bedeutet für Unternehmen:</p>
+        <p>Nicht der Kalender allein entscheidet, ob ein Unternehmen einen DPP benötigt. Entscheidend ist, ob das konkrete Produkt in den Anwendungsbereich einer entsprechenden EU-Regelung fällt.</p>
+      </section>
+
+      <section>
+        <h2>Welche Unternehmen müssen sich mit dem DPP beschäftigen?</h2>
+        <p>Die DPP-Anforderungen richten sich grundsätzlich an Wirtschaftsakteure, deren Produkte in den Anwendungsbereich der jeweiligen EU-Rechtsvorschriften fallen.</p>
+        <p>Je nach Produkt und Rolle können unter anderem folgende Akteure betroffen sein:</p>
+        <ul>
+          <li>Hersteller</li>
+          <li>Importeure</li>
+          <li>Bevollmächtigte Vertreter</li>
+          <li>Händler</li>
+          <li>Verkäufer bzw. Dealers</li>
+          <li>Fulfilment-Dienstleister</li>
+          <li>Unternehmen, die Produkte online beziehungsweise über Distanzverkauf anbieten</li>
+        </ul>
+        <p>Die Europäische Kommission weist darauf hin, dass insbesondere derjenige Wirtschaftsakteur, der das Produkt auf dem EU-Markt bereitstellt, eine zentrale Verantwortung für die Erstellung und Richtigkeit der entsprechenden Informationen trägt.</p>
+        <p>Für Unternehmen bedeutet das: Auch wer nicht selbst produziert, sollte prüfen, welche Rolle er innerhalb der Lieferkette einnimmt.</p>
+      </section>
+
+      <section>
+        <h2>Was müssen Unternehmen jetzt vorbereiten?</h2>
+        <p>Die gute Nachricht: Unternehmen müssen nicht darauf warten, dass der konkrete DPP für ihre Produktgruppe unmittelbar verpflichtend wird.</p>
+        <p>Die Vorbereitung kann bereits heute beginnen.</p>
+
+        <h3>1. Betroffene Produkte identifizieren</h3>
+        <p>Der erste Schritt besteht darin, das eigene Produktportfolio zu analysieren.</p>
+        <p>Unternehmen sollten sich beispielsweise folgende Fragen stellen:</p>
+        <ul>
+          <li>Welche Produkte verkaufen wir in der EU?</li>
+          <li>Welche Produktgruppen könnten künftig unter DPP-Anforderungen fallen?</li>
+          <li>Sind wir Hersteller, Importeur, Händler oder eine andere Art von Wirtschaftsakteur?</li>
+          <li>Welche Produkte enthalten Batterien?</li>
+          <li>Welche Produkte könnten unter zukünftige produktgruppenspezifische Anforderungen fallen?</li>
+          <li>Welche unserer Produkte werden in mehreren EU-Mitgliedstaaten verkauft?</li>
+        </ul>
+        <p>Eine solche Produktinventur schafft die Grundlage für alle weiteren Schritte.</p>
+
+        <h3>2. Bestehende Produktdaten analysieren</h3>
+        <p>Im nächsten Schritt sollten Unternehmen prüfen, welche Produktinformationen bereits vorhanden sind.</p>
+        <p>Typische Datenquellen sind:</p>
+        <ul>
+          <li>technische Datenblätter</li>
+          <li>Produktbeschreibungen</li>
+          <li>Stücklisten</li>
+          <li>Zertifikate</li>
+          <li>Prüfberichte</li>
+          <li>Sicherheitsdaten</li>
+          <li>Materialinformationen</li>
+          <li>Lieferantendokumente</li>
+          <li>ERP-Systeme</li>
+          <li>PIM-Systeme</li>
+          <li>Excel-Dateien</li>
+          <li>PDF-Dokumente</li>
+        </ul>
+        <p>Dabei geht es nicht nur darum, möglichst viele Daten zu sammeln.</p>
+        <p>Viel wichtiger ist die Frage:</p>
+        <p><strong>Welche Daten werden für das konkrete Produkt und die konkrete gesetzliche Anforderung tatsächlich benötigt?</strong></p>
+        <p>Die Anforderungen können sich je nach Produktgruppe unterscheiden.</p>
+
+        <h3>3. Datenlücken identifizieren</h3>
+        <p>In vielen Unternehmen liegen Produktinformationen bereits vor, allerdings verteilt über verschiedene Systeme und Dokumente.</p>
+        <p>Ein Beispiel:</p>
+        <p>Die Materialinformationen befinden sich im ERP-System, ein Zertifikat liegt als PDF vor, die technischen Eigenschaften stehen in einer Excel-Datei und bestimmte Angaben müssen beim Lieferanten angefragt werden.</p>
+        <p>Für einen funktionierenden DPP müssen solche Informationen strukturiert zusammengeführt werden.</p>
+        <p>Unternehmen sollten deshalb frühzeitig eine Data-Gap-Analyse durchführen:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Frage</th>
+              <th>Beispiel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Welche Daten haben wir?</td>
+              <td>Material, Hersteller, Produktnummer</td>
+            </tr>
+            <tr>
+              <td>Wo liegen die Daten?</td>
+              <td>ERP, PDF, Excel</td>
+            </tr>
+            <tr>
+              <td>Welche Daten fehlen?</td>
+              <td>bestimmte Lieferanteninformationen</td>
+            </tr>
+            <tr>
+              <td>Wer liefert die fehlenden Daten?</td>
+              <td>Lieferant</td>
+            </tr>
+            <tr>
+              <td>Sind die Daten aktuell?</td>
+              <td>Prüfung erforderlich</td>
+            </tr>
+            <tr>
+              <td>Sind die Daten strukturiert?</td>
+              <td>teilweise</td>
+            </tr>
+            <tr>
+              <td>Können die Daten automatisiert verarbeitet werden?</td>
+              <td>prüfen</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Je früher diese Lücken erkannt werden, desto mehr Zeit bleibt für deren Schließung.</p>
+
+        <h3>4. Lieferantendaten berücksichtigen</h3>
+        <p>Der Digitale Produktpass betrifft nicht nur die Informationen, die ein Unternehmen selbst erzeugt.</p>
+        <p>Bei vielen Produkten sind Informationen aus der Lieferkette relevant.</p>
+        <p>Das kann beispielsweise bedeuten, dass Unternehmen Daten von:</p>
+        <ul>
+          <li>Rohstofflieferanten</li>
+          <li>Komponentenherstellern</li>
+          <li>Zulieferern</li>
+          <li>Verpackungsherstellern</li>
+          <li>Produktionspartnern</li>
+        </ul>
+        <p>benötigen.</p>
+        <p>Die Europäische Kommission sieht den DPP ausdrücklich als Instrument für eine bessere Transparenz und Nachverfolgbarkeit innerhalb von Wertschöpfungsketten.</p>
+        <p>Deshalb sollten Unternehmen frühzeitig klären:</p>
+        <p><strong>Welche Produktdaten benötigen wir von unseren Lieferanten und in welcher Form können wir diese erhalten?</strong></p>
+
+        <h3>5. Produktdaten strukturieren</h3>
+        <p>Ein häufiger Fehler besteht darin, den Digital Product Passport lediglich als zusätzliche Webseite oder QR-Code zu betrachten.</p>
+        <p>Tatsächlich ist die strukturierte Datenbasis entscheidend.</p>
+        <p>Unternehmen sollten deshalb prüfen:</p>
+        <ul>
+          <li>Welche Datenfelder existieren?</li>
+          <li>Welche Produktidentifikatoren werden verwendet?</li>
+          <li>Welche Datenformate sind relevant?</li>
+          <li>Wie werden Änderungen dokumentiert?</li>
+          <li>Wie werden Produktvarianten unterschieden?</li>
+          <li>Wie werden Daten aus verschiedenen Quellen zusammengeführt?</li>
+          <li>Wie können Informationen automatisiert aktualisiert werden?</li>
+        </ul>
+        <p>Die Europäische Kommission arbeitet für das DPP-System mit technischen Standards für unter anderem eindeutige Identifikatoren, Interoperabilität, Datenträger, APIs, Datenaustausch und Datenspeicherung.</p>
+
+        <h3>6. Bestehende IT-Systeme überprüfen</h3>
+        <p>Unternehmen sollten außerdem prüfen, wie der DPP in die bestehende IT-Landschaft integriert werden kann.</p>
+        <p>Relevant können beispielsweise sein:</p>
+        <p><strong>ERP</strong></p>
+        <p>Enterprise Resource Planning-Systeme enthalten häufig Produkt-, Material- und Lieferantendaten.</p>
+        <p><strong>PIM</strong></p>
+        <p>Product Information Management-Systeme verwalten Produktinformationen und können eine wichtige Datenquelle darstellen.</p>
+        <p><strong>PLM</strong></p>
+        <p>Product-Lifecycle-Management-Systeme können technische Produktdaten und Entwicklungsinformationen enthalten.</p>
+        <p><strong>DPP-Software</strong></p>
+        <p>Spezialisierte Software kann Daten aus verschiedenen Quellen zusammenführen und für die Erstellung und Verwaltung von Digital Product Passports aufbereiten.</p>
+        <p>Eine wichtige Frage lautet deshalb:</p>
+        <p><strong>Kann unser bestehendes System die benötigten DPP-Daten effizient bereitstellen oder benötigen wir eine zusätzliche Lösung?</strong></p>
+
+        <h3>7. Manuelle Prozesse auf Automatisierung prüfen</h3>
+        <p>Bei wenigen Produkten kann eine manuelle Datenaufbereitung möglicherweise noch überschaubar sein.</p>
+        <p>Mit steigender Produktanzahl wächst der Aufwand jedoch schnell.</p>
+        <p>Besonders aufwendig können sein:</p>
+        <ul>
+          <li>Daten aus PDFs extrahieren</li>
+          <li>Informationen aus verschiedenen Dokumenten zusammenführen</li>
+          <li>fehlende Daten identifizieren</li>
+          <li>Lieferanten kontaktieren</li>
+          <li>Produktdaten validieren</li>
+          <li>Daten aktualisieren</li>
+          <li>DPPs für zahlreiche Produktvarianten erstellen</li>
+          <li>Änderungen über den Produktlebenszyklus verwalten</li>
+        </ul>
+        <p>Hier kann künstliche Intelligenz eine Rolle spielen.</p>
+        <p>KI kann beispielsweise dabei helfen, strukturierte Informationen aus unstrukturierten Dokumenten zu extrahieren und fehlende Angaben zu erkennen. Die konkrete Eignung hängt jedoch von den jeweiligen Daten, Qualitätsanforderungen und rechtlichen Vorgaben ab.</p>
+        <p><strong>Wichtig:</strong> KI ersetzt nicht automatisch die Verantwortung des Unternehmens für die Richtigkeit der bereitgestellten Produktinformationen.</p>
+
+        <h3>8. Das EU-DPP-Register berücksichtigen</h3>
+        <p>Ein weiterer wichtiger Punkt für Unternehmen ist das Digital Product Passport Registry der Europäischen Union.</p>
+        <p>Das EU-DPP-Register wurde am <strong>20. Juli 2026</strong> operativ und stellt unter anderem die Infrastruktur für die Registrierung von DPPs bereit. Die Europäische Kommission stellt außerdem eine Testumgebung und technische Dokumentation zur Verfügung.</p>
+        <p>Das Register ist dabei nicht einfach eine zentrale Datenbank mit sämtlichen Produktinformationen.</p>
+        <p>Vielmehr fungiert es unter anderem als Index für Digitale Produktpässe. Die detaillierten Produktinformationen können dezentral beim jeweiligen Wirtschaftsakteur oder bei einem DPP-Dienstleister gespeichert werden.</p>
+        <p>Für Unternehmen ist deshalb wichtig, frühzeitig zu verstehen:</p>
+        <ul>
+          <li>Welche Informationen müssen registriert werden?</li>
+          <li>Welche Daten bleiben beim Unternehmen?</li>
+          <li>Welche technischen Schnittstellen werden benötigt?</li>
+          <li>Wie wird die DPP-Registrierung in bestehende Prozesse integriert?</li>
+          <li>Wie werden Änderungen verwaltet?</li>
+        </ul>
+
+        <h3>9. Verantwortlichkeiten festlegen</h3>
+        <p>Der DPP ist kein reines IT-Projekt.</p>
+        <p>Er kann verschiedene Abteilungen eines Unternehmens betreffen:</p>
+        <ul>
+          <li>Geschäftsführung</li>
+          <li>Produktmanagement</li>
+          <li>Einkauf</li>
+          <li>Supply Chain</li>
+          <li>Qualitätssicherung</li>
+          <li>Nachhaltigkeit</li>
+          <li>Compliance</li>
+          <li>IT</li>
+          <li>Vertrieb</li>
+          <li>Marketing</li>
+        </ul>
+        <p>Deshalb sollte frühzeitig festgelegt werden:</p>
+        <p><strong>Wer ist intern für die DPP-Umsetzung verantwortlich?</strong></p>
+        <p>Ebenso wichtig ist die Frage, wer die Datenqualität kontrolliert und wer Änderungen an Produktinformationen freigibt.</p>
+
+        <h3>10. Einen Pilot-DPP erstellen</h3>
+        <p>Unternehmen müssen nicht sofort das komplette Produktportfolio digitalisieren.</p>
+        <p>Ein sinnvoller Vorbereitungsschritt kann ein Pilotprojekt sein.</p>
+        <p>Dafür kann beispielsweise ein repräsentatives Produkt ausgewählt werden.</p>
+        <p>Der Prozess könnte folgendermaßen aussehen:</p>
+        <p>Produkt auswählen → Datenquellen identifizieren → Daten sammeln → Datenlücken feststellen → Daten strukturieren → DPP erstellen → technische Anforderungen testen → Prozess dokumentieren</p>
+        <p>Ein solcher Pilot kann zeigen, wo im Unternehmen tatsächlich Probleme entstehen.</p>
+        <p>Vielleicht fehlen bestimmte Lieferantendaten.</p>
+        <p>Vielleicht liegen wichtige Informationen ausschließlich als PDF vor.</p>
+        <p>Vielleicht sind Produktvarianten nicht eindeutig strukturiert.</p>
+        <p>Oder vielleicht stellt sich heraus, dass die bestehenden IT-Systeme nicht ohne Weiteres miteinander kommunizieren.</p>
+        <p>Genau solche Erkenntnisse sind wertvoll, bevor ein DPP-Prozess auf das gesamte Produktportfolio ausgerollt wird.</p>
+      </section>
+
+      <section>
+        <h2>Welche Daten braucht ein Digitaler Produktpass?</h2>
+        <p>Es gibt keine universelle Datenliste, die für jedes Produkt identisch gilt.</p>
+        <p>Die konkreten Informationsanforderungen hängen von der jeweiligen Produktgruppe und dem geltenden EU-Rechtsrahmen ab.</p>
+        <p>Je nach Produkt können beispielsweise Informationen zu folgenden Bereichen relevant sein:</p>
+        <ul>
+          <li>Produktidentifikation</li>
+          <li>Hersteller</li>
+          <li>Produktionsinformationen</li>
+          <li>Materialien</li>
+          <li>Bestandteile</li>
+          <li>Herkunft</li>
+          <li>Nachhaltigkeit</li>
+          <li>Reparierbarkeit</li>
+          <li>Wiederverwendung</li>
+          <li>Recycling</li>
+          <li>Umweltleistung</li>
+          <li>Konformität</li>
+          <li>technische Eigenschaften</li>
+          <li>Sicherheitsinformationen</li>
+          <li>Lieferkette</li>
+        </ul>
+        <p>Unternehmen sollten deshalb nicht einfach eine allgemeine DPP-Datenliste übernehmen, sondern die Anforderungen für ihre konkrete Produktgruppe prüfen.</p>
+      </section>
+
+      <section>
+        <h2>DPP und QR-Code: Was ist der Unterschied?</h2>
+        <p>Diese beiden Begriffe werden häufig miteinander verwechselt.</p>
+        <p>Ein QR-Code ist ein möglicher Datenträger.</p>
+        <p>Der Digitale Produktpass ist die dahinterliegende digitale Produktinformation.</p>
+        <p>Vereinfacht:</p>
+        <p>Produkt → Datenträger → digitaler Zugriff → strukturierte Produktinformationen</p>
+        <p>Je nach konkreter Rechtsgrundlage und Produktgruppe können unterschiedliche technische Anforderungen gelten. Die EU arbeitet unter anderem an Standards für Datenträger und Interoperabilität.</p>
+        <p>Deshalb sollte ein Unternehmen nicht einfach nur einen QR-Code auf ein Produkt kleben und davon ausgehen, damit automatisch einen rechtskonformen Digital Product Passport umgesetzt zu haben.</p>
+      </section>
+
+      <section>
+        <h2>Was passiert, wenn Unternehmen zu spät beginnen?</h2>
+        <p>Ein häufig unterschätztes Problem ist nicht unbedingt die technische Erstellung eines DPP, sondern die Vorbereitung der benötigten Daten.</p>
+        <p>Wenn Produktinformationen über Jahre in unterschiedlichen Systemen und Dokumenten gespeichert wurden, kann die Zusammenführung zeitaufwendig sein.</p>
+        <p>Zusätzlich können externe Daten benötigt werden.</p>
+        <p>Beispielsweise: Ein Hersteller hat 2.000 Produkte im Sortiment. Für jedes Produkt existieren technische Datenblätter. Ein Teil der Materialinformationen liegt jedoch bei verschiedenen Lieferanten. Einige Dokumente sind veraltet und manche Informationen müssen zunächst strukturiert werden.</p>
+        <p>In diesem Fall besteht die eigentliche Herausforderung nicht darin, einen QR-Code zu generieren.</p>
+        <p>Die Herausforderung besteht darin, eine verlässliche, strukturierte und dauerhaft verwaltbare Datenbasis aufzubauen.</p>
+      </section>
+
+      <section>
+        <h2>Digitaler Produktpass für KMU: Was sollten kleine Unternehmen tun?</h2>
+        <p>Gerade kleine und mittelständische Unternehmen sollten das Thema nicht ausschließlich als regulatorische Aufgabe betrachten.</p>
+        <p>Viele KMU verfügen nicht über große Compliance- oder IT-Abteilungen. Gleichzeitig können sie innerhalb ihrer Lieferketten mit DPP-relevanten Datenanforderungen konfrontiert werden.</p>
+        <p>Ein pragmatischer Start kann deshalb aus fünf Schritten bestehen:</p>
+        <h3>1. Produktportfolio analysieren</h3>
+        <p>Welche Produkte könnten betroffen sein?</p>
+        <h3>2. Datenquellen erfassen</h3>
+        <p>Wo befinden sich die benötigten Informationen?</p>
+        <h3>3. Datenlücken finden</h3>
+        <p>Welche Informationen fehlen?</p>
+        <h3>4. Einen Pilotprozess aufbauen</h3>
+        <p>Wie lässt sich ein einzelner DPP erstellen und verwalten?</p>
+        <h3>5. Skalierbarkeit prüfen</h3>
+        <p>Wie funktioniert der Prozess bei 10, 100 oder 10.000 Produkten?</p>
+        <p>Gerade der letzte Punkt ist entscheidend.</p>
+        <p>Ein Prozess, der bei fünf Produkten funktioniert, muss nicht automatisch bei mehreren tausend Produkten funktionieren.</p>
+      </section>
+
+      <section>
+        <h2>Checkliste: Sind Sie auf den DPP 2027 vorbereitet?</h2>
+        <p>Unternehmen können folgende Checkliste verwenden:</p>
+        <ul>
+          <li>☐ Wir kennen die Produktgruppen unseres Unternehmens.</li>
+          <li>☐ Wir haben geprüft, welche Produkte potenziell unter DPP-Anforderungen fallen.</li>
+          <li>☐ Wir kennen unsere Rolle innerhalb der Lieferkette.</li>
+          <li>☐ Wir haben unsere relevanten Produktdaten identifiziert.</li>
+          <li>☐ Wir kennen unsere wichtigsten Datenquellen.</li>
+          <li>☐ Wir haben Datenlücken analysiert.</li>
+          <li>☐ Wir wissen, welche Informationen von Lieferanten benötigt werden.</li>
+          <li>☐ Wir haben Verantwortlichkeiten intern festgelegt.</li>
+          <li>☐ Wir haben unsere ERP-/PIM-/PLM-Systeme geprüft.</li>
+          <li>☐ Wir haben einen Prozess für Datenaktualisierungen definiert.</li>
+          <li>☐ Wir haben geprüft, welche technischen DPP-Anforderungen für unsere Produktgruppe gelten.</li>
+          <li>☐ Wir haben einen Pilot-DPP getestet.</li>
+          <li>☐ Wir beobachten die weiteren EU-Rechtsakte und technischen Vorgaben.</li>
+          <li>☐ Wir haben geprüft, ob eine DPP-Software die Umsetzung vereinfachen kann.</li>
+        </ul>
+        <p>Je mehr dieser Punkte bereits geklärt sind, desto besser vorbereitet ist ein Unternehmen auf die konkrete Einführung der jeweiligen DPP-Anforderungen.</p>
+      </section>
+
+      <section>
+        <h2>Kann KI bei der Erstellung des Digitalen Produktpasses helfen?</h2>
+        <p>Ja, KI kann insbesondere bei der Datenaufbereitung und Automatisierung eine wichtige Rolle spielen.</p>
+        <p>Ein typischer Unternehmensprozess könnte beispielsweise so aussehen:</p>
+        <p>PDF hochladen → relevante Informationen automatisch erkennen → Produktdaten extrahieren → fehlende Informationen identifizieren → Daten strukturieren → Validierung → DPP erstellen</p>
+        <p>Dadurch kann der manuelle Aufwand reduziert werden.</p>
+        <p>Besonders interessant ist KI dort, wo Unternehmen bereits große Mengen unstrukturierter Dokumente besitzen.</p>
+        <p>Beispielsweise können Informationen aus:</p>
+        <ul>
+          <li>technischen Datenblättern</li>
+          <li>Zertifikaten</li>
+          <li>Prüfberichten</li>
+          <li>Sicherheitsdokumenten</li>
+          <li>Produktbeschreibungen</li>
+          <li>Lieferantendokumenten</li>
+        </ul>
+        <p>automatisiert verarbeitet werden.</p>
+        <p>Dabei gilt jedoch weiterhin: Die Verantwortung für die Richtigkeit und Vollständigkeit der relevanten Produktinformationen bleibt beim verantwortlichen Wirtschaftsakteur.</p>
+      </section>
+
+      <section>
+        <h2>Wie DPP-Flash Unternehmen bei der Vorbereitung unterstützen kann</h2>
+        <p>DPP-Flash unterstützt Unternehmen dabei, die Vorbereitung auf den Digitalen Produktpass zu digitalisieren und zu automatisieren.</p>
+        <p>Statt Produktinformationen ausschließlich manuell zusammenzutragen, können Unternehmen vorhandene Dokumente und Produktdaten zentral verarbeiten lassen.</p>
+        <p>Dabei kann der Prozess beispielsweise folgende Schritte umfassen:</p>
+        <p>Dokumente und Produktdaten hochladen → Informationen automatisch extrahieren → Daten auf Vollständigkeit prüfen → fehlende Angaben identifizieren → DPP-Daten strukturieren → digitalen Produktpass erstellen</p>
+        <p>Der Ansatz ist insbesondere für Unternehmen interessant, die bereits heute mit einer großen Menge an PDF-Dateien, Datenblättern, Zertifikaten und Lieferantendaten arbeiten.</p>
+        <p>DPP-Flash setzt dabei auf KI-gestützte Datenextraktion und automatisierte Prozesse, um die Erstellung und Verwaltung von Digital Product Passports zu vereinfachen.</p>
+      </section>
+
+      <section>
+        <h2>Fazit: 2027 beginnt nicht am 1. Januar für alle Unternehmen</h2>
+        <p>Der Digitale Produktpass wird nicht an einem einzigen Tag für sämtliche Produkte verpflichtend.</p>
+        <p>Stattdessen führt die Europäische Union das System schrittweise nach Produktgruppen und Rechtsgrundlagen ein. Für bestimmte Batterien ist der DPP ab dem 18. Februar 2027 verpflichtend; für weitere Produktgruppen werden die entsprechenden Anforderungen schrittweise festgelegt.</p>
+        <p>Für Unternehmen bedeutet das:</p>
+        <p>Wer erst dann mit der Vorbereitung beginnt, wenn der eigene konkrete Stichtag unmittelbar bevorsteht, kann wertvolle Zeit verlieren.</p>
+        <p>Die wichtigsten Vorbereitungsschritte sind deshalb:</p>
+        <ul>
+          <li>Betroffene Produkte identifizieren</li>
+          <li>Produktdaten analysieren</li>
+          <li>Datenlücken feststellen</li>
+          <li>Lieferantendaten organisieren</li>
+          <li>Daten strukturieren</li>
+          <li>IT-Systeme überprüfen</li>
+          <li>Verantwortlichkeiten festlegen</li>
+          <li>Einen Pilot-DPP erstellen</li>
+          <li>Automatisierungsmöglichkeiten prüfen</li>
+          <li>Die regulatorische Entwicklung kontinuierlich verfolgen</li>
+        </ul>
+        <p>Der Digitale Produktpass ist damit nicht nur eine neue regulatorische Anforderung, sondern auch ein Thema der digitalen Produktdatenverwaltung.</p>
+        <p>Unternehmen, die ihre Produktdaten bereits heute strukturiert erfassen, automatisieren und zentral verwalten, können sich dadurch frühzeitig auf die kommenden Anforderungen vorbereiten.</p>
+      </section>
+
+      <section id="faq">
+        <h2>Häufig gestellte Fragen zum Digitalen Produktpass (DPP) 2027</h2>
+        <h3>Ist der DPP ab 2027 für alle Produkte Pflicht?</h3>
+        <p>Nein. Der Digitale Produktpass wird schrittweise für bestimmte Produktgruppen eingeführt. Welche Produkte betroffen sind und ab wann konkrete Pflichten gelten, hängt von der jeweiligen EU-Rechtsgrundlage und Produktgruppe ab.</p>
+        <h3>Ab wann ist der DPP Pflicht?</h3>
+        <p>Ein wichtiger Stichtag ist der 18. Februar 2027. Ab diesem Datum gelten DPP-Anforderungen für bestimmte Batterien. Für andere Produktgruppen gelten andere Zeitpläne.</p>
+        <h3>Müssen KMU einen DPP erstellen?</h3>
+        <p>KMU sind nicht pauschal von DPP-Anforderungen ausgenommen. Entscheidend ist, ob ihre konkreten Produkte unter die jeweilige EU-Regelung fallen.</p>
+        <h3>Was muss in einem DPP stehen?</h3>
+        <p>Das hängt von der jeweiligen Produktgruppe und den geltenden gesetzlichen Anforderungen ab. Je nach Produkt können beispielsweise Informationen zu Materialien, Herkunft, Nachhaltigkeit, Reparierbarkeit, Wiederverwendung, Recycling oder weiteren Produkteigenschaften erforderlich sein.</p>
+        <h3>Ist ein QR-Code ein Digital Product Passport?</h3>
+        <p>Nein. Ein QR-Code kann als Datenträger beziehungsweise Zugang zu einem DPP dienen. Der Digitale Produktpass selbst umfasst die dahinterliegenden strukturierten Produktinformationen und die damit verbundenen technischen Anforderungen.</p>
+        <h3>Wo werden die Daten des DPP gespeichert?</h3>
+        <p>Die Architektur des EU-Systems ist dezentral. Das EU-DPP-Register speichert insbesondere Registrierungsdaten, Identifikatoren und bestimmte Metadaten, während die detaillierten Produktinformationen grundsätzlich beim jeweiligen Wirtschaftsakteur oder einem DPP-Dienstleister gespeichert werden können.</p>
+        <h3>Gibt es bereits ein EU-DPP-Register?</h3>
+        <p>Ja. Die Europäische Kommission hat das Digital Product Passport Registry am 20. Juli 2026 operativ gestartet. Zusätzlich steht eine Testumgebung zur Verfügung.</p>
+        <h3>Können Unternehmen einen DPP selbst erstellen?</h3>
+        <p>Grundsätzlich hängt die konkrete Umsetzung von den jeweiligen Anforderungen ab. Unternehmen können DPP-Prozesse selbst entwickeln oder spezialisierte Software und DPP-Dienstleister einsetzen.</p>
+        <h3>Kann KI bei der Erstellung helfen?</h3>
+        <p>Ja. KI kann unter anderem bei der Extraktion und Strukturierung von Informationen aus Dokumenten helfen. Die automatisierte Verarbeitung ersetzt jedoch nicht die Verantwortung des Unternehmens für die Richtigkeit der relevanten Produktdaten.</p>
+        <h3>Was sollten Unternehmen jetzt tun?</h3>
+        <p>Unternehmen sollten zunächst prüfen, ob und wann ihre Produkte von DPP-Anforderungen betroffen sein können. Anschließend sollten sie Produktdaten, Lieferantendaten, bestehende IT-Systeme und interne Verantwortlichkeiten analysieren und einen Pilotprozess aufbauen.</p>
+      </section>
+
+      <section>
+        <p><em>Stand des Artikels: September 2026</em></p>
+        <p>Da die Einführung des Digitalen Produktpasses schrittweise erfolgt und produktspezifische EU-Rechtsakte hinzukommen, sollten Unternehmen die jeweils aktuellen Anforderungen der Europäischen Kommission und der zuständigen Rechtsakte prüfen.</p>
+      </section>
+
+        <div>
+          <a href="/#kontakt">Kostenlose Demo buchen</a>
+          <a href="/blog/ratgeber/dpp-pflicht-2027-unternehmen-checkliste/">Zur 2027 Checkliste</a>
+        </div>1a:["$","section",null,{"aria-label":"Artikel","className":"border-t border-line bg-surface py-14 sm:py-16","children":["$","div",null,{"className":"mx-auto grid w-full max-w-7xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:px-10","children":[["$","article",null,{"className":"article-prose min-w-0 lg:col-span-8","dangerouslySetInnerHTML":{"__html":"$21"}}],"$L22"]}]}]
+1b:["$","section",null,{"id":"$undefined","aria-labelledby":"artikel-faq","className":"scroll-mt-16 border-t border-line bg-surface-muted py-14 sm:py-16 lg:py-20","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10","children":[["$","header",null,{"className":"grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-12","children":[["$","div",null,{"className":"lg:col-span-7","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"FAQ"}],["$","h2",null,{"id":"artikel-faq","className":"text-3xl sm:text-4xl lg:leading-[1.1] mt-3 font-semibold tracking-[-0.025em] text-ink text-balance","children":"Häufige Fragen zu diesem Thema."}]]}],"$undefined"]}],["$","div",null,{"className":"divide-y divide-line border-y border-line mt-10","children":[["$","details","Ist der DPP ab 2027 für alle Produkte Pflicht?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Ist der DPP ab 2027 für alle Produkte Pflicht?"}],["$","$Lf",null,{"ref":"$undefined","icon":{"name":"chevron-down","size":24,"node":[["path",{"d":"m6 9 6 6 6-6","key":"qrunsl"}]]},"className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Nein. Der Digitale Produktpass wird schrittweise für bestimmte Produktgruppen eingeführt. Welche Produkte betroffen sind und ab wann konkrete Pflichten gelten, hängt von der jeweiligen EU-Rechtsgrundlage und Produktgruppe ab."}]]}],["$","details","Ab wann ist der DPP Pflicht?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Ab wann ist der DPP Pflicht?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Ein wichtiger Stichtag ist der 18. Februar 2027. Ab diesem Datum gelten DPP-Anforderungen für bestimmte Batterien. Für andere Produktgruppen gelten andere Zeitpläne."}]]}],["$","details","Müssen KMU einen DPP erstellen?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Müssen KMU einen DPP erstellen?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"KMU sind nicht pauschal von DPP-Anforderungen ausgenommen. Entscheidend ist, ob ihre konkreten Produkte unter die jeweilige EU-Regelung fallen."}]]}],["$","details","Was muss in einem DPP stehen?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":["$L23","$L24"]}],"$L25"]}],"$L26","$L27","$L28","$L29","$L2a","$L2b"]}]]}]}]
+1c:["$","section",null,{"id":"$undefined","aria-labelledby":"weiterlesen","className":"scroll-mt-16 border-t border-line bg-surface py-14 sm:py-16 lg:py-20","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10","children":[["$","header",null,{"className":"grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-12","children":[["$","div",null,{"className":"lg:col-span-7","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Weiterlesen"}],["$","h2",null,{"id":"weiterlesen","className":"text-3xl sm:text-4xl lg:leading-[1.1] mt-3 font-semibold tracking-[-0.025em] text-ink text-balance","children":"Verwandte Artikel."}]]}],["$","div",null,{"className":"lg:col-span-5","children":["$undefined",["$","a",null,{"href":"/blog/","className":"group inline-flex items-center gap-1.5 rounded-ctl font-medium text-brand hover:text-brand-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand mt-3","children":["Alle Artikel",["$","$Lf",null,{"ref":"$undefined","icon":"$4:props:children:1:0:props:children:props:children:0:props:children:2:props:children:1:props:icon","className":"size-4 transition-transform duration-150 group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]]}]]}]]}],["$","div",null,{"className":"mt-12 grid grid-cols-1 gap-4 md:grid-cols-3","children":[["$","article","/blog/ratgeber/digitaler-produktpass-praxisbeispiele-branchen/",{"className":"rounded-box border border-line bg-surface group relative flex flex-col p-6 transition-colors hover:border-brand/40","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-brand","children":"Ratgeber"}],["$","h3",null,{"className":"mt-3 text-lg font-semibold leading-snug text-ink text-balance","children":["$","a",null,{"href":"/blog/ratgeber/digitaler-produktpass-praxisbeispiele-branchen/","className":"rounded-ctl after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Digitale Produktpässe: 5 Praxisbeispiele aus verschiedenen Branchen"}]}],["$","p",null,{"className":"mt-3 line-clamp-3 text-sm leading-relaxed text-ink-muted","children":"Batterie, Textil, Elektronik und Bau: Erfahren Sie anhand konkreter Beispiele, welche Daten ein digitaler Produktpass enthält und wie Unternehmen starten."}],["$","p",null,{"className":"mt-auto flex items-center justify-between pt-6 text-sm text-ink-muted","children":[["$","span",null,{"children":["11. November 2026"," · 12 Min."]}],["$","$Lf",null,{"ref":"$undefined","icon":"$4:props:children:1:0:props:children:props:children:0:props:children:2:props:children:1:props:icon","className":"size-4 text-brand transition-transform duration-150 group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]]}]]}],["$","article","/blog/ratgeber/digitaler-produktpass-2026-leitfaden-unternehmen-deutschland/",{"className":"rounded-box border border-line bg-surface group relative flex flex-col p-6 transition-colors hover:border-brand/40","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-brand","children":"Ratgeber"}],["$","h3",null,{"className":"mt-3 text-lg font-semibold leading-snug text-ink text-balance","children":["$","a",null,{"href":"/blog/ratgeber/digitaler-produktpass-2026-leitfaden-unternehmen-deutschland/","className":"rounded-ctl after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Digitaler Produktpass 2026: Leitfaden für Unternehmen in Deutschland zur EU-DPP-Verordnung"}]}],["$","p",null,{"className":"mt-3 line-clamp-3 text-sm leading-relaxed text-ink-muted","children":"Was Unternehmen 2026 zum digitalen Produktpass wissen müssen: EU-Pflichten, betroffene Produkte, Datenanforderungen und konkrete Schritte zur Umsetzung."}],["$","p",null,{"className":"mt-auto flex items-center justify-between pt-6 text-sm text-ink-muted","children":[["$","span",null,{"children":["10. November 2026"," · 14 Min."]}],"$L2c"]}]]}],"$L2d"]}]]}]}]
+1d:["$","li","Karriere",{"children":["$","a",null,{"href":"/karriere/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Karriere"}]}]
+1e:["$","li","Kontakt",{"children":["$","a",null,{"href":"/#kontakt","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Kontakt"}]}]
+1f:["$","div","Rechtliches",{"children":[["$","h2",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-ink-muted","children":"Rechtliches"}],["$","ul",null,{"className":"mt-4 space-y-2.5 text-sm","children":[["$","li","Impressum",{"children":["$","a",null,{"href":"/impressum/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Impressum"}]}],["$","li","Datenschutz",{"children":["$","a",null,{"href":"/datenschutz/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Datenschutz"}]}],["$","li","AGB",{"children":["$","a",null,{"href":"/agb/","className":"rounded-ctl text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"AGB"}]}]]}]]}]
+20:["$","div",null,{"className":"mt-12 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-muted sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["© ",2026," ","DPP-Flash. Alle Rechte vorbehalten."]}],["$","p",null,{"className":"tabular-nums","children":["DPP-Flash"," · ","Pfarrer-Reinartz-Str. 11 · 53925 Kall"," · ","Deutschland"]}]]}]
+22:["$","aside",null,{"className":"lg:col-span-4","children":["$","div",null,{"className":"space-y-4 lg:sticky lg:top-24","children":[["$","div",null,{"className":"rounded-box border border-line bg-surface-muted p-6","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-brand","children":"DPP-Flash"}],["$","p",null,{"className":"mt-3 text-lg font-semibold leading-snug text-ink","children":"Batteriepass aus Ihren bestehenden Dokumenten."}],["$","ul",null,{"className":"space-y-2.5 mt-4","children":[["$","li","Datenblätter und Prüfberichte als Quelle",{"className":"flex gap-3 text-[0.9375rem] leading-relaxed text-ink","children":[["$","$Lf",null,{"ref":"$undefined","icon":{"name":"check","size":24,"node":[["path",{"d":"M20 6 9 17l-5-5","key":"1gmf2c"}]]},"className":"mt-1 size-4 shrink-0 text-brand","strokeWidth":1.5,"aria-hidden":true}],["$","span",null,{"children":"Datenblätter und Prüfberichte als Quelle"}]]}],["$","li","Lieferanten-Nachweise anfordern",{"className":"flex gap-3 text-[0.9375rem] leading-relaxed text-ink","children":[["$","$Lf",null,{"ref":"$undefined","icon":"$22:props:children:props:children:0:props:children:2:props:children:0:props:children:0:props:icon","className":"mt-1 size-4 shrink-0 text-brand","strokeWidth":1.5,"aria-hidden":true}],["$","span",null,{"children":"Lieferanten-Nachweise anfordern"}]]}],["$","li","QR-Code und Export (JSON-LD, CSV)",{"className":"flex gap-3 text-[0.9375rem] leading-relaxed text-ink","children":[["$","$Lf",null,{"ref":"$undefined","icon":"$22:props:children:props:children:0:props:children:2:props:children:0:props:children:0:props:icon","className":"mt-1 size-4 shrink-0 text-brand","strokeWidth":1.5,"aria-hidden":true}],["$","span",null,{"children":"QR-Code und Export (JSON-LD, CSV)"}]]}]]}],["$","a",null,{"className":"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ctl font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60 bg-brand text-white hover:bg-brand-hover h-10 px-4 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand mt-6 w-full","href":"/#kontakt","children":"Demo anfragen"}],["$","a",null,{"className":"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ctl font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60 border border-line-strong bg-surface text-ink hover:border-ink hover:bg-surface-muted h-10 px-4 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand mt-2 w-full","href":"/p/voltstride-720/","children":"Beispiel-Batteriepass"}]]}],["$","div",null,{"className":"rounded-box border border-line bg-surface p-6","children":[["$","p",null,{"className":"text-sm leading-relaxed text-ink-muted","children":"Wie weit sind Ihre Daten? Der Readiness-Check zeigt Lücken in wenigen Fragen."}],["$","a",null,{"href":"/readiness-check/","className":"group inline-flex items-center gap-1.5 rounded-ctl font-medium text-brand hover:text-brand-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand mt-3 text-sm","children":["Readiness-Check",["$","$Lf",null,{"ref":"$undefined","icon":"$4:props:children:1:0:props:children:props:children:0:props:children:2:props:children:1:props:icon","className":"size-4 transition-transform duration-150 group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]]}]]}]]}]}]
+23:["$","span",null,{"children":"Was muss in einem DPP stehen?"}]
+24:["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]
+25:["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Das hängt von der jeweiligen Produktgruppe und den geltenden gesetzlichen Anforderungen ab. Je nach Produkt können beispielsweise Informationen zu Materialien, Herkunft, Nachhaltigkeit, Reparierbarkeit, Wiederverwendung, Recycling oder weiteren Produkteigenschaften erforderlich sein."}]
+26:["$","details","Ist ein QR-Code ein Digital Product Passport?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Ist ein QR-Code ein Digital Product Passport?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Nein. Ein QR-Code kann als Datenträger beziehungsweise Zugang zu einem DPP dienen. Der Digitale Produktpass selbst umfasst die dahinterliegenden strukturierten Produktinformationen und die damit verbundenen technischen Anforderungen."}]]}]
+27:["$","details","Wo werden die Daten des DPP gespeichert?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Wo werden die Daten des DPP gespeichert?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Die Architektur des EU-Systems ist dezentral. Das EU-DPP-Register speichert insbesondere Registrierungsdaten, Identifikatoren und bestimmte Metadaten, während die detaillierten Produktinformationen grundsätzlich beim jeweiligen Wirtschaftsakteur oder einem DPP-Dienstleister gespeichert werden können."}]]}]
+28:["$","details","Gibt es bereits ein EU-DPP-Register?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Gibt es bereits ein EU-DPP-Register?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Ja. Die Europäische Kommission hat das Digital Product Passport Registry am 20. Juli 2026 operativ gestartet. Zusätzlich steht eine Testumgebung zur Verfügung."}]]}]
+29:["$","details","Können Unternehmen einen DPP selbst erstellen?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Können Unternehmen einen DPP selbst erstellen?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Grundsätzlich hängt die konkrete Umsetzung von den jeweiligen Anforderungen ab. Unternehmen können DPP-Prozesse selbst entwickeln oder spezialisierte Software und DPP-Dienstleister einsetzen."}]]}]
+2a:["$","details","Kann KI bei der Erstellung helfen?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Kann KI bei der Erstellung helfen?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Ja. KI kann unter anderem bei der Extraktion und Strukturierung von Informationen aus Dokumenten helfen. Die automatisierte Verarbeitung ersetzt jedoch nicht die Verantwortung des Unternehmens für die Richtigkeit der relevanten Produktdaten."}]]}]
+2b:["$","details","Was sollten Unternehmen jetzt tun?",{"className":"group","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left text-base font-medium text-ink hover:text-brand [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":[["$","span",null,{"children":"Was sollten Unternehmen jetzt tun?"}],["$","$Lf",null,{"ref":"$undefined","icon":"$1b:props:children:props:children:1:props:children:0:props:children:0:props:children:1:props:icon","className":"mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180","strokeWidth":1.5,"aria-hidden":true}]]}],["$","p",null,{"className":"max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted","children":"Unternehmen sollten zunächst prüfen, ob und wann ihre Produkte von DPP-Anforderungen betroffen sein können. Anschließend sollten sie Produktdaten, Lieferantendaten, bestehende IT-Systeme und interne Verantwortlichkeiten analysieren und einen Pilotprozess aufbauen."}]]}]
+2c:["$","$Lf",null,{"ref":"$undefined","icon":"$4:props:children:1:0:props:children:props:children:0:props:children:2:props:children:1:props:icon","className":"size-4 text-brand transition-transform duration-150 group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]
+2d:["$","article","/blog/ratgeber/digitaler-produktpass-eu-deutschland-espr-pflichten/",{"className":"rounded-box border border-line bg-surface group relative flex flex-col p-6 transition-colors hover:border-brand/40","children":[["$","p",null,{"className":"text-[11px] font-medium uppercase tracking-[0.08em] text-brand","children":"Ratgeber"}],["$","h3",null,{"className":"mt-3 text-lg font-semibold leading-snug text-ink text-balance","children":["$","a",null,{"href":"/blog/ratgeber/digitaler-produktpass-eu-deutschland-espr-pflichten/","className":"rounded-ctl after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand","children":"Digitaler Produktpass EU: Was Unternehmen in Deutschland jetzt wissen und beachten müssen"}]}],["$","p",null,{"className":"mt-3 line-clamp-3 text-sm leading-relaxed text-ink-muted","children":"Was bedeutet der digitale Produktpass für Unternehmen in Deutschland? Lesen Sie, was ESPR und EU-Recht festlegen und wie Hersteller sich vorbereiten."}],["$","p",null,{"className":"mt-auto flex items-center justify-between pt-6 text-sm text-ink-muted","children":[["$","span",null,{"children":["9. November 2026"," · 11 Min."]}],["$","$Lf",null,{"ref":"$undefined","icon":"$4:props:children:1:0:props:children:props:children:0:props:children:2:props:children:1:props:icon","className":"size-4 text-brand transition-transform duration-150 group-hover:translate-x-0.5","strokeWidth":1.5,"aria-hidden":true}]]}]]}]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+6:null
+8:{"metadata":[["$","title","0",{"children":"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten? | DPP-Flash"}],["$","meta","1",{"name":"description","content":"Digitaler Produktpass 2027: Schrittweise DPP-Pflicht, Batterien ab 18. Februar 2027. Was Unternehmen jetzt bei Produktdaten, Lieferkette und IT vorbereiten müssen."}],["$","link","2",{"rel":"canonical","href":"https://dppflash.de/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/"}],["$","meta","3",{"property":"og:title","content":"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten? | DPP-Flash"}],["$","meta","4",{"property":"og:description","content":"Digitaler Produktpass 2027: Schrittweise DPP-Pflicht, Batterien ab 18. Februar 2027. Was Unternehmen jetzt bei Produktdaten, Lieferkette und IT vorbereiten müssen."}],["$","meta","5",{"property":"og:url","content":"https://dppflash.de/blog/ratgeber/digitaler-produktpass-2027-unternehmen-vorbereiten/"}],["$","meta","6",{"property":"og:site_name","content":"DPP-Flash"}],["$","meta","7",{"property":"og:locale","content":"de_DE"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Digitaler Produktpass 2027: Was müssen Unternehmen jetzt vorbereiten? | DPP-Flash"}],["$","meta","11",{"name":"twitter:description","content":"Digitaler Produktpass 2027: Schrittweise DPP-Pflicht, Batterien ab 18. Februar 2027. Was Unternehmen jetzt bei Produktdaten, Lieferkette und IT vorbereiten müssen."}]],"error":null,"digest":"$undefined"}
+d:"$8:metadata"
