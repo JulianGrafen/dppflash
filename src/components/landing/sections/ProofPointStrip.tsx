@@ -12,7 +12,7 @@ export function ProofPointStrip({ content }: { content: ProofPointStripContent }
       <div className={CONTAINER}>
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-box border border-line bg-line lg:grid-cols-4">
           {content.items.map((item) => (
-            <div key={item.value} className="flex flex-col bg-surface px-5 py-5 sm:px-6 sm:py-6">
+            <div key={item.value} className="flex flex-col bg-surface p-4 sm:px-6 sm:py-6">
               <dt className="order-2 mt-2 text-[13px] leading-snug text-ink-muted">{item.label}</dt>
               <dd className={cn(NUMERIC, 'order-1 text-2xl font-semibold tracking-[-0.02em] text-ink sm:text-3xl')}>
                 {item.value}

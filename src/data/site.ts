@@ -73,8 +73,6 @@ export const EXTERNAL = {
   laraJohanna: 'https://laraundjohanna.de/',
   kutting: 'https://kutting.work/',
   einslive: 'https://www1.wdr.de/radio/1live/index.html',
-  /** Link aus der alten Website-Version (Lokalteil Bergheim). */
-  kstaArticle: 'https://www.ksta.de/region/rhein-erft/bergheim/',
 } as const;
 
 /** Sprungmarken der Sektionen – gemeinsam genutzt von Header, Sektionen und Footer. */

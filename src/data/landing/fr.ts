@@ -17,16 +17,16 @@ export const fr: LandingContent = {
   },
 
   hero: {
-    normTag: 'Règlement (UE) 2023/1542 · Échéance 18/02/2027',
-    title: 'Passeports numériques des batteries pour les PME industrielles.',
+    normTag: 'Passeport batterie UE · Obligatoire dès le 18.02.2027',
+    title: 'Créer des passeports batterie – sans des semaines de chaos PDF.',
     subline:
-      'Du dossier PDF au QR code prêt à imprimer pour les batteries LMT, VE et industrielles de plus de 2 kWh – sans projet ERP, avec preuve de source jusqu’à la page du document.',
+      'Téléversez vos fiches techniques et rapports d’essai existants. DPP-Flash en tire en quelques minutes votre passeport batterie avec QR code – sans projet ERP ni ressaisie manuelle.',
     primaryCta: 'Demander une démo',
-    secondaryCta: 'Ouvrir l’exemple de passeport',
+    secondaryCta: 'Voir le passeport exemple',
     results: [
-      'Opérationnel sans intégration ERP',
-      'Chaque valeur reliée à sa page PDF',
-      'QR code prêt à imprimer & export ouvert',
+      'Démarrer avec vos PDF existants',
+      'Demander les données manquantes par lien',
+      'QR code prêt à imprimer pour la plaque signalétique',
     ],
     console: {
       ariaLabel: 'Exemple de passeport batterie avec champs obligatoires, statut de validation et QR code',
@@ -75,192 +75,72 @@ export const fr: LandingContent = {
   trust: {
     pressTitle: 'Presse',
     partnersTitle: 'Partenaires',
-    standardsTitle: 'Bases réglementaires et techniques',
     externalHint: '(s’ouvre dans un nouvel onglet)',
   },
 
   platform: {
-    label: 'Plateforme',
-    title: 'Du dossier de documents au passeport batterie publié.',
-    intro:
-      'Trois étapes aux responsabilités clairement séparées : le logiciel structure les données, votre équipe vérifie et valide.',
-    more: { label: 'En savoir plus sur l’ingestion IA', href: ROUTES.ingestion },
-    outcomes: [
-      'Utilisez vos PDF existants tels quels',
-      'Champs obligatoires manquants signalés automatiquement',
-      'Validation & QR code en quelques jours, pas en mois',
-    ],
+    label: 'Comment ça marche',
+    title: 'En 3 étapes, du dossier PDF au QR code prêt à l’emploi.',
+    more: { label: 'En savoir plus sur l’extraction automatique', href: ROUTES.ingestion },
     stepLabel: 'Étape',
     steps: [
       {
-        title: 'Collecter et associer les documents',
-        text: 'Téléversez vos documents tels quels. Chaque valeur reste liée à sa source et à sa page.',
+        title: 'Téléverser vos documents',
+        text: 'Glissez vos fiches techniques, rapports d’essai et fiches de données de sécurité. Le logiciel extrait automatiquement les valeurs obligatoires.',
+        example: 'Source : fiche_technique.pdf, page 3',
       },
       {
-        title: 'Vérifier et valider les champs obligatoires',
-        text: 'Les lacunes sont signalées. Votre équipe valide, chaque décision est journalisée.',
+        title: 'Vérifier & combler les lacunes',
+        text: 'Vous voyez immédiatement les données manquantes. Demandez-les en un clic à votre fournisseur via un lien de téléversement – sans qu’il ait besoin d’un compte.',
+        example: 'Empreinte carbone : demandée au fournisseur',
       },
       {
-        title: 'Fournir un accès selon les rôles',
-        text: 'Accès via QR code, contenu adapté à chaque public. Export possible à tout moment.',
+        title: 'Valider & imprimer',
+        text: 'Votre équipe valide le passeport, télécharge le QR code prêt à imprimer pour la plaque signalétique et peut répondre à tout moment aux clients et aux autorités.',
+        example: 'QR code : prêt pour la plaque signalétique',
       },
     ],
-    snippets: {
-      mapping: {
-        title: 'Association des sources',
-        rows: [
-          { source: 'FicheTechnique.pdf', page: 'p. 3', field: 'Capacité nominale' },
-          { source: 'FicheTechnique.pdf', page: 'p. 4', field: 'Chimie de la batterie' },
-          { source: 'RapportEssai.pdf', page: 'p. 12', field: 'Plage de température' },
-          { source: 'FDS.pdf', page: 'sect. 3', field: 'Substances dangereuses' },
-        ],
-      },
-      review: {
-        title: 'Révision des champs obligatoires',
-        checks: [
-          { label: 'Capacité nominale', status: 'approved' },
-          { label: 'Durée de vie prévue', status: 'approved' },
-          { label: 'Empreinte carbone', status: 'requested' },
-        ],
-        statusLabels: { approved: 'Validé', uploaded: 'Téléversé', requested: 'Demandé', missing: 'Ouvert' },
-        protocolTitle: 'Journal de validation',
-        protocol: [
-          { time: '14:32', text: 'M. Krämer · Capacité nominale' },
-          { time: '14:30', text: 'M. Krämer · Durée de vie' },
-        ],
-      },
-      access: {
-        title: 'Niveaux d’accès',
-        columns: ['Rôle', 'Données visibles'],
-        rows: [
-          ['Public', 'Catégorie, chimie, capacité, CO₂'],
-          ['Intérêt légitime', '+ démontage, sécurité'],
-          ['Autorités', '+ rapports d’essai, conformité'],
-        ],
-      },
-    },
-    supplier: {
-      label: 'Portail fournisseurs',
-      title: 'Demander les données manquantes, vérifier les preuves, combler les lacunes de façon fiable.',
-      text: 'Les fournisseurs reçoivent un lien de téléversement protégé, sans création de compte.',
-      points: [
-        'Demandes liées à des champs obligatoires précis',
-        'Téléversement des preuves via un lien protégé',
-        'Votre équipe vérifie les données reçues avant de les reprendre',
-      ],
-      flowTitle: 'Statut par demande',
-      flow: [
-        { status: 'requested', label: 'Demandé', detail: 'Demande au fournisseur, liée au champ' },
-        { status: 'uploaded', label: 'Téléversé', detail: 'Preuve via lien protégé' },
-        { status: 'approved', label: 'Validé en interne', detail: 'Vérifié par votre équipe' },
-      ],
-      note: {
-        title: 'Aucune valeur inventée',
-        text: 'Les champs ouverts restent ouverts tant qu’aucune preuve n’est disponible.',
-      },
-    },
   },
 
   comparison: {
-    label: 'Positionnement',
-    title: 'Conçu pour les PME – pas pour des projets informatiques de plusieurs mois.',
+    label: 'Pourquoi DPP-Flash',
+    title: 'Trop gros pour Excel. Trop léger pour un projet coûteux de grand groupe.',
     intro:
-      'La plupart des entreprises ont le même choix : des tableurs sujets aux erreurs, des suites d’entreprise surdimensionnées – ou un système qui fonctionne dès le premier jour avec les documents existants.',
+      'Avec plus de 30 données obligatoires par batterie, Excel devient vite ingérable. Les logiciels de grands groupes exigent un projet informatique dédié. DPP-Flash se situe juste entre les deux.',
     table: {
-      caption: 'Comparaison de DPP-Flash avec la saisie manuelle et les suites de conformité d’entreprise',
+      caption: 'Comparaison de DPP-Flash avec Excel et les logiciels de grands groupes',
       criterionLabel: 'Critère',
       columns: [
-        { label: 'Excel & saisie manuelle' },
-        { label: 'Suites de conformité d’entreprise' },
+        { label: 'Excel' },
+        { label: 'Logiciel grand groupe' },
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        {
-          criterion: 'Délai jusqu’au premier passeport',
-          values: ['Rapide à mettre en place, mais source d’erreurs', '3 à 9 mois de mise en œuvre', 'Opérationnel en quelques jours'],
-        },
-        {
-          criterion: 'Effort interne',
-          values: ['Saisie manuelle importante par article', 'Équipe projet IT & ESG dédiée nécessaire', 'Géré par votre équipe achats/qualité existante'],
-        },
-        {
-          criterion: 'Démarrage & effort IT',
-          values: ['Immédiat, mais ne passe pas à l’échelle', 'Plusieurs mois (projet ERP & interfaces)', 'Démarrage direct à partir des PDF existants'],
-        },
-        {
-          criterion: 'Collecte des données',
-          values: ['Allers-retours d’e-mails avec les fournisseurs', 'Intégration fournisseurs complexe', 'Un seul lien de téléversement, sans compte'],
-        },
-        {
-          criterion: 'Traçabilité',
-          values: ['Difficile à retracer', 'Élevée, mais lourde à maintenir', 'Chaque valeur avec page PDF & journal de validation'],
-        },
-        {
-          criterion: 'Souveraineté des données',
-          values: ['Manuelle', 'Structures souvent propriétaires', 'Export ouvert (JSON-LD / CSV), sans dépendance'],
-        },
-        {
-          criterion: 'Public cible',
-          values: ['Solution transitoire', 'Grands groupes avec service ESG propre', 'PME industrielles & importateurs'],
-        },
+        { criterion: 'Démarrage', values: ['Immédiat, mais chaotique', 'Projet IT de plusieurs mois', 'Opérationnel en quelques jours'] },
+        { criterion: 'Saisie des données', values: ['Tout ressaisir', 'Connexion ERP nécessaire', 'Il suffit de téléverser les PDF'] },
+        { criterion: 'Fournisseurs', values: ['Allers-retours d’e-mails', 'Portail fournisseurs nécessaire', 'Lien en un clic, sans compte'] },
+        { criterion: 'Traçabilité', values: ['Difficile à prouver', 'Complexe', 'Chaque valeur justifiée par une page PDF'] },
       ],
     },
     cta: {
-      text: 'Vous voulez voir comment cela fonctionne avec vos propres fiches techniques ?',
+      text: 'Vous voulez voir ce que cela donne avec vos propres fiches techniques ?',
       primary: { label: 'Demander une démo avec votre fiche technique', href: homeAnchor(ANCHORS.contact, 'fr') },
-      secondary: { label: 'Ouvrir l’exemple de passeport', href: ROUTES.samplePass },
+      secondary: { label: 'Voir le passeport exemple', href: ROUTES.samplePass },
     },
   },
 
   standards: {
-    label: 'Normes & souveraineté des données',
-    title: 'Normes ouvertes, contrats clairs, vos données.',
-    intro: 'Tout ce que l’IT, la protection des données et les achats doivent vérifier – en un seul endroit.',
-    items: [
-      {
-        mark: 'eu',
-        code: 'UE 2023/1542',
-        short: 'Règlement batteries · Annexe XIII',
-        text: 'Champs de données et niveaux d’accès conformes à l’art. 77 et à l’annexe XIII du règlement européen sur les batteries.',
-      },
-      {
-        mark: 'dataModel',
-        code: 'DIN DKE SPEC 99100',
-        short: 'Modèle de données du passeport batterie',
-        text: 'Modèle de données aligné sur la spécification allemande des attributs du passeport batterie.',
-      },
-      {
-        mark: 'qr',
-        code: 'ISO/IEC 18004 & GS1',
-        short: 'Norme QR et identifiants',
-        text: 'Marquage QR selon ISO/IEC 18004 avec identifiants compatibles GS1.',
-      },
-      {
-        mark: 'privacy',
-        code: 'Art. 28 RGPD',
-        short: 'Contrat de sous-traitance standard & NDA individuel',
-        text: 'Contrat de sous-traitance des données en standard, accord de confidentialité individuel sur demande.',
-      },
-      {
-        mark: 'export',
-        code: 'JSON-LD / CSV',
-        short: 'Export ouvert · sans dépendance',
-        text: 'Export complet des données dans des formats ouverts – pour les systèmes ERP/PLM ou en cas de changement de prestataire.',
-      },
+    label: 'Souveraineté des données',
+    title: 'Vos données restent vos données.',
+    text: 'Un passeport batterie doit rester accessible pendant toute la durée de vie de la batterie. Le stockage, la transmission et la protection de vos données sont réglés de façon contraignante par contrat.',
+    points: [
+      'Aucun verrouillage : exportez tous les passeports à tout moment dans un fichier ouvert.',
+      'Conforme au RGPD : contrat de sous-traitance standard et, sur demande, NDA individuel avant le premier test.',
+      'Aucune valeur inventée par l’IA : ce qui ne figure pas dans vos documents reste marqué comme ouvert.',
     ],
-    security: {
-      label: 'Souveraineté des données & sécurité contractuelle',
-      title: 'Un passeport batterie doit rester disponible pendant toute la durée de vie de la batterie.',
-      text: 'C’est pourquoi nous misons sur des formats ouverts plutôt que sur des structures propriétaires et réglons contractuellement la disponibilité et la remise des données.',
-      points: [
-        'Vos données vous appartiennent – export possible à tout moment, y compris en cas de changement de prestataire',
-        'Traitement des données selon l’art. 28 RGPD, NDA sur demande',
-        'Sous-traitants et lieux de stockage indiqués dans les documents contractuels',
-        'Aucun format de données propriétaire',
-      ],
-      cta: 'Demander le profil de sécurité & d’architecture',
-      ctaSubject: 'Demande : profil technique de sécurité et d’architecture',
-    },
+    cta: 'Demander le profil de sécurité & d’architecture',
+    ctaSubject: 'Demande : profil technique de sécurité et d’architecture',
+    more: { label: 'Accéder au centre Trust & Security', href: ROUTES.security },
   },
 
   roadmap: {

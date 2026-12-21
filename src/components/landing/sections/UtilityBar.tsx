@@ -19,10 +19,10 @@ interface UtilityBarProps {
   languageLabel: string;
 }
 
-/** Schmale Service-Leiste (32px) über der Hauptnavigation: Regulierungshinweis links, Service-Links rechts. */
+/** Schmale Service-Leiste (32px) über der Hauptnavigation, erst ab md: Regulierungshinweis links, Service-Links rechts. */
 export function UtilityBar({ utility: { label, notice, links }, locale, languageLabel }: UtilityBarProps) {
   return (
-    <div className="border-b border-line bg-surface-muted text-xs">
+    <div className="hidden border-b border-line bg-surface-muted text-xs md:block">
       <div className={cn(CONTAINER, 'flex h-8 items-center justify-between gap-6')}>
         <a href={notice.href} className={cn('group flex min-w-0 items-center gap-2', UTILITY_LINK)}>
           <span className={cn(NUMERIC, 'truncate text-ink')}>

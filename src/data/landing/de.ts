@@ -17,16 +17,16 @@ export const de: LandingContent = {
   },
 
   hero: {
-    normTag: 'Verordnung (EU) 2023/1542 · Stichtag 18.02.2027',
-    title: 'Digitale Batteriepässe für den Mittelstand.',
+    normTag: 'EU-Batteriepass · Pflicht ab 18.02.2027',
+    title: 'Batteriepässe erstellen – ohne Wochen im PDF-Chaos.',
     subline:
-      'Vom PDF-Ordner zum druckfertigen QR-Code für LMT-, EV- und Industriebatterien über 2 kWh – ohne ERP-Projekt, mit Quellennachweis bis zur Dokumentenseite.',
+      'Laden Sie Ihre vorhandenen Datenblätter und Prüfberichte hoch. DPP-Flash baut daraus in Minuten Ihren Batteriepass mit QR-Code – ohne ERP-Projekt und ohne manuelles Abtippen.',
     primaryCta: 'Demo anfragen',
-    secondaryCta: 'Live-Musterpass öffnen',
+    secondaryCta: 'Musterpass ansehen',
     results: [
-      'Ohne ERP-Integration startklar',
-      'Jeder Wert bis zur PDF-Seite belegt',
-      'Druckfertiger QR-Code & offener Export',
+      'Direkt mit Ihren PDFs starten',
+      'Fehlende Daten per Link anfragen',
+      'Druckfertiger QR-Code fürs Typenschild',
     ],
     console: {
       ariaLabel:
@@ -76,192 +76,72 @@ export const de: LandingContent = {
   trust: {
     pressTitle: 'Presse',
     partnersTitle: 'Partner',
-    standardsTitle: 'Regulatorische und technische Grundlagen',
     externalHint: '(öffnet in neuem Tab)',
   },
 
   platform: {
-    label: 'Plattform',
-    title: 'Vom Dokumentenordner zum veröffentlichten Batteriepass.',
-    intro:
-      'Drei Arbeitsschritte mit klar getrennter Verantwortung: Die Software strukturiert die Daten, Ihr Team prüft und gibt frei.',
-    more: { label: 'Mehr zur KI-Ingestion', href: ROUTES.ingestion },
-    outcomes: [
-      'Bestehende PDFs direkt nutzbar',
-      'Offene Pflichtfelder automatisch markiert',
-      'Freigabe & QR-Code in Tagen statt Monaten',
-    ],
+    label: 'So funktioniert es',
+    title: 'In 3 Schritten vom PDF-Ordner zum fertigen QR-Code.',
+    more: { label: 'Mehr zum automatischen Auslesen', href: ROUTES.ingestion },
     stepLabel: 'Schritt',
     steps: [
       {
-        title: 'Dokumente bündeln und zuordnen',
-        text: 'Unterlagen hochladen, wie sie sind. Jeder Wert bleibt mit Quelle und Seite verknüpft.',
+        title: 'Unterlagen hochladen',
+        text: 'Ziehen Sie Datenblätter, Prüfberichte und Sicherheitsdatenblätter einfach rein. Die Software liest die Pflichtwerte automatisch aus.',
+        example: 'Beleg: Datenblatt.pdf, Seite 3',
       },
       {
-        title: 'Pflichtfelder prüfen und freigeben',
-        text: 'Lücken werden markiert. Ihr Team gibt frei, jede Entscheidung wird protokolliert.',
+        title: 'Prüfen & Lücken schließen',
+        text: 'Sie sehen sofort, welche Angaben fehlen. Fehlende Werte fordern Sie mit einem Klick per Upload-Link direkt beim Lieferanten an – ohne dass dieser ein Konto braucht.',
+        example: 'CO₂-Fußabdruck: beim Lieferanten angefragt',
       },
       {
-        title: 'Rollenbasiert bereitstellen',
-        text: 'Abruf per QR-Code, Inhalte je Zielgruppe. Export jederzeit möglich.',
+        title: 'Freigeben & drucken',
+        text: 'Ihr Team gibt den Pass frei, lädt den fertigen QR-Code fürs Typenschild herunter und ist für Kunden und Behörden jederzeit auskunftsfähig.',
+        example: 'QR-Code: druckfertig fürs Typenschild',
       },
     ],
-    snippets: {
-      mapping: {
-        title: 'Quellen-Mapping',
-        rows: [
-          { source: 'Datenblatt.pdf', page: 'S. 3', field: 'Nennkapazität' },
-          { source: 'Datenblatt.pdf', page: 'S. 4', field: 'Batteriechemie' },
-          { source: 'Prüfbericht.pdf', page: 'S. 12', field: 'Temperaturbereich' },
-          { source: 'SDB.pdf', page: 'Abschn. 3', field: 'Gefährliche Stoffe' },
-        ],
-      },
-      review: {
-        title: 'Pflichtfeld-Prüfung',
-        checks: [
-          { label: 'Nennkapazität', status: 'approved' },
-          { label: 'Erwartete Lebensdauer', status: 'approved' },
-          { label: 'CO₂-Fußabdruck', status: 'requested' },
-        ],
-        statusLabels: { approved: 'Freigegeben', uploaded: 'Hochgeladen', requested: 'Angefordert', missing: 'Offen' },
-        protocolTitle: 'Freigabe-Protokoll',
-        protocol: [
-          { time: '14:32', text: 'M. Krämer · Nennkapazität' },
-          { time: '14:30', text: 'M. Krämer · Lebensdauer' },
-        ],
-      },
-      access: {
-        title: 'Zugriffsstufen',
-        columns: ['Rolle', 'Sichtbare Daten'],
-        rows: [
-          ['Öffentlichkeit', 'Kategorie, Chemie, Kapazität, CO₂'],
-          ['Berechtigtes Interesse', '+ Demontage, Sicherheit'],
-          ['Behörden', '+ Prüfberichte, Konformität'],
-        ],
-      },
-    },
-    supplier: {
-      label: 'Lieferanten-Portal',
-      title: 'Fehlende Daten direkt beim Zulieferer anfordern.',
-      text: 'Zulieferer erhalten einen geschützten Upload-Link, ohne eigenes Konto.',
-      points: [
-        'Anfrage bezogen auf konkrete Pflichtfelder',
-        'Upload von Nachweisen über einen geschützten Link',
-        'Prüfung eingehender Daten durch Ihr Team vor der Übernahme',
-      ],
-      flowTitle: 'Status je Anfrage',
-      flow: [
-        { status: 'requested', label: 'Angefordert', detail: 'Anfrage an Zulieferer mit Feldbezug' },
-        { status: 'uploaded', label: 'Hochgeladen', detail: 'Nachweis über geschützten Link' },
-        { status: 'approved', label: 'Intern freigegeben', detail: 'Prüfung durch Ihr Team' },
-      ],
-      note: {
-        title: 'Keine erfundenen Werte',
-        text: 'Offene Felder bleiben offen, bis ein Nachweis vorliegt.',
-      },
-    },
   },
 
   comparison: {
-    label: 'Einordnung',
-    title: 'Gebaut für den Mittelstand – nicht für monatelange Konzern-IT-Projekte.',
+    label: 'Warum DPP-Flash',
+    title: 'Zu groß für Excel. Zu schlank für ein teures Konzern-Projekt.',
     intro:
-      'Die meisten Unternehmen stehen vor derselben Wahl: fehleranfällige Tabellenpflege, überdimensionierte Konzern-Suiten – oder ein System, das ab Tag 1 mit vorhandenen Dokumenten arbeitet.',
+      'Bei über 30 Pflichtangaben pro Batterie wird Excel schnell unübersichtlich. Konzern-Software braucht ein eigenes IT-Projekt. DPP-Flash liegt genau dazwischen.',
     table: {
-      caption: 'Vergleich von DPP-Flash mit manueller Pflege und Konzern-Compliance-Suiten',
+      caption: 'Vergleich von DPP-Flash mit Excel und Konzern-Software',
       criterionLabel: 'Kriterium',
       columns: [
-        { label: 'Excel & manuelle Pflege' },
-        { label: 'Konzern-Compliance-Suiten' },
+        { label: 'Excel' },
+        { label: 'Konzern-Software' },
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        {
-          criterion: 'Zeit bis zum ersten Pass',
-          values: ['Schnell erstellt, aber fehleranfällig', '3–9 Monate Implementierung', 'In wenigen Tagen produktiv'],
-        },
-        {
-          criterion: 'Interner Aufwand',
-          values: ['Hohe manuelle Pflege pro Artikel', 'Eigenes IT- & ESG-Projektteam nötig', 'Vom bestehenden Einkauf/QM bedienbar'],
-        },
-        {
-          criterion: 'Start & IT-Aufwand',
-          values: ['Sofort, aber nicht skalierbar', 'Monate (ERP- & Schnittstellenprojekt)', 'Direktstart aus bestehenden PDFs'],
-        },
-        {
-          criterion: 'Datenbeschaffung',
-          values: ['E-Mail-Pingpong mit Zulieferern', 'Komplexes Lieferanten-Onboarding', 'Einzel-Upload-Link ohne Konto'],
-        },
-        {
-          criterion: 'Prüfbarkeit (Audit)',
-          values: ['Kaum nachvollziehbar', 'Hoch, aber pflegeintensiv', 'Jeder Wert mit PDF-Seite & Freigabe-Log'],
-        },
-        {
-          criterion: 'Datenhoheit',
-          values: ['Manuell', 'Häufig proprietäre Strukturen', 'Offener Export (JSON-LD / CSV), kein Lock-in'],
-        },
-        {
-          criterion: 'Zielgruppe',
-          values: ['Übergangslösung', 'Konzerne mit eigener ESG-Abteilung', 'Hersteller & Importeure im Mittelstand'],
-        },
+        { criterion: 'Start', values: ['Sofort, aber Chaos', 'Monate IT-Projekt', 'In Tagen startklar'] },
+        { criterion: 'Datenpflege', values: ['Alles abtippen', 'ERP-Anbindung nötig', 'PDFs einfach hochladen'] },
+        { criterion: 'Lieferanten', values: ['E-Mail-Pingpong', 'Zulieferer-Portal nötig', '1-Klick-Link ohne Konto'] },
+        { criterion: 'Prüfsicherheit', values: ['Kaum nachweisbar', 'Komplex', 'Jeder Wert mit PDF-Seite belegt'] },
       ],
     },
     cta: {
       text: 'Sie möchten sehen, wie das mit Ihren eigenen Datenblättern aussieht?',
       primary: { label: 'Demo mit eigenem Datenblatt anfragen', href: homeAnchor(ANCHORS.contact) },
-      secondary: { label: 'Live-Musterpass öffnen', href: ROUTES.samplePass },
+      secondary: { label: 'Musterpass ansehen', href: ROUTES.samplePass },
     },
   },
 
   standards: {
-    label: 'Standards & Datenhoheit',
-    title: 'Offene Standards, klare Verträge, Ihre Daten.',
-    intro: 'Alles, was IT, Datenschutz und Einkauf prüfen müssen – an einer Stelle zusammengefasst.',
-    items: [
-      {
-        mark: 'eu',
-        code: 'EU 2023/1542',
-        short: 'Batterieverordnung · Anhang XIII',
-        text: 'Datenfelder und Zugriffsstufen nach Art. 77 und Anhang XIII der EU-Batterieverordnung.',
-      },
-      {
-        mark: 'dataModel',
-        code: 'DIN DKE SPEC 99100',
-        short: 'Datenmodell Batteriepass',
-        text: 'Datenmodell orientiert an der deutschen Spezifikation für Batteriepass-Attribute.',
-      },
-      {
-        mark: 'qr',
-        code: 'ISO/IEC 18004 & GS1',
-        short: 'QR- und Identifikator-Standard',
-        text: 'QR-Kennzeichnung nach ISO/IEC 18004 mit GS1-kompatiblen Identifikatoren.',
-      },
-      {
-        mark: 'privacy',
-        code: 'Art. 28 DSGVO',
-        short: 'Standard-AVV & individueller NDA',
-        text: 'Auftragsverarbeitungsvertrag als Standard, individuelle Vertraulichkeitsvereinbarung auf Anfrage.',
-      },
-      {
-        mark: 'export',
-        code: 'JSON-LD / CSV',
-        short: 'Offener Export · kein Lock-in',
-        text: 'Vollständiger Datenexport in offenen Formaten – zur Übernahme in ERP/PLM oder bei einem Anbieterwechsel.',
-      },
+    label: 'Datenhoheit',
+    title: 'Ihre Daten bleiben Ihre Daten.',
+    text: 'Ein Batteriepass muss über die ganze Lebensdauer der Batterie abrufbar bleiben. Wie Ihre Daten gespeichert, übergeben und geschützt werden, regeln wir verbindlich im Vertrag.',
+    points: [
+      'Kein Lock-in: Exportieren Sie alle Pässe jederzeit als offene Datei.',
+      'DSGVO-konform: Standard-AVV und auf Wunsch individuelle NDA vor dem ersten Test.',
+      'Keine erfundenen KI-Werte: Was nicht in Ihren Dokumenten steht, bleibt offen markiert.',
     ],
-    security: {
-      label: 'Datenhoheit & Vertragssicherheit',
-      title: 'Ein Batteriepass muss über die Lebensdauer der Batterie verfügbar bleiben.',
-      text: 'Deshalb setzen wir auf offene Formate statt proprietärer Strukturen und regeln Verfügbarkeit und Datenübergabe vertraglich.',
-      points: [
-        'Ihre Daten gehören Ihnen – Export jederzeit, auch bei einem Anbieterwechsel',
-        'Auftragsverarbeitung nach Art. 28 DSGVO, NDA auf Anfrage',
-        'Unterauftragsverarbeiter und Speicherorte in den Vertragsunterlagen offengelegt',
-        'Keine proprietären Datenformate',
-      ],
-      cta: 'Sicherheits- & Architekturprofil anfragen',
-      ctaSubject: 'Anfrage: Technisches Sicherheits- und Architekturprofil',
-    },
+    cta: 'Sicherheits- & Architekturprofil anfragen',
+    ctaSubject: 'Anfrage: Technisches Sicherheits- und Architekturprofil',
+    more: { label: 'Zum Trust- & Security-Center', href: ROUTES.security },
   },
 
   roadmap: {

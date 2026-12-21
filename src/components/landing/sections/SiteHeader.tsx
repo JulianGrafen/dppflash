@@ -24,7 +24,7 @@ export function SiteHeader({ content: { header, locale } }: SiteHeaderProps) {
     <>
       <UtilityBar utility={navigation.utility} locale={locale} languageLabel={header.languageLabel} />
       <header className="sticky top-0 z-40 border-b border-line bg-surface">
-        <div className={cn(CONTAINER, 'relative flex h-16 items-center justify-between gap-6')}>
+        <div className={cn(CONTAINER, 'relative flex h-16 items-center justify-between gap-3 sm:gap-6')}>
           <Logo href={ROUTES.home[locale]} label={header.homeLabel} priority />
 
           <MainNav navigation={navigation} label={header.navLabel} />
@@ -39,7 +39,7 @@ export function SiteHeader({ content: { header, locale } }: SiteHeaderProps) {
             >
               {signIn.label}
             </a>
-            <ButtonLink href={demo.href} className="hidden sm:inline-flex">
+            <ButtonLink href={demo.href} className="px-3 sm:px-4">
               {demo.label}
             </ButtonLink>
             <MobileNav navigation={navigation} header={header} locale={locale} />

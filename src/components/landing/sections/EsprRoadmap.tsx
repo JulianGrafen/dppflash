@@ -1,6 +1,6 @@
 import { cn } from '@/lib/utils';
 import type { LandingContent } from '@/data/landing/types';
-import { ANCHORS, CARD, NUMERIC } from '../tokens';
+import { ANCHORS, CARD, LABEL, NUMERIC } from '../tokens';
 import { EnterpriseSection, SectionHeader } from '../ui/EnterpriseSection';
 import { StatusBadge } from '../ui/StatusBadge';
 
@@ -10,14 +10,18 @@ interface EsprRoadmapProps {
 
 const CELL = 'px-5 py-4 align-top';
 
-/** Regulatorik & Branchen: Roadmap nach Produktgruppen. */
+/**
+ * Regulatorik & Branchen: Roadmap nach Produktgruppen.
+ * Ab md eine Tabelle; darunter je Produktgruppe eine gestapelte Karte – kein horizontales Scrollen.
+ */
 export function EsprRoadmap({ roadmap: { title, more, caption, columns, rows, note } }: EsprRoadmapProps) {
   return (
     <EnterpriseSection id={ANCHORS.industries} labelledBy="roadmap-title">
       <SectionHeader id="roadmap-title" title={title} more={more} />
 
-      <div className={cn(CARD, 'relative mt-12 overflow-x-auto')}>
-        <table className="w-full min-w-[44rem] border-collapse text-left text-[0.9375rem]">
+      {/* Desktop/Tablet */}
+      <div className={cn(CARD, 'mt-12 hidden overflow-hidden md:block')}>
+        <table className="w-full border-collapse text-left text-[0.9375rem]">
           <caption className="sr-only">{caption}</caption>
           <thead className="border-b border-line bg-surface-muted text-[11px] uppercase tracking-[0.08em] text-ink-muted">
             <tr>
@@ -49,7 +53,37 @@ export function EsprRoadmap({ roadmap: { title, more, caption, columns, rows, no
         </table>
       </div>
 
-      <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-muted">{note}</p>
+      {/* Mobil: gestapelte Karten */}
+      <ul className="mt-10 space-y-3 md:hidden" aria-label={caption}>
+        {rows.map((row) => (
+          <li
+            key={row.group}
+            className={cn(CARD, 'p-5', row.active && 'border-l-2 border-l-brand bg-surface-muted/60')}
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <h3 className="text-lg font-semibold text-ink">{row.group}</h3>
+                {row.scope && <p className="mt-0.5 text-[15px] text-ink-muted">{row.scope}</p>}
+              </div>
+              <StatusBadge status={row.active ? 'approved' : 'missing'} label={row.availability} className="mt-1" />
+            </div>
+            <dl className="mt-4 space-y-3 border-t border-line pt-4">
+              <div>
+                <dt className={LABEL}>{columns.status}</dt>
+                <dd className={cn('mt-1 text-base leading-relaxed', row.active ? 'font-semibold text-ink' : 'text-ink-muted')}>
+                  {row.status}
+                </dd>
+              </div>
+              <div>
+                <dt className={LABEL}>{columns.legalBasis}</dt>
+                <dd className={cn(NUMERIC, 'mt-1 text-base text-ink-muted')}>{row.legalBasis}</dd>
+              </div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+
+      <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-ink-muted md:text-sm">{note}</p>
     </EnterpriseSection>
   );
 }

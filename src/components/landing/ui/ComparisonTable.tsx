@@ -80,10 +80,10 @@ export function ComparisonTable({ data, className }: { data: ComparisonData; cla
                   key={column.label}
                   className={cn('px-4 py-3', column.highlight && cn(HIGHLIGHT_BG, 'border-l-2 border-l-brand'))}
                 >
-                  <dt className={cn(NUMERIC, 'text-[11px] uppercase tracking-[0.08em] text-ink-muted')}>{column.label}</dt>
+                  <dt className={cn(NUMERIC, 'text-[13px] uppercase tracking-[0.08em] text-ink-muted')}>{column.label}</dt>
                   <dd
                     className={cn(
-                      'mt-1 text-[0.9375rem] leading-relaxed',
+                      'mt-1 text-base leading-relaxed',
                       column.highlight ? 'font-semibold text-ink' : 'text-ink-muted',
                     )}
                   >

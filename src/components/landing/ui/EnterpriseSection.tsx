@@ -37,7 +37,7 @@ export function EnterpriseSection({
       className={cn(
         'scroll-mt-16 border-t border-line',
         TONES[tone],
-        spacing === 'regular' ? 'py-14 sm:py-16 lg:py-20' : 'py-8 sm:py-10',
+        spacing === 'regular' ? 'py-12 md:py-20' : 'py-8 sm:py-10',
         className,
       )}
     >
@@ -60,7 +60,7 @@ export function SectionHeader({ id, label, title, intro, more, className }: Sect
     <header className={cn('grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-12', className)}>
       <div className="lg:col-span-7">
         {label && <Label>{label}</Label>}
-        <h2 id={id} className={cn('text-3xl sm:text-4xl lg:leading-[1.1]', label && 'mt-3', DISPLAY)}>
+        <h2 id={id} className={cn('text-[1.75rem] leading-tight sm:text-4xl lg:leading-[1.1]', label && 'mt-3', DISPLAY)}>
           {title}
         </h2>
       </div>

@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import { cn } from '@/lib/utils';
 import { JsonLd } from '@/app/_components/seo/JsonLd';
-import { ARCHITECTURE_FLOW } from '@/data/architecture';
 import { getLandingContent, type Locale } from '@/data/landing';
 import { PRE_FOOTER_CTA } from '@/data/pre-footer';
 import { PROBLEM_SECTION } from '@/data/problem';
-import { PRODUCT_RANGE } from '@/data/product-range';
 import { PROOF_POINTS } from '@/data/proof-points';
 import { ROLE_TABS } from '@/data/roles';
 import { ComparisonSection } from './sections/ComparisonSection';
@@ -16,7 +14,6 @@ import { Hero } from './sections/Hero';
 import { PlatformSection } from './sections/PlatformSection';
 import { PreFooterCta } from './sections/PreFooterCta';
 import { ProblemSection } from './sections/ProblemSection';
-import { ProductRangeSection } from './sections/ProductRangeSection';
 import { ProofPointStrip } from './sections/ProofPointStrip';
 import { SiteFooter } from './sections/SiteFooter';
 import { SiteHeader } from './sections/SiteHeader';
@@ -55,7 +52,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
   };
 
   return (
-    <div lang={locale} className="min-h-screen bg-surface text-ink antialiased">
+    <div lang={locale} className="min-h-screen overflow-x-clip bg-surface text-ink antialiased">
       <a
         href="#inhalt"
         className={cn(
@@ -71,15 +68,14 @@ export function LandingPage({ locale }: { locale: Locale }) {
       {/* Globale main-Regeln (max-width 48rem, Umbruch) gelten der Pass-Ansicht und werden hier neutralisiert. */}
       <main id="inhalt" className="m-0 max-w-none p-0 [overflow-wrap:normal] [word-break:normal]">
         <Hero hero={content.hero} />
-        <TrustGrid trust={content.trust} standards={content.standards.items} locale={locale} />
+        <TrustGrid trust={content.trust} locale={locale} />
         <ProofPointStrip content={PROOF_POINTS[locale]} />
         {/* Dramaturgie: Problem → Lösung (Plattform) → Einordnung (Vergleich) */}
         <ProblemSection content={PROBLEM_SECTION[locale]} />
         {/* Reihenfolge entspricht der Hauptnavigation */}
         <PlatformSection platform={content.platform} roles={ROLE_TABS[locale]} />
-        <ProductRangeSection content={PRODUCT_RANGE[locale]} />
         <ComparisonSection comparison={content.comparison} />
-        <StandardsSection standards={content.standards} architecture={ARCHITECTURE_FLOW[locale]} />
+        <StandardsSection standards={content.standards} />
         <EsprRoadmap roadmap={content.roadmap} />
         <FaqSection faq={content.faq} locale={locale} />
         <ContactSection contact={content.contact} locale={locale} />

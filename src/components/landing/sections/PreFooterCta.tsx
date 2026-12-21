@@ -12,7 +12,7 @@ export function PreFooterCta({ content }: { content: PreFooterCtaContent }) {
           <h2 id="pre-footer-title" className="text-xl font-semibold tracking-[-0.02em] text-ink text-balance sm:text-2xl">
             {content.title}
           </h2>
-          <p className="mt-1.5 text-[0.9375rem] text-ink-muted">{content.text}</p>
+          <p className="mt-1.5 text-base text-ink-muted md:text-[0.9375rem]">{content.text}</p>
         </div>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
           <ButtonLink href={content.primary.href} size="lg">

@@ -88,7 +88,7 @@ const de: SiteNavigation = {
         link: { label: 'Alle Standards', href: homeAnchor(ANCHORS.standards) },
       },
       items: [
-        { label: 'Datenfluss vom Dokument zum QR-Code', href: homeAnchor(ANCHORS.architecture), description: 'Systemaufbau in drei Stufen' },
+        { label: 'Datenfluss vom Dokument zum QR-Code', href: `${ROUTES.security}#architecture`, description: 'Systemaufbau in drei Stufen' },
         { label: 'Sicherheit, Hosting und Dienstleister', href: ROUTES.security, description: 'Trust- & Security-Center' },
         { label: 'Vertrag zur Auftragsverarbeitung (AVV)', href: `${ROUTES.security}#avv`, description: 'Inhalte nach Art. 28 DSGVO' },
       ],
@@ -164,7 +164,7 @@ const en: SiteNavigation = {
         link: { label: 'All standards', href: homeAnchor(ANCHORS.standards, 'en') },
       },
       items: [
-        { label: 'Data flow from document to QR code', href: homeAnchor(ANCHORS.architecture, 'en'), description: 'System architecture in three stages' },
+        { label: 'Data flow from document to QR code', href: `${ROUTES.security}#architecture`, description: 'System architecture in three stages' },
         { label: 'Security, hosting and service providers', href: ROUTES.security, description: 'Trust & Security Center (German)' },
         { label: 'Data processing agreement (DPA)', href: `${ROUTES.security}#avv`, description: 'Contents under GDPR Art. 28 (German)' },
       ],
@@ -240,7 +240,7 @@ const fr: SiteNavigation = {
         link: { label: 'Toutes les normes', href: homeAnchor(ANCHORS.standards, 'fr') },
       },
       items: [
-        { label: 'Flux de données du document au QR code', href: homeAnchor(ANCHORS.architecture, 'fr'), description: 'Architecture en trois étapes' },
+        { label: 'Flux de données du document au QR code', href: `${ROUTES.security}#architecture`, description: 'Architecture en trois étapes' },
         { label: 'Sécurité, hébergement et prestataires', href: ROUTES.security, description: 'Trust & Security Center (en allemand)' },
         { label: 'Contrat de sous-traitance (DPA)', href: `${ROUTES.security}#avv`, description: 'Contenu selon l’art. 28 RGPD (en allemand)' },
       ],

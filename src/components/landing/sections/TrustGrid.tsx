@@ -1,44 +1,25 @@
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
-import type { LandingContent, Locale, StandardItem } from '@/data/landing/types';
+import type { LandingContent, Locale } from '@/data/landing/types';
 import { PARTNER_LOGOS, PRESS_LOGOS, logoHeight, type TrustLogo } from '@/data/trust';
 import { FOCUS_RING, LABEL, NUMERIC } from '../tokens';
-import { StandardMark } from '../ui/StandardMark';
 
 interface TrustGridProps {
   trust: LandingContent['trust'];
-  standards: StandardItem[];
   locale: Locale;
 }
 
 /**
- * Trust-Leiste in voller Breite: oben Presse & Partner, darunter die Standards als offene Reihe.
- * Nur eine Trennlinie zwischen beiden Zeilen.
+ * Trust-Leiste in voller Breite: Presse und Partner in einer ruhigen Zeile.
+ * Bewusst ohne Normen-Aufzählung – Details stehen auf der Security-Seite.
  */
-export function TrustGrid({ trust, standards, locale }: TrustGridProps) {
+export function TrustGrid({ trust, locale }: TrustGridProps) {
   return (
-    <section aria-label={`${trust.pressTitle} · ${trust.partnersTitle} · ${trust.standardsTitle}`} className="border-y border-line bg-surface">
-      <div className="mx-auto w-full max-w-[96rem] px-5 sm:px-8 lg:px-12">
-        {/* Zeile 1: Presse & Partner */}
-        <div className="flex flex-col items-center gap-6 py-8 md:flex-row md:justify-center md:gap-16">
+    <section aria-label={`${trust.pressTitle} · ${trust.partnersTitle}`} className="border-y border-line bg-surface">
+      <div className="mx-auto w-full max-w-[96rem] px-4 sm:px-6 lg:px-12">
+        <div className="flex flex-col items-center gap-8 py-8 md:flex-row md:justify-center md:gap-16">
           <LogoGroup title={trust.pressTitle} logos={PRESS_LOGOS} locale={locale} hint={trust.externalHint} />
           <LogoGroup title={trust.partnersTitle} logos={PARTNER_LOGOS} locale={locale} hint={trust.externalHint} />
-        </div>
-
-        {/* Zeile 2: Regulatorische und technische Standards */}
-        <div className="border-t border-line py-8">
-          <h2 className={LABEL}>{trust.standardsTitle}</h2>
-          <ul className="mt-5 grid grid-cols-1 gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-5">
-            {standards.map((item) => (
-              <li key={item.code} className="flex items-start gap-3">
-                <StandardMark mark={item.mark} />
-                <div className="min-w-0">
-                  <p className={cn(NUMERIC, 'text-sm font-medium text-ink')}>{item.code}</p>
-                  <p className="mt-1 text-[13px] leading-snug text-ink-muted">{item.short}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>
@@ -57,7 +38,7 @@ function LogoGroup({ title, logos, locale, hint, className }: LogoGroupProps) {
   return (
     <div className={cn('flex flex-col items-center gap-4 sm:flex-row sm:gap-8', className)}>
       <h2 className={cn(LABEL, 'shrink-0 leading-10')}>{title}</h2>
-      <ul className="flex flex-wrap items-center justify-center gap-x-9 gap-y-3">
+      <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 sm:gap-x-9">
         {logos.map((item) => (
           <li key={item.id}>
             {item.href ? (

@@ -19,29 +19,29 @@ export const PROOF_POINTS: Record<Locale, ProofPointStripContent> = {
     label: 'Kennzahlen',
     items: [
       // Entspricht dem Pflichtfeld-Umfang des Musterpasses (hero.console.pass.total = 31).
-      { value: '31+', label: 'Pflichtfelder nach Anhang XIII abgebildet' },
-      { value: '18.02.2027', label: 'Stichtag EU-Batterieverordnung' },
-      // Gleiche Stufen wie platform.snippets.access: Recycler fallen unter „berechtigtes Interesse“.
-      { value: '3', label: 'Zugriffsstufen: Öffentlichkeit, berechtigtes Interesse (z. B. Recycler), Behörden' },
-      { value: '100 %', label: 'Offener Datenexport (JSON-LD / CSV)' },
+      { value: '31+', label: 'Pflichtangaben des Batteriepasses abgedeckt' },
+      { value: '18.02.2027', label: 'Ab diesem Tag gilt die Pflicht' },
+      // Recycler und Werkstätten fallen rechtlich unter „berechtigtes Interesse“.
+      { value: '3', label: 'Sichtbarkeitsstufen: Öffentlichkeit, Recycler & Werkstätten, Behörden' },
+      { value: '100 %', label: 'Ihrer Daten jederzeit exportierbar – kein Lock-in' },
     ],
   },
   en: {
     label: 'Key figures',
     items: [
-      { value: '31+', label: 'Mandatory fields under Annex XIII mapped' },
-      { value: '18.02.2027', label: 'EU Battery Regulation deadline' },
-      { value: '3', label: 'Access levels: public, legitimate interest (e.g. recyclers), authorities' },
-      { value: '100 %', label: 'Open data export (JSON-LD / CSV)' },
+      { value: '31+', label: 'Mandatory battery passport data covered' },
+      { value: '18.02.2027', label: 'The date the obligation applies' },
+      { value: '3', label: 'Visibility levels: public, recyclers & repairers, authorities' },
+      { value: '100 %', label: 'Of your data exportable at any time – no lock-in' },
     ],
   },
   fr: {
     label: 'Chiffres clés',
     items: [
-      { value: '31+', label: 'Champs obligatoires de l’annexe XIII couverts' },
-      { value: '18.02.2027', label: 'Échéance du règlement européen sur les batteries' },
-      { value: '3', label: 'Niveaux d’accès : public, intérêt légitime (par ex. recycleurs), autorités' },
-      { value: '100 %', label: 'Export ouvert des données (JSON-LD / CSV)' },
+      { value: '31+', label: 'Données obligatoires du passeport couvertes' },
+      { value: '18.02.2027', label: 'Date d’entrée en vigueur de l’obligation' },
+      { value: '3', label: 'Niveaux de visibilité : public, recycleurs & réparateurs, autorités' },
+      { value: '100 %', label: 'De vos données exportables à tout moment – sans verrouillage' },
     ],
   },
 };

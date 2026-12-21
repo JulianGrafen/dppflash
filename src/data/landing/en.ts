@@ -17,16 +17,16 @@ export const en: LandingContent = {
   },
 
   hero: {
-    normTag: 'Regulation (EU) 2023/1542 · Deadline 18 Feb 2027',
-    title: 'Digital battery passports for mid-sized manufacturers.',
+    normTag: 'EU battery passport · Mandatory from 18 Feb 2027',
+    title: 'Create battery passports – without weeks of PDF chaos.',
     subline:
-      'From PDF folder to print-ready QR code for LMT, EV and industrial batteries over 2 kWh – no ERP project, with source evidence down to the document page.',
+      'Upload the data sheets and test reports you already have. DPP-Flash turns them into your battery passport with QR code in minutes – no ERP project, no manual typing.',
     primaryCta: 'Request a demo',
-    secondaryCta: 'Open live sample passport',
+    secondaryCta: 'View sample passport',
     results: [
-      'Ready to start without ERP integration',
-      'Every value traced to its PDF page',
-      'Print-ready QR code & open export',
+      'Start with your existing PDFs',
+      'Request missing data via link',
+      'Print-ready QR code for the rating plate',
     ],
     console: {
       ariaLabel:
@@ -76,192 +76,72 @@ export const en: LandingContent = {
   trust: {
     pressTitle: 'Press',
     partnersTitle: 'Partners',
-    standardsTitle: 'Regulatory and technical foundations',
     externalHint: '(opens in a new tab)',
   },
 
   platform: {
-    label: 'Platform',
-    title: 'From document folder to published battery passport.',
-    intro:
-      'Three steps with clearly separated responsibilities: the software structures the data, your team reviews and approves.',
-    more: { label: 'More on AI ingestion', href: ROUTES.ingestion },
-    outcomes: [
-      'Use your existing PDFs as they are',
-      'Open mandatory fields flagged automatically',
-      'Approval & QR code in days, not months',
-    ],
+    label: 'How it works',
+    title: 'From PDF folder to finished QR code in 3 steps.',
+    more: { label: 'More on automatic data capture', href: ROUTES.ingestion },
     stepLabel: 'Step',
     steps: [
       {
-        title: 'Collect and map documents',
-        text: 'Upload documents as they are. Every value stays linked to its source and page.',
+        title: 'Upload your documents',
+        text: 'Drag in data sheets, test reports and safety data sheets. The software reads the mandatory values automatically.',
+        example: 'Source: datasheet.pdf, page 3',
       },
       {
-        title: 'Review and approve mandatory fields',
-        text: 'Gaps are flagged. Your team approves, every decision is logged.',
+        title: 'Review & close gaps',
+        text: 'You see at once which data is missing. Request missing values from your supplier with one click via an upload link – no supplier account needed.',
+        example: 'Carbon footprint: requested from supplier',
       },
       {
-        title: 'Provide role-based access',
-        text: 'Access via QR code, content per audience. Export at any time.',
+        title: 'Approve & print',
+        text: 'Your team approves the passport, downloads the print-ready QR code for the rating plate and can answer customers and authorities at any time.',
+        example: 'QR code: print-ready for the rating plate',
       },
     ],
-    snippets: {
-      mapping: {
-        title: 'Source mapping',
-        rows: [
-          { source: 'Datasheet.pdf', page: 'p. 3', field: 'Rated capacity' },
-          { source: 'Datasheet.pdf', page: 'p. 4', field: 'Battery chemistry' },
-          { source: 'TestReport.pdf', page: 'p. 12', field: 'Temperature range' },
-          { source: 'SDS.pdf', page: 'sec. 3', field: 'Hazardous substances' },
-        ],
-      },
-      review: {
-        title: 'Mandatory field review',
-        checks: [
-          { label: 'Rated capacity', status: 'approved' },
-          { label: 'Expected lifetime', status: 'approved' },
-          { label: 'Carbon footprint', status: 'requested' },
-        ],
-        statusLabels: { approved: 'Approved', uploaded: 'Uploaded', requested: 'Requested', missing: 'Open' },
-        protocolTitle: 'Approval log',
-        protocol: [
-          { time: '14:32', text: 'M. Krämer · Rated capacity' },
-          { time: '14:30', text: 'M. Krämer · Lifetime' },
-        ],
-      },
-      access: {
-        title: 'Access levels',
-        columns: ['Role', 'Visible data'],
-        rows: [
-          ['Public', 'Category, chemistry, capacity, CO₂'],
-          ['Legitimate interest', '+ dismantling, safety'],
-          ['Authorities', '+ test reports, conformity'],
-        ],
-      },
-    },
-    supplier: {
-      label: 'Supplier portal',
-      title: 'Request missing data, review evidence, close gaps reliably.',
-      text: 'Suppliers get a protected upload link, no account needed.',
-      points: [
-        'Requests tied to specific mandatory fields',
-        'Evidence upload via a protected link',
-        'Your team reviews incoming data before it is applied',
-      ],
-      flowTitle: 'Status per request',
-      flow: [
-        { status: 'requested', label: 'Requested', detail: 'Request to supplier, tied to field' },
-        { status: 'uploaded', label: 'Uploaded', detail: 'Evidence via protected link' },
-        { status: 'approved', label: 'Approved internally', detail: 'Reviewed by your team' },
-      ],
-      note: {
-        title: 'No invented values',
-        text: 'Open fields stay open until evidence is available.',
-      },
-    },
   },
 
   comparison: {
-    label: 'Positioning',
-    title: 'Built for mid-sized companies – not for months-long corporate IT projects.',
+    label: 'Why DPP-Flash',
+    title: 'Too big for Excel. Too lean for an expensive enterprise project.',
     intro:
-      'Most companies face the same choice: error-prone spreadsheet upkeep, oversized enterprise suites – or a system that works with existing documents from day one.',
+      'With more than 30 mandatory data points per battery, Excel quickly gets messy. Enterprise software needs its own IT project. DPP-Flash sits right in between.',
     table: {
-      caption: 'Comparison of DPP-Flash with manual upkeep and enterprise compliance suites',
+      caption: 'Comparison of DPP-Flash with Excel and enterprise software',
       criterionLabel: 'Criterion',
       columns: [
-        { label: 'Excel & manual upkeep' },
-        { label: 'Enterprise compliance suites' },
+        { label: 'Excel' },
+        { label: 'Enterprise software' },
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        {
-          criterion: 'Time to first passport',
-          values: ['Quick to set up, but error-prone', '3–9 months of implementation', 'Productive within a few days'],
-        },
-        {
-          criterion: 'Internal effort',
-          values: ['High manual upkeep per item', 'Dedicated IT & ESG project team required', 'Run by your existing procurement/QM team'],
-        },
-        {
-          criterion: 'Start & IT effort',
-          values: ['Immediate, but does not scale', 'Months (ERP & interface project)', 'Direct start from existing PDFs'],
-        },
-        {
-          criterion: 'Data collection',
-          values: ['Email ping-pong with suppliers', 'Complex supplier onboarding', 'Single upload link, no account'],
-        },
-        {
-          criterion: 'Auditability',
-          values: ['Hard to trace', 'High, but maintenance-heavy', 'Every value with PDF page & approval log'],
-        },
-        {
-          criterion: 'Data sovereignty',
-          values: ['Manual', 'Often proprietary structures', 'Open export (JSON-LD / CSV), no lock-in'],
-        },
-        {
-          criterion: 'Target group',
-          values: ['Interim solution', 'Corporations with their own ESG department', 'Mid-sized manufacturers & importers'],
-        },
+        { criterion: 'Getting started', values: ['Immediate, but chaotic', 'Months-long IT project', 'Ready in days'] },
+        { criterion: 'Data upkeep', values: ['Type everything in', 'ERP integration required', 'Just upload PDFs'] },
+        { criterion: 'Suppliers', values: ['Email ping-pong', 'Supplier portal required', 'One-click link, no account'] },
+        { criterion: 'Audit readiness', values: ['Hard to prove', 'Complex', 'Every value backed by a PDF page'] },
       ],
     },
     cta: {
       text: 'Want to see how this works with your own data sheets?',
       primary: { label: 'Request a demo with your data sheet', href: homeAnchor(ANCHORS.contact, 'en') },
-      secondary: { label: 'Open live sample passport', href: ROUTES.samplePass },
+      secondary: { label: 'View sample passport', href: ROUTES.samplePass },
     },
   },
 
   standards: {
-    label: 'Standards & data sovereignty',
-    title: 'Open standards, clear contracts, your data.',
-    intro: 'Everything IT, data protection and procurement need to review – in one place.',
-    items: [
-      {
-        mark: 'eu',
-        code: 'EU 2023/1542',
-        short: 'Battery Regulation · Annex XIII',
-        text: 'Data fields and access levels according to Art. 77 and Annex XIII of the EU Battery Regulation.',
-      },
-      {
-        mark: 'dataModel',
-        code: 'DIN DKE SPEC 99100',
-        short: 'Battery passport data model',
-        text: 'Data model aligned with the German specification for battery passport attributes.',
-      },
-      {
-        mark: 'qr',
-        code: 'ISO/IEC 18004 & GS1',
-        short: 'QR and identifier standard',
-        text: 'QR marking according to ISO/IEC 18004 with GS1-compatible identifiers.',
-      },
-      {
-        mark: 'privacy',
-        code: 'Art. 28 GDPR',
-        short: 'Standard DPA & individual NDA',
-        text: 'Data processing agreement as standard, individual non-disclosure agreement on request.',
-      },
-      {
-        mark: 'export',
-        code: 'JSON-LD / CSV',
-        short: 'Open export · no lock-in',
-        text: 'Full data export in open formats – for ERP/PLM systems or when switching providers.',
-      },
+    label: 'Data sovereignty',
+    title: 'Your data stays your data.',
+    text: 'A battery passport has to remain available for the whole life of the battery. How your data is stored, handed over and protected is set out bindingly in the contract.',
+    points: [
+      'No lock-in: export all passports at any time as an open file.',
+      'GDPR-compliant: standard DPA and, on request, an individual NDA before the first test.',
+      'No AI-invented values: anything not in your documents stays marked as open.',
     ],
-    security: {
-      label: 'Data sovereignty & contractual security',
-      title: 'A battery passport must remain available for the lifetime of the battery.',
-      text: 'That is why we rely on open formats instead of proprietary structures and regulate availability and data handover by contract.',
-      points: [
-        'Your data belongs to you – export at any time, including when switching providers',
-        'Data processing under Art. 28 GDPR, NDA on request',
-        'Sub-processors and storage locations disclosed in the contract documents',
-        'No proprietary data formats',
-      ],
-      cta: 'Request security & architecture profile',
-      ctaSubject: 'Request: technical security and architecture profile',
-    },
+    cta: 'Request security & architecture profile',
+    ctaSubject: 'Request: technical security and architecture profile',
+    more: { label: 'Visit the Trust & Security Center', href: ROUTES.security },
   },
 
   roadmap: {

@@ -13,7 +13,7 @@ export function ResourceCard({ resource, className }: { resource: ResourceTeaser
       <h3 id="resource-title" className="mt-3 text-xl font-semibold tracking-tight text-ink">
         {title}
       </h3>
-      <p className="mt-3 text-[0.9375rem] leading-relaxed text-ink-muted">{text}</p>
+      <p className="mt-3 text-base leading-relaxed text-ink-muted md:text-[0.9375rem]">{text}</p>
       <div className="mt-6 border-t border-line pt-6">
         <ButtonLink href={cta.href} variant="secondary" className="w-full sm:w-auto">
           {cta.label}

@@ -34,7 +34,7 @@ export function Accordion({ items, className }: AccordionProps) {
               className="mt-0.5 size-5 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180"
             />
           </summary>
-          <p className="max-w-3xl pb-6 pr-10 leading-relaxed text-ink-muted">{answer}</p>
+          <p className="max-w-3xl pb-6 text-base leading-relaxed text-ink-muted sm:pr-10">{answer}</p>
         </details>
       ))}
     </div>

@@ -21,13 +21,13 @@ export function ComplianceConsole({ console: c, className }: ComplianceConsolePr
   return (
     <figure
       aria-label={c.ariaLabel}
-      className={cn(CARD, 'w-full max-w-sm overflow-hidden shadow-[0_24px_60px_-24px_rgba(15,23,42,0.45)]', className)}
+      className={cn(CARD, 'w-full max-w-full overflow-hidden shadow-[0_24px_60px_-24px_rgba(15,23,42,0.45)] sm:max-w-sm', className)}
     >
       <div className="flex items-start justify-between gap-3 px-5 pb-4 pt-5">
         <div className="min-w-0">
           <p className={LABEL}>{pass.title}</p>
           <p className="mt-1.5 truncate font-semibold text-ink">{pass.product}</p>
-          <p className={cn(NUMERIC, 'mt-0.5 text-[11px] text-ink-muted')}>{pass.passId}</p>
+          <p className={cn(NUMERIC, 'mt-0.5 text-[13px] text-ink-muted md:text-[11px]')}>{pass.passId}</p>
         </div>
         <span className={cn(TAG, 'shrink-0 border-line-strong bg-surface-muted text-ink-muted')}>{c.sampleBadge}</span>
       </div>
@@ -37,7 +37,7 @@ export function ComplianceConsole({ console: c, className }: ComplianceConsolePr
         <div aria-hidden="true" className="h-1.5 flex-1 bg-line">
           <div className="h-full bg-brand" style={{ width: `${percent}%` }} />
         </div>
-        <span className={cn(NUMERIC, 'text-[11px] text-ink-muted')}>
+        <span className={cn(NUMERIC, 'text-[13px] text-ink-muted md:text-[11px]')}>
           <span className="font-medium text-brand">
             {pass.completed}/{pass.total}
           </span>{' '}
@@ -46,9 +46,13 @@ export function ComplianceConsole({ console: c, className }: ComplianceConsolePr
       </div>
 
       <dl className="divide-y divide-line border-t border-line">
-        {pass.fields.map((field) => (
-          <div key={field.label} className="flex items-center justify-between gap-3 px-5 py-2.5">
-            <dt className="min-w-0 truncate text-[13px] text-ink">{field.label}</dt>
+        {/* Mobil kompakt: nur die ersten drei Zeilen */}
+        {pass.fields.map((field, index) => (
+          <div
+            key={field.label}
+            className={cn('items-center justify-between gap-3 px-5 py-2.5', index < 3 ? 'flex' : 'hidden md:flex')}
+          >
+            <dt className="min-w-0 truncate text-sm text-ink md:text-[13px]">{field.label}</dt>
             <dd className="shrink-0">
               <StatusBadge status={field.status} label={pass.statusLabels[field.status]} />
             </dd>
@@ -59,9 +63,9 @@ export function ComplianceConsole({ console: c, className }: ComplianceConsolePr
       <div className="flex items-center gap-3 border-t border-line bg-surface-muted px-5 py-3">
         <QrGlyph className="size-10 shrink-0" />
         <div className="min-w-0">
-          <p className="text-xs font-semibold text-ink">{c.qr.title}</p>
+          <p className="text-sm font-semibold text-ink md:text-xs">{c.qr.title}</p>
           {lastActivity && (
-            <p className="mt-0.5 truncate text-[11px] text-ink-muted">
+            <p className="mt-0.5 truncate text-[13px] text-ink-muted md:text-[11px]">
               <time className={NUMERIC}>{lastActivity.time}</time> · {lastActivity.text}
             </p>
           )}

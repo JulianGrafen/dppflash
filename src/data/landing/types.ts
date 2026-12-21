@@ -41,18 +41,6 @@ export interface AuditEntry {
   text: string;
 }
 
-/** Piktogramm-Schlüssel einer Norm; 'eu' = monochromer Sternenkreis. */
-export type StandardMark = 'eu' | 'dataModel' | 'qr' | 'privacy' | 'export';
-
-/** Norm bzw. Standard: Code (Monospace), Kurzbeschreibung (Trust-Leiste), Erläuterung (Sektion). */
-export interface StandardItem {
-  /** Monochromes Piktogramm (keine Organisationslogos – DIN/ISO/GS1-Marken sind geschützt). */
-  mark: StandardMark;
-  code: string;
-  short: string;
-  text: string;
-}
-
 export interface RoadmapRow {
   group: string;
   scope?: string;
@@ -142,40 +130,18 @@ export interface LandingContent {
     };
   };
 
-  /* ---------- Trust-Leiste: Presse & Partner, Standards ---------- */
+  /* ---------- Trust-Leiste: Presse & Partner ---------- */
   trust: {
     pressTitle: string;
     partnersTitle: string;
-    standardsTitle: string;
     externalHint: string;
   };
 
-  /* ---------- Plattform: 3 Schritte + Lieferanten-Prozess ---------- */
+  /* ---------- Plattform: 3 Schritte, je mit einem kurzen Beispiel ---------- */
   platform: SectionIntro & {
-    /** Einzeilige Ergebnis-Zusammenfassung unter der Headline (genau drei Kennpunkte). */
-    outcomes: [string, string, string];
     stepLabel: string;
-    steps: { title: string; text: string }[];
-    snippets: {
-      mapping: { title: string; rows: { source: string; page: string; field: string }[] };
-      review: {
-        title: string;
-        checks: { label: string; status: FieldStatus }[];
-        statusLabels: Record<FieldStatus, string>;
-        protocolTitle: string;
-        protocol: AuditEntry[];
-      };
-      access: { title: string; columns: [string, string]; rows: [string, string][] };
-    };
-    supplier: {
-      label: string;
-      title: string;
-      text: string;
-      points: string[];
-      flowTitle: string;
-      flow: { status: FieldStatus; label: string; detail: string }[];
-      note: { title: string; text: string };
-    };
+    /** Genau drei Schritte; `example` ist ein einzelnes, kurzes Beispiel-Tag pro Karte. */
+    steps: { title: string; text: string; example: string }[];
   };
 
   /* ---------- Einordnung: Vergleich mit Alternativen ---------- */
@@ -185,10 +151,16 @@ export interface LandingContent {
     cta: { text: string; primary: Link; secondary: Link };
   };
 
-  /* ---------- Standards & Datenhoheit ---------- */
-  standards: SectionIntro & {
-    items: StandardItem[];
-    security: { label: string; title: string; text: string; points: string[]; cta: string; ctaSubject: string };
+  /* ---------- Datenhoheit: dunkle Box mit drei Zusagen ---------- */
+  standards: {
+    label: string;
+    title: string;
+    text: string;
+    points: string[];
+    cta: string;
+    ctaSubject: string;
+    /** Verweis auf das Trust- & Security-Center. */
+    more: Link;
   };
 
   /* ---------- Regulatorik & Branchen ---------- */
