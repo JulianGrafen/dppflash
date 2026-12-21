@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 import type { LandingContent, Locale, StandardItem } from '@/data/landing/types';
-import { PARTNER_LOGOS, PRESS_LOGOS, type TrustLogo } from '@/data/trust';
+import { PARTNER_LOGOS, PRESS_LOGOS, logoHeight, type TrustLogo } from '@/data/trust';
 import { FOCUS_RING, LABEL, NUMERIC } from '../tokens';
 import { StandardMark } from '../ui/StandardMark';
 
@@ -56,8 +56,8 @@ interface LogoGroupProps {
 function LogoGroup({ title, logos, locale, hint, className }: LogoGroupProps) {
   return (
     <div className={cn('flex flex-col items-center gap-4 sm:flex-row sm:gap-8', className)}>
-      <h2 className={cn(LABEL, 'shrink-0 sm:w-16')}>{title}</h2>
-      <ul className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+      <h2 className={cn(LABEL, 'shrink-0 leading-10')}>{title}</h2>
+      <ul className="flex flex-wrap items-center justify-center gap-x-9 gap-y-3">
         {logos.map((item) => (
           <li key={item.id}>
             {item.href ? (
@@ -67,12 +67,13 @@ function LogoGroup({ title, logos, locale, hint, className }: LogoGroupProps) {
                 rel="noopener noreferrer"
                 className={cn('group flex items-center gap-3 rounded-ctl', FOCUS_RING)}
               >
-              {/* Einheitliche Logo-Box: gleiche Höhe, Breite folgt dem Seitenverhältnis */}
-              <span className="flex h-8 items-center">
+              {/* Einheitliche Logo-Box (h-10, mittig); Logo-Höhe optisch nach Fläche ausgeglichen */}
+              <span className="flex h-10 items-center">
                 <Image
                   src={item.logo}
                   alt={item.name}
-                  className="max-h-8 w-auto max-w-[7.5rem] object-contain opacity-80 transition-opacity group-hover:opacity-100"
+                  style={{ height: logoHeight(item.logo) }}
+                  className="w-auto object-contain opacity-80 transition-opacity group-hover:opacity-100"
                 />
               </span>
               {item.caption ? (
@@ -86,8 +87,13 @@ function LogoGroup({ title, logos, locale, hint, className }: LogoGroupProps) {
               </a>
             ) : (
               <span className="group flex items-center gap-3">
-                <span className="flex h-8 items-center">
-                  <Image src={item.logo} alt={item.name} className="max-h-8 w-auto max-w-[7.5rem] object-contain opacity-80" />
+                <span className="flex h-10 items-center">
+                  <Image
+                    src={item.logo}
+                    alt={item.name}
+                    style={{ height: logoHeight(item.logo) }}
+                    className="w-auto object-contain opacity-80"
+                  />
                 </span>
               </span>
             )}
