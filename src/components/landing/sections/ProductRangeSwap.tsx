@@ -172,14 +172,14 @@ export function ProductRangeSwap({ content, images }: ProductRangeSwapProps) {
       <div className="order-1 lg:order-2 lg:col-span-7">
         <div
           className={cn(
-            'relative overflow-hidden rounded-box bg-brand-deep [container-type:inline-size]',
+            'relative overflow-hidden rounded-box border border-line bg-surface [container-type:inline-size]',
             '[--dx:18px] sm:[--dx:34px] lg:[--dx:40px] xl:[--dx:48px]',
           )}
         >
           {/* dezentes Raster als Bühnenboden */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:linear-gradient(to_right,#fff_1px,transparent_1px),linear-gradient(to_bottom,#fff_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,#000_30%,transparent_75%)]"
+            className="pointer-events-none absolute inset-0 opacity-[0.6] [background-image:linear-gradient(to_right,var(--color-line)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-line)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,#000_30%,transparent_75%)]"
           />
           <div
             className="relative cursor-pointer select-none [perspective:1600px]"
@@ -219,7 +219,7 @@ export function ProductRangeSwap({ content, images }: ProductRangeSwapProps) {
                 }}
                 className={cn(
                   'h-1.5 rounded-full transition-all duration-300',
-                  i === activeIndex ? 'w-5 bg-white' : 'w-1.5 bg-white/30 hover:bg-white/60',
+                  i === activeIndex ? 'w-5 bg-brand' : 'w-1.5 bg-line-strong hover:bg-ink-muted',
                   FOCUS_RING_INVERSE,
                 )}
               />
@@ -276,13 +276,13 @@ function SwapCard({ item, image, slot, count, isLeaving, isEntering, reducedMoti
   return (
     <figure
       aria-hidden={!front}
-      className="absolute left-5 top-1/2 m-0 flex w-[var(--card-w)] max-w-[34rem] flex-col overflow-hidden rounded-[10px] border border-white/10 bg-[#141c2c] shadow-[0_24px_60px_-20px_rgb(0_0_0/0.7)] [transform-style:preserve-3d] [will-change:transform]"
+      className="absolute left-5 top-1/2 m-0 flex w-[var(--card-w)] max-w-[34rem] flex-col overflow-hidden rounded-[10px] border border-line bg-surface shadow-[0_24px_50px_-24px_rgb(11_18_32/0.35)] [transform-style:preserve-3d] [will-change:transform]"
       style={style}
     >
-      <figcaption className="flex h-10 shrink-0 items-center gap-2.5 border-b border-white/10 px-3.5 text-white sm:h-11">
-        <Icon {...ICON_PROPS} className="size-4 shrink-0 text-white/70" />
+      <figcaption className="flex h-10 shrink-0 items-center gap-2.5 border-b border-line px-3.5 text-ink sm:h-11">
+        <Icon {...ICON_PROPS} className="size-4 shrink-0 text-ink-muted" />
         <span className="truncate text-sm font-medium">{item.name}</span>
-        <span className="ml-auto hidden text-[11px] tabular-nums text-white/50 sm:inline">{item.legalBasis}</span>
+        <span className="ml-auto hidden text-[11px] tabular-nums text-ink-muted sm:inline">{item.legalBasis}</span>
       </figcaption>
       <div className="relative aspect-[16/10]">
         <Image
@@ -301,7 +301,7 @@ function SwapCard({ item, image, slot, count, isLeaving, isEntering, reducedMoti
         {/* hintere Karten leicht abdunkeln */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-brand-deep transition-opacity duration-700"
+          className="pointer-events-none absolute inset-0 bg-surface transition-opacity duration-700"
           style={{ opacity: Math.min(slot * 0.14, 0.6) }}
         />
       </div>
