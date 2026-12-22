@@ -3383,7 +3383,7 @@
       "dim_b_produkt": "Eisen und Stahl",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 148,
@@ -3406,7 +3406,7 @@
       "dim_b_produkt": "Eisen und Stahl",
       "dim_c_problem": "CO2-Fußabdruck dokumentieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 149,
@@ -3429,7 +3429,7 @@
       "dim_b_produkt": "Aluminium",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 150,
@@ -3452,7 +3452,7 @@
       "dim_b_produkt": "Aluminium",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 151,
@@ -3475,7 +3475,7 @@
       "dim_b_produkt": "Aluminium",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 152,
@@ -3498,7 +3498,7 @@
       "dim_b_produkt": "Reifen",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 153,
@@ -3521,7 +3521,7 @@
       "dim_b_produkt": "Reifen",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 154,
@@ -3544,7 +3544,7 @@
       "dim_b_produkt": "Reifen",
       "dim_c_problem": "Lieferantendaten aus PDFs extrahieren",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 155,
@@ -3567,7 +3567,7 @@
       "dim_b_produkt": "Schuhe",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     },
     {
       "publish_order": 156,
@@ -3590,7 +3590,7 @@
       "dim_b_produkt": "Schuhe",
       "dim_c_problem": "Pflichtangaben & Checkliste",
       "merged_roles": "",
-      "status": "planned"
+      "status": "published"
     }
   ],
   "dropped_or_merged_rows": [
