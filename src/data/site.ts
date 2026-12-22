@@ -72,6 +72,7 @@ export const EXTERNAL = {
     'https://www.ardmediathek.de/video/lokalzeit-aus-koeln/wdr-lokalzeit-aus-koeln-oder-06-11-2026/wdr-koeln/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzM0MmQ0N2YtYWU2Ni00YzZiLWJjMmYtNDllZGQ3ZDkwMjgw',
   laraJohanna: 'https://laraundjohanna.de/',
   kutting: 'https://kutting.work/',
+  schukraft: 'https://schukraft.com/',
   einslive: 'https://www1.wdr.de/radio/1live/index.html',
 } as const;
 

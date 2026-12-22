@@ -2,7 +2,7 @@
 // Nur belegbare Einträge aufnehmen (siehe Projekt-Memory „Landing page trust claims“):
 //  - Presse nur mit Link auf den Beitrag. Kölner Stadt-Anzeiger NICHT aufnehmen (am 21.12.2026 kurz
 //    ergänzt und auf Wunsch wieder entfernt); der Beitrag betraf ein separates KI-Projekt des Teams.
-//  - Keine Vanity-Awards, keine Verzeichnis-Badges (Partnerleiste über dem Footer am 21.12.2026 entfernt).
+//  - Keine Vanity-Awards, keine Verzeichnis-Badges. Partnerleiste über dem Footer zeigt nur PARTNER_LOGOS.
 // Logos liegen monochrom (Navy, transparent) unter src/components/landing/assets.
 import type { StaticImageData } from 'next/image';
 import kutting from '@/components/landing/assets/partner-kutting.png';
@@ -69,5 +69,6 @@ export const PARTNER_LOGOS: TrustLogo[] = [
     id: 'schukraft',
     name: 'schukraft marketing',
     logo: schukraft,
+    href: EXTERNAL.schukraft,
   },
 ];

@@ -2,6 +2,7 @@ import { cn } from "@/lib/utils";
 import type { LandingContent } from "@/data/landing/types";
 import { CONTAINER, FOCUS_RING, LABEL, NUMERIC, ROUTES } from "../tokens";
 import { Logo } from "../ui/Logo";
+import { PartnerBar } from "./PartnerBar";
 
 interface SiteFooterProps {
   content: LandingContent;
@@ -17,6 +18,7 @@ export function SiteFooter({
 
   return (
     <>
+      <PartnerBar locale={locale} />
       <footer className="border-t border-line bg-surface-muted">
         <div className={cn(CONTAINER, "py-12 sm:py-14")}>
           <div className="grid gap-10 lg:grid-cols-12">
