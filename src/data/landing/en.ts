@@ -18,15 +18,15 @@ export const en: LandingContent = {
 
   hero: {
     normTag: 'EU battery passport · Mandatory from 18 Feb 2027',
-    title: 'Create battery passports – without weeks of PDF chaos.',
+    title: 'Battery passports without PDF chaos or supplier ping-pong.',
     subline:
-      'Upload the data sheets and test reports you already have. DPP-Flash turns them into your battery passport with QR code in minutes – no ERP project, no manual typing.',
+      'Start right away with your datasheets – or connect your ERP directly via custom connectors. DPP-Flash extracts mandatory values audit-proof, requests missing data from suppliers automatically and produces your print-ready EU battery passport.',
     primaryCta: 'Request a demo',
     secondaryCta: 'View sample passport',
     results: [
-      'Start with your existing PDFs',
-      'Request missing data via link',
-      'Print-ready QR code for the rating plate',
+      'Deterministic AI: every value source-backed, zero guessed data',
+      'Automated supplier outreach: close gaps via link – no account needed',
+      'More than PDFs: start with documents or connect your ERP via custom connector',
     ],
     console: {
       ariaLabel:
@@ -74,7 +74,7 @@ export const en: LandingContent = {
   },
 
   trust: {
-    pressTitle: 'As seen on',
+    pressTitle: 'Press',
     partnersTitle: 'Partners',
     externalHint: '(opens in a new tab)',
   },
@@ -86,19 +86,41 @@ export const en: LandingContent = {
     stepLabel: 'Step',
     steps: [
       {
-        title: 'Upload your documents',
-        text: 'Drag in data sheets, test reports and safety data sheets. The software reads the mandatory values automatically.',
-        example: 'Source: datasheet.pdf, page 3',
+        title: 'Connect data & extract deterministically',
+        text: 'Start by drag-and-drop with datasheets, test reports and SDSs – or pull existing data straight from your ERP or PLM through our custom connectors. Our deterministic extraction only takes mandatory values it can clearly prove and links every entry to its source. No made-up AI values.',
+        example: 'Audit-proof: nominal capacity → Datasheet.pdf, p. 3 · or ERP sync',
       },
       {
-        title: 'Review & close gaps',
-        text: 'You see at once which data is missing. Request missing values from your supplier with one click via an upload link – no supplier account needed.',
-        example: 'Carbon footprint: requested from supplier',
+        title: 'Automated supplier outreach',
+        text: 'If data such as the carbon footprint or recycled content is missing, DPP-Flash starts the outreach automatically: your supplier receives a secure upload link for exactly the missing fields – no sign-up, no email threads, automatic reminders included.',
+        example: 'Requested automatically · reminder scheduled',
       },
       {
-        title: 'Approve & print',
-        text: 'Your team approves the passport, downloads the print-ready QR code for the rating plate and can answer customers and authorities at any time.',
-        example: 'QR code: print-ready for the rating plate',
+        title: 'Approve & print the QR code',
+        text: 'Once every mandatory field is backed, your team approves the passport with one click. You get the finished QR code for the rating plate and can answer customers, recyclers and authorities at any time.',
+        example: 'QR code print-ready · audit log active',
+      },
+    ],
+  },
+
+  usps: {
+    label: 'What sets DPP-Flash apart',
+    title: 'Three reasons your battery passport gets done fast – and holds up in an audit.',
+    items: [
+      {
+        title: 'Deterministic AI',
+        lead: 'Because compliance cannot guess',
+        text: 'Generic AI will invent plausible numbers when in doubt – fatal in an audit. DPP-Flash works rule-based and deterministically: every value needs an exact source. Without proof, the field stays visibly open.',
+      },
+      {
+        title: 'Automated outreach',
+        lead: 'No more email ping-pong',
+        text: 'Most battery passport projects stall on missing answers from the supply chain. DPP-Flash requests only the open fields via a one-click link, matches uploaded evidence to the right battery automatically and follows up on its own.',
+      },
+      {
+        title: 'Custom connectors',
+        lead: 'Grows with your IT',
+        text: 'You do not need a six-month ERP project to get started. Use your PDFs on day one – and connect SAP, Microsoft Dynamics, CSV feeds or internal databases through our custom connectors whenever you need to.',
       },
     ],
   },
@@ -117,10 +139,10 @@ export const en: LandingContent = {
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        { criterion: 'Getting started', values: ['Immediate, but chaotic', 'Months-long IT project', 'Ready in days'] },
-        { criterion: 'Data upkeep', values: ['Type everything in', 'ERP integration required', 'Just upload PDFs'] },
-        { criterion: 'Suppliers', values: ['Email ping-pong', 'Supplier portal required', 'One-click link, no account'] },
-        { criterion: 'Audit readiness', values: ['Hard to prove', 'Complex', 'Every value backed by a PDF page'] },
+        { criterion: 'Getting started', values: ['Immediate, but chaotic', 'Months-long IT project', 'Ready with PDFs right away – ERP optional via connector'] },
+        { criterion: 'Data upkeep', values: ['Type everything in', 'ERP integration required', 'Deterministic PDF extraction & custom connectors'] },
+        { criterion: 'Suppliers', values: ['Email ping-pong', 'Supplier portal required', 'Automated outreach via one-click link (no account)'] },
+        { criterion: 'Audit readiness', values: ['Hard to prove', 'Complex', '100 % source-backed down to the PDF page, no hallucinations'] },
       ],
     },
     cta: {

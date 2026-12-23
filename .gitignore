@@ -6,3 +6,4 @@ node_modules/
 azure/faq-function/_app/
 azure/faq-function/local.settings.json
 !.dev.vars.example
+.next-export/

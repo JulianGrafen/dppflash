@@ -32,7 +32,8 @@ const nextConfig = {
           };
         },
       }),
-  ...(staticExport ? { output: 'export', trailingSlash: true } : {}),
+  // Eigener Build-Ordner für den Export, damit ein parallel laufendes `next dev` (.next) nicht kollidiert.
+  ...(staticExport ? { output: 'export', trailingSlash: true, distDir: '.next-export' } : {}),
   outputFileTracingRoot: path.join(__dirname),
   typescript: {
     // Legacy Supabase repos, sample DPP route builds independently

@@ -18,15 +18,15 @@ export const fr: LandingContent = {
 
   hero: {
     normTag: 'Passeport batterie UE · Obligatoire dès le 18.02.2027',
-    title: 'Créer des passeports batterie – sans des semaines de chaos PDF.',
+    title: 'Des passeports batterie sans chaos de PDF ni ping-pong fournisseurs.',
     subline:
-      'Téléversez vos fiches techniques et rapports d’essai existants. DPP-Flash en tire en quelques minutes votre passeport batterie avec QR code – sans projet ERP ni ressaisie manuelle.',
+      'Démarrez tout de suite avec vos fiches techniques – ou connectez directement votre ERP via des connecteurs sur mesure. DPP-Flash extrait les valeurs obligatoires de façon vérifiable, demande automatiquement les données manquantes aux fournisseurs et produit votre passeport batterie UE prêt à imprimer.',
     primaryCta: 'Demander une démo',
     secondaryCta: 'Voir le passeport exemple',
     results: [
-      'Démarrer avec vos PDF existants',
-      'Demander les données manquantes par lien',
-      'QR code prêt à imprimer pour la plaque signalétique',
+      'IA déterministe : chaque valeur sourcée, aucune donnée devinée',
+      'Relance fournisseurs automatisée : combler les lacunes par lien – sans compte',
+      'Au-delà des PDF : démarrage avec vos documents ou connexion ERP via connecteur sur mesure',
     ],
     console: {
       ariaLabel: 'Exemple de passeport batterie avec champs obligatoires, statut de validation et QR code',
@@ -73,7 +73,7 @@ export const fr: LandingContent = {
   },
 
   trust: {
-    pressTitle: 'Vu dans',
+    pressTitle: 'Presse',
     partnersTitle: 'Partenaires',
     externalHint: '(s’ouvre dans un nouvel onglet)',
   },
@@ -85,19 +85,41 @@ export const fr: LandingContent = {
     stepLabel: 'Étape',
     steps: [
       {
-        title: 'Téléverser vos documents',
-        text: 'Glissez vos fiches techniques, rapports d’essai et fiches de données de sécurité. Le logiciel extrait automatiquement les valeurs obligatoires.',
-        example: 'Source : fiche_technique.pdf, page 3',
+        title: 'Connecter & extraire de façon déterministe',
+        text: 'Démarrez par glisser-déposer avec fiches techniques, rapports d’essai et FDS – ou récupérez vos données existantes directement depuis votre ERP ou PLM via nos connecteurs sur mesure. Notre extraction déterministe ne retient que les valeurs obligatoires clairement justifiées et relie chaque entrée à sa source. Aucune valeur inventée par l’IA.',
+        example: 'Vérifiable : capacité nominale → Fiche.pdf, p. 3 · ou synchro ERP',
       },
       {
-        title: 'Vérifier & combler les lacunes',
-        text: 'Vous voyez immédiatement les données manquantes. Demandez-les en un clic à votre fournisseur via un lien de téléversement – sans qu’il ait besoin d’un compte.',
-        example: 'Empreinte carbone : demandée au fournisseur',
+        title: 'Relance fournisseurs automatisée',
+        text: 'S’il manque des données comme l’empreinte carbone ou le contenu recyclé, DPP-Flash lance la relance automatiquement : votre fournisseur reçoit un lien de dépôt sécurisé pour les seuls champs manquants – sans inscription, sans chaînes d’e-mails, avec rappel automatique.',
+        example: 'Demandé automatiquement · rappel planifié',
       },
       {
-        title: 'Valider & imprimer',
-        text: 'Votre équipe valide le passeport, télécharge le QR code prêt à imprimer pour la plaque signalétique et peut répondre à tout moment aux clients et aux autorités.',
-        example: 'QR code : prêt pour la plaque signalétique',
+        title: 'Valider & imprimer le QR code',
+        text: 'Dès que tous les champs obligatoires sont justifiés, votre équipe valide le passeport en un clic. Vous obtenez le QR code final pour la plaque signalétique et pouvez répondre à tout moment aux clients, recycleurs et autorités.',
+        example: 'QR code prêt à imprimer · journal d’audit actif',
+      },
+    ],
+  },
+
+  usps: {
+    label: 'Ce qui distingue DPP-Flash',
+    title: 'Trois raisons pour lesquelles votre passeport batterie est prêt vite – et tient en audit.',
+    items: [
+      {
+        title: 'IA déterministe',
+        lead: 'Parce que la conformité ne devine pas',
+        text: 'Une IA standard invente au besoin des chiffres plausibles – fatal lors d’un audit. DPP-Flash fonctionne de façon déterministe et à base de règles : chaque valeur exige une source exacte. Sans preuve, le champ reste ouvert et visible.',
+      },
+      {
+        title: 'Relance automatisée',
+        lead: 'Fini le ping-pong d’e-mails',
+        text: 'La plupart des projets de passeport batterie butent sur les réponses manquantes de la chaîne d’approvisionnement. DPP-Flash demande uniquement les champs ouverts via un lien en un clic, rattache automatiquement les justificatifs à la bonne batterie et relance de lui-même.',
+      },
+      {
+        title: 'Connecteurs sur mesure',
+        lead: 'Évolue avec votre SI',
+        text: 'Pas besoin d’un projet ERP de six mois pour démarrer. Utilisez vos PDF dès le premier jour – puis connectez SAP, Microsoft Dynamics, des flux CSV ou des bases internes via nos connecteurs sur mesure, quand vous en avez besoin.',
       },
     ],
   },
@@ -116,10 +138,10 @@ export const fr: LandingContent = {
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        { criterion: 'Démarrage', values: ['Immédiat, mais chaotique', 'Projet IT de plusieurs mois', 'Opérationnel en quelques jours'] },
-        { criterion: 'Saisie des données', values: ['Tout ressaisir', 'Connexion ERP nécessaire', 'Il suffit de téléverser les PDF'] },
-        { criterion: 'Fournisseurs', values: ['Allers-retours d’e-mails', 'Portail fournisseurs nécessaire', 'Lien en un clic, sans compte'] },
-        { criterion: 'Traçabilité', values: ['Difficile à prouver', 'Complexe', 'Chaque valeur justifiée par une page PDF'] },
+        { criterion: 'Démarrage', values: ['Immédiat, mais chaotique', 'Projet IT de plusieurs mois', 'Prêt immédiatement avec vos PDF – ERP en option via connecteur'] },
+        { criterion: 'Saisie des données', values: ['Tout ressaisir', 'Connexion ERP nécessaire', 'Extraction PDF déterministe & connecteurs sur mesure'] },
+        { criterion: 'Fournisseurs', values: ['Allers-retours d’e-mails', 'Portail fournisseurs nécessaire', 'Relance automatisée par lien en un clic (sans compte)'] },
+        { criterion: 'Traçabilité', values: ['Difficile à prouver', 'Complexe', '100 % sourcé jusqu’à la page du PDF, aucune hallucination'] },
       ],
     },
     cta: {

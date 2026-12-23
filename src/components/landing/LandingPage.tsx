@@ -9,6 +9,7 @@ import { ROLE_TABS } from '@/data/roles';
 import { ComparisonSection } from './sections/ComparisonSection';
 import { ContactSection } from './sections/ContactSection';
 import { EsprRoadmap } from './sections/EsprRoadmap';
+import { UspSection } from './sections/UspSection';
 import { FaqSection } from './sections/FaqSection';
 import { Hero } from './sections/Hero';
 import { PlatformSection } from './sections/PlatformSection';
@@ -74,9 +75,10 @@ export function LandingPage({ locale }: { locale: Locale }) {
         <ProblemSection content={PROBLEM_SECTION[locale]} />
         {/* Reihenfolge entspricht der Hauptnavigation */}
         <PlatformSection platform={content.platform} roles={ROLE_TABS[locale]} />
+        <UspSection usps={content.usps} />
         <ComparisonSection comparison={content.comparison} />
         <StandardsSection standards={content.standards} />
-        <EsprRoadmap roadmap={content.roadmap} locale={locale} />
+        <EsprRoadmap roadmap={content.roadmap} />
         <FaqSection faq={content.faq} locale={locale} />
         <ContactSection contact={content.contact} locale={locale} />
       </main>

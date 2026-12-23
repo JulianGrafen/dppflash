@@ -1,6 +1,4 @@
-import Image from "next/image";
 import { cn } from "@/lib/utils";
-import madeInGermany from "../assets/badge-made-in-germany.png";
 import type { LandingContent } from "@/data/landing/types";
 import { CONTAINER, FOCUS_RING, LABEL, NUMERIC, ROUTES } from "../tokens";
 import { Logo } from "../ui/Logo";
@@ -29,11 +27,6 @@ export function SiteFooter({
               <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-muted">
                 {footer.tagline}
               </p>
-              <Image
-                src={madeInGermany}
-                alt="Software made in Germany"
-                className="mt-6 h-16 w-auto"
-              />
             </div>
 
             <nav aria-label={footer.navLabel} className="lg:col-span-8">

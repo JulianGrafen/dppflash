@@ -1,13 +1,11 @@
 import { cn } from '@/lib/utils';
-import type { LandingContent, Locale } from '@/data/landing/types';
+import type { LandingContent } from '@/data/landing/types';
 import { ANCHORS, CARD, LABEL, NUMERIC } from '../tokens';
 import { EnterpriseSection, SectionHeader } from '../ui/EnterpriseSection';
 import { StatusBadge } from '../ui/StatusBadge';
-import { ProductRangeSlider } from './ProductRangeSection';
 
 interface EsprRoadmapProps {
   roadmap: LandingContent['roadmap'];
-  locale: Locale;
 }
 
 const CELL = 'px-5 py-4 align-top';
@@ -16,15 +14,10 @@ const CELL = 'px-5 py-4 align-top';
  * Regulatorik & Branchen: Roadmap nach Produktgruppen.
  * Ab md eine Tabelle; darunter je Produktgruppe eine gestapelte Karte – kein horizontales Scrollen.
  */
-export function EsprRoadmap({ roadmap: { title, more, caption, columns, rows, note }, locale }: EsprRoadmapProps) {
+export function EsprRoadmap({ roadmap: { title, more, caption, columns, rows, note } }: EsprRoadmapProps) {
   return (
     <EnterpriseSection id={ANCHORS.industries} labelledBy="roadmap-title">
       <SectionHeader id="roadmap-title" title={title} more={more} />
-
-      {/* Produktgruppen-Slider mit Fotos */}
-      <div className="mt-10 md:mt-12">
-        <ProductRangeSlider locale={locale} />
-      </div>
 
       {/* Desktop/Tablet */}
       <div className={cn(CARD, 'mt-12 hidden overflow-hidden md:block')}>

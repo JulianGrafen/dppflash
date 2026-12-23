@@ -144,6 +144,12 @@ export interface LandingContent {
     steps: { title: string; text: string; example: string }[];
   };
 
+  /* ---------- Alleinstellungsmerkmale: drei Karten über dem Vergleich ---------- */
+  usps: SectionIntro & {
+    /** Genau drei Karten; `lead` ist die kurze Begründung unter dem Titel. */
+    items: { title: string; lead: string; text: string }[];
+  };
+
   /* ---------- Einordnung: Vergleich mit Alternativen ---------- */
   comparison: SectionIntro & {
     table: ComparisonData;

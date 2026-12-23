@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
 import type { LandingContent } from '@/data/landing/types';
 import { NAVIGATION } from '@/data/navigation';
@@ -7,6 +8,7 @@ import { Logo } from '../ui/Logo';
 import { MainNav } from './MainNav';
 import { MobileNav } from './MobileNav';
 import { UtilityBar } from './UtilityBar';
+import madeInGermany from '../assets/badge-made-in-germany.png';
 
 interface SiteHeaderProps {
   content: LandingContent;
@@ -25,7 +27,15 @@ export function SiteHeader({ content: { header, locale } }: SiteHeaderProps) {
       <UtilityBar utility={navigation.utility} locale={locale} languageLabel={header.languageLabel} />
       <header className="sticky top-0 z-40 border-b border-line bg-surface">
         <div className={cn(CONTAINER, 'relative flex h-16 items-center justify-between gap-3 sm:gap-6')}>
-          <Logo href={ROUTES.home[locale]} label={header.homeLabel} priority />
+          <div className="flex items-center gap-4">
+            <Logo href={ROUTES.home[locale]} label={header.homeLabel} priority />
+            <Image
+              src={madeInGermany}
+              alt="Software made in Germany"
+              priority
+              className="hidden h-10 w-auto border-l border-line pl-4 sm:block"
+            />
+          </div>
 
           <MainNav navigation={navigation} label={header.navLabel} />
 

@@ -18,15 +18,15 @@ export const de: LandingContent = {
 
   hero: {
     normTag: 'EU-Batteriepass · Pflicht ab 18.02.2027',
-    title: 'Batteriepässe erstellen – ohne Wochen im PDF-Chaos.',
+    title: 'Batteriepässe ohne PDF-Chaos und Lieferanten-Pingpong.',
     subline:
-      'Laden Sie Ihre vorhandenen Datenblätter und Prüfberichte hoch. DPP-Flash baut daraus in Minuten Ihren Batteriepass mit QR-Code – ohne ERP-Projekt und ohne manuelles Abtippen.',
+      'Starten Sie sofort mit Ihren Datenblättern – oder binden Sie Ihr ERP direkt über Custom-Konnektoren an. DPP-Flash liest Pflichtwerte prüfsicher aus, fordert fehlende Daten automatisch bei Zulieferern an und erstellt Ihren druckfertigen EU-Batteriepass.',
     primaryCta: 'Demo anfragen',
     secondaryCta: 'Musterpass ansehen',
     results: [
-      'Direkt mit Ihren PDFs starten',
-      'Fehlende Daten per Link anfragen',
-      'Druckfertiger QR-Code fürs Typenschild',
+      'Deterministische KI: Jeder Wert quellenbelegt, null geratene Daten',
+      'Automatisierter Lieferanten-Outreach: Lücken per Link schließen – ohne Konto',
+      'Mehr als PDFs: Direktstart mit Dokumenten oder einfache ERP-Anbindung per Custom-Konnektor',
     ],
     console: {
       ariaLabel:
@@ -74,7 +74,7 @@ export const de: LandingContent = {
   },
 
   trust: {
-    pressTitle: 'Bekannt aus',
+    pressTitle: 'Presse',
     partnersTitle: 'Partner',
     externalHint: '(öffnet in neuem Tab)',
   },
@@ -86,19 +86,41 @@ export const de: LandingContent = {
     stepLabel: 'Schritt',
     steps: [
       {
-        title: 'Unterlagen hochladen',
-        text: 'Ziehen Sie Datenblätter, Prüfberichte und Sicherheitsdatenblätter einfach rein. Die Software liest die Pflichtwerte automatisch aus.',
-        example: 'Beleg: Datenblatt.pdf, Seite 3',
+        title: 'Daten anbinden & deterministisch auslesen',
+        text: 'Starten Sie per Drag-and-Drop mit Datenblättern, Prüfberichten und SDBs – oder ziehen Sie Bestandsdaten direkt über unsere Custom-Konnektoren aus Ihrem ERP oder PLM. Unsere deterministische Extraktion übernimmt nur eindeutig belegbare Pflichtwerte und verknüpft jeden Eintrag mit seiner Quelle. Keine erfundenen KI-Werte.',
+        example: 'Prüfsicher: Nennkapazität → Datenblatt.pdf, S. 3 · oder ERP-Sync',
       },
       {
-        title: 'Prüfen & Lücken schließen',
-        text: 'Sie sehen sofort, welche Angaben fehlen. Fehlende Werte fordern Sie mit einem Klick per Upload-Link direkt beim Lieferanten an – ohne dass dieser ein Konto braucht.',
-        example: 'CO₂-Fußabdruck: beim Lieferanten angefragt',
+        title: 'Automatisierter Lieferanten-Outreach',
+        text: 'Fehlen Angaben wie CO₂-Fußabdruck oder Rezyklatanteile, startet DPP-Flash den Outreach automatisch: Ihr Zulieferer erhält einen geschützten Upload-Link genau für die fehlenden Felder – ohne Registrierung, ohne E-Mail-Ketten, inklusive automatischer Erinnerung.',
+        example: 'Automatisch angefragt · Erinnerung geplant',
       },
       {
-        title: 'Freigeben & drucken',
-        text: 'Ihr Team gibt den Pass frei, lädt den fertigen QR-Code fürs Typenschild herunter und ist für Kunden und Behörden jederzeit auskunftsfähig.',
-        example: 'QR-Code: druckfertig fürs Typenschild',
+        title: 'Freigeben & QR-Code drucken',
+        text: 'Sobald alle Pflichtfelder belegt sind, gibt Ihr Team den Pass per Klick frei. Sie erhalten den fertigen QR-Code fürs Typenschild und bleiben gegenüber Kunden, Recyclern und Behörden jederzeit auskunftsfähig.',
+        example: 'QR-Code druckfertig · Audit-Log aktiv',
+      },
+    ],
+  },
+
+  usps: {
+    label: 'Was DPP-Flash unterscheidet',
+    title: 'Drei Gründe, warum Ihr Batteriepass prüfsicher und schnell fertig wird.',
+    items: [
+      {
+        title: 'Deterministische KI',
+        lead: 'Weil Compliance nicht raten darf',
+        text: 'Standard-KI erfindet im Zweifel plausible Zahlen – im Audit ein Totalschaden. DPP-Flash arbeitet regelbasiert und deterministisch: Jeder Wert braucht einen exakten Quellenbeleg. Fehlt ein Nachweis, bleibt das Feld transparent offen.',
+      },
+      {
+        title: 'Automatisierter Outreach',
+        lead: 'Schluss mit E-Mail-Pingpong',
+        text: 'Die meisten Batteriepass-Projekte scheitern an fehlenden Antworten aus der Lieferkette. DPP-Flash fragt gezielt nur offene Felder per 1-Klick-Link an, ordnet hochgeladene Nachweise automatisch der richtigen Batterie zu und hakt selbstständig nach.',
+      },
+      {
+        title: 'Custom-Konnektoren',
+        lead: 'Wächst mit Ihrer IT mit',
+        text: 'Sie müssen kein halbjähriges ERP-Projekt starten, um loszulegen. Nutzen Sie am ersten Tag einfach Ihre PDFs – und binden Sie SAP, Microsoft Dynamics, CSV-Feeds oder interne Datenbanken bei Bedarf unkompliziert über unsere Custom-Konnektoren an.',
       },
     ],
   },
@@ -117,10 +139,10 @@ export const de: LandingContent = {
         { label: 'DPP-Flash', highlight: true },
       ],
       rows: [
-        { criterion: 'Start', values: ['Sofort, aber Chaos', 'Monate IT-Projekt', 'In Tagen startklar'] },
-        { criterion: 'Datenpflege', values: ['Alles abtippen', 'ERP-Anbindung nötig', 'PDFs einfach hochladen'] },
-        { criterion: 'Lieferanten', values: ['E-Mail-Pingpong', 'Zulieferer-Portal nötig', '1-Klick-Link ohne Konto'] },
-        { criterion: 'Prüfsicherheit', values: ['Kaum nachweisbar', 'Komplex', 'Jeder Wert mit PDF-Seite belegt'] },
+        { criterion: 'Start', values: ['Sofort, aber Chaos', 'Monate IT-Projekt', 'Sofort mit PDFs startklar – ERP optional per Konnektor'] },
+        { criterion: 'Datenpflege', values: ['Alles abtippen', 'ERP-Anbindung nötig', 'Deterministische PDF-Extraktion & Custom-Konnektoren'] },
+        { criterion: 'Lieferanten', values: ['E-Mail-Pingpong', 'Zulieferer-Portal nötig', 'Automatisierter Outreach per 1-Klick-Link (ohne Konto)'] },
+        { criterion: 'Prüfsicherheit', values: ['Kaum nachweisbar', 'Komplex', '100 % quellenbelegt bis zur PDF-Seite, keine Halluzinationen'] },
       ],
     },
     cta: {
