@@ -74,7 +74,7 @@ export const de: LandingContent = {
   },
 
   trust: {
-    pressTitle: 'Presse',
+    pressTitle: 'Bekannt aus',
     partnersTitle: 'Partner',
     externalHint: '(öffnet in neuem Tab)',
   },

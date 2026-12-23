@@ -73,7 +73,7 @@ export const fr: LandingContent = {
   },
 
   trust: {
-    pressTitle: 'Presse',
+    pressTitle: 'Vu dans',
     partnersTitle: 'Partenaires',
     externalHint: '(s’ouvre dans un nouvel onglet)',
   },
