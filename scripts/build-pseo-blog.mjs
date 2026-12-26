@@ -16,6 +16,8 @@ import {
 
 const SITE = 'https://dppflash.de';
 const BLOG_INDEX = path.join(ROOT, 'blog', 'index.html');
+/** Next.js pSEO loader reads article HTML from here (`posts.ts`). */
+const BLOG_SOURCE = path.join(ROOT, 'content', 'blog-source');
 const SITEMAP = path.join(ROOT, 'sitemap.xml');
 const LIST_START = '<!-- pseo:article-list -->';
 const LIST_END = '<!-- /pseo:article-list -->';
@@ -377,13 +379,15 @@ function main() {
   const articles = loadArticles();
   const publishedSlugs = existingPseoSlugs();
   for (const { data: article } of articles) {
-    const outDir = path.join(ROOT, 'blog', article.url_slug);
-    fs.mkdirSync(outDir, { recursive: true });
     const matrixRow = matrixRowBySlug(article.url_slug);
     const related = resolveRelatedLink(matrixRow, publishedSlugs);
     const html = renderArticlePage(article, related);
-    fs.writeFileSync(path.join(outDir, 'index.html'), html);
-    console.log(`wrote blog/${article.url_slug}/index.html`);
+    for (const baseDir of [path.join(ROOT, 'blog'), BLOG_SOURCE]) {
+      const outDir = path.join(baseDir, article.url_slug);
+      fs.mkdirSync(outDir, { recursive: true });
+      fs.writeFileSync(path.join(outDir, 'index.html'), html);
+    }
+    console.log(`wrote blog/${article.url_slug}/index.html (+ blog-source)`);
   }
   updateBlogIndex(articles);
   updateSitemap(articles);

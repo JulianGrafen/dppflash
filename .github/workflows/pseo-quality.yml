@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'content/**'
+      - 'src/components/landing/pages/blog/posts.ts'
       - 'blog/**'
       - 'scripts/pseo-*.mjs'
       - 'scripts/check-pseo-articles.mjs'
@@ -14,6 +15,7 @@ on:
       - main
     paths:
       - 'content/**'
+      - 'src/components/landing/pages/blog/posts.ts'
       - 'blog/**'
       - 'scripts/pseo-*.mjs'
 

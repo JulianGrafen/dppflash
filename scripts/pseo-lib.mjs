@@ -66,6 +66,39 @@ export function markdownWordCount(markdown) {
   return text.split(' ').filter(Boolean).length;
 }
 
+/** Inner HTML of the first `<div class="article-body…">` (handles nested divs). */
+function balancedElement(html, startIndex, tag) {
+  const re = new RegExp(`<${tag}\\b|</${tag}>`, 'gi');
+  re.lastIndex = startIndex;
+  let depth = 0;
+  for (let m = re.exec(html); m; m = re.exec(html)) {
+    depth += m[0].startsWith('</') ? -1 : 1;
+    if (depth === 0) return html.slice(startIndex, m.index + m[0].length);
+  }
+  return html.slice(startIndex);
+}
+
+export function extractArticleBodyHtml(pageHtml) {
+  const opener = /<div class="article-body[^"]*">/;
+  const match = opener.exec(pageHtml);
+  if (!match) return '';
+  const outer = balancedElement(pageHtml, match.index, 'div');
+  return outer.slice(outer.indexOf('>') + 1, outer.lastIndexOf('</'));
+}
+
+/** Word count of visible text inside the article body (what Next.js serves for pSEO). */
+export function htmlArticleBodyWordCount(pageHtml) {
+  const body = extractArticleBodyHtml(pageHtml);
+  const text = body
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!text) return 0;
+  return text.split(' ').filter(Boolean).length;
+}
+
 export function hasMarkdownTable(markdown) {
   const lines = markdown.split('\n');
   for (let i = 0; i < lines.length - 1; i++) {

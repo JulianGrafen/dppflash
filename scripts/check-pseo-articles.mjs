@@ -11,10 +11,15 @@ import {
   loadArticles,
   loadKeywordMatrix,
   markdownWordCount,
+  htmlArticleBodyWordCount,
   hasMarkdownTable,
   collectInternalBlogLinks,
   blogPathExists,
 } from './pseo-lib.mjs';
+
+const BLOG_SOURCE = path.join(ROOT, 'content', 'blog-source');
+/** Visible HTML body text; lower than markdown source (tables/formatting). Catches empty Next.js bodies. */
+const MIN_RENDERED_BODY_WORDS = 750;
 
 const errors = [];
 
@@ -61,6 +66,20 @@ function checkArticle({ filePath, data }) {
   }
   if (data.url_slug && !/^[a-z0-9-]+$/.test(data.url_slug)) {
     fail(`${rel}: url_slug must be lowercase kebab-case`);
+  }
+  const sourceHtmlPath = path.join(BLOG_SOURCE, data.url_slug, 'index.html');
+  if (!fs.existsSync(sourceHtmlPath)) {
+    fail(
+      `${rel}: missing content/blog-source/${data.url_slug}/index.html (Next.js article body) — run npm run build:pseo`,
+    );
+  } else {
+    const bodyHtml = fs.readFileSync(sourceHtmlPath, 'utf8');
+    const renderedWords = htmlArticleBodyWordCount(bodyHtml);
+    if (!bodyHtml.includes('article-body') || renderedWords < MIN_RENDERED_BODY_WORDS) {
+      fail(
+        `${rel}: rendered article body has ${renderedWords} words (need ≥ ${MIN_RENDERED_BODY_WORDS}) in content/blog-source/${data.url_slug}/index.html`,
+      );
+    }
   }
 }
 
