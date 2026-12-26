@@ -1,5 +1,6 @@
 /**
- * Renders content/blog/*.json to blog/<slug>/index.html, updates sitemap + blog index list.
+ * Renders content/blog/*.json to content/blog-source/<slug>/index.html (Next.js input).
+ * GitHub Pages blog/<slug>/ comes from `npm run export:blog-pages`, not this script.
  */
 import fs from 'fs';
 import path from 'path';
@@ -382,12 +383,10 @@ function main() {
     const matrixRow = matrixRowBySlug(article.url_slug);
     const related = resolveRelatedLink(matrixRow, publishedSlugs);
     const html = renderArticlePage(article, related);
-    for (const baseDir of [path.join(ROOT, 'blog'), BLOG_SOURCE]) {
-      const outDir = path.join(baseDir, article.url_slug);
-      fs.mkdirSync(outDir, { recursive: true });
-      fs.writeFileSync(path.join(outDir, 'index.html'), html);
-    }
-    console.log(`wrote blog/${article.url_slug}/index.html (+ blog-source)`);
+    const outDir = path.join(BLOG_SOURCE, article.url_slug);
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(path.join(outDir, 'index.html'), html);
+    console.log(`wrote content/blog-source/${article.url_slug}/index.html`);
   }
   updateBlogIndex(articles);
   updateSitemap(articles);

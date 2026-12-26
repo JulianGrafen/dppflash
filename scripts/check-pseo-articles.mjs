@@ -132,7 +132,7 @@ function checkMatrixAndArticles() {
     const row = matrix.rows.find((r) => r.url_slug === entry.data.url_slug);
     if (row?.status === 'published' && !fs.existsSync(path.join(ROOT, 'blog', entry.data.url_slug, 'index.html'))) {
       fail(
-        `${entry.data.url_slug}: matrix status published but blog/${entry.data.url_slug}/index.html missing — run npm run build:pseo`,
+        `${entry.data.url_slug}: matrix status published but blog/${entry.data.url_slug}/index.html missing — run npm run export:blog-pages`,
       );
     }
   }
