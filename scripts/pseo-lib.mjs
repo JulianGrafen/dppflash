@@ -86,17 +86,38 @@ export function extractArticleBodyHtml(pageHtml) {
   return outer.slice(outer.indexOf('>') + 1, outer.lastIndexOf('</'));
 }
 
-/** Word count of visible text inside the article body (what Next.js serves for pSEO). */
+/** Word count of visible text inside the article body (legacy pSEO HTML in blog-source). */
 export function htmlArticleBodyWordCount(pageHtml) {
   const body = extractArticleBodyHtml(pageHtml);
-  const text = body
+  return visibleTextWordCount(body);
+}
+
+function visibleTextWordCount(htmlFragment) {
+  const text = htmlFragment
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
     .replace(/\s+/g, ' ')
     .trim();
   if (!text) return 0;
   return text.split(' ').filter(Boolean).length;
+}
+
+/** Inner HTML of `<article class="article-prose">` (GitHub Pages / Next static export). */
+export function extractGithubPagesArticleHtml(pageHtml) {
+  const opener = /<article\b[^>]*\bclass="[^"]*article-prose[^"]*"[^>]*>/i;
+  const match = opener.exec(pageHtml);
+  if (!match) return '';
+  const outer = balancedElement(pageHtml, match.index, 'article');
+  return outer.slice(outer.indexOf('>') + 1, outer.lastIndexOf('</'));
+}
+
+/** Visible word count inside the deployed blog/<slug>/index.html article. */
+export function githubPagesArticleWordCount(pageHtml) {
+  return visibleTextWordCount(extractGithubPagesArticleHtml(pageHtml));
 }
 
 export function hasMarkdownTable(markdown) {

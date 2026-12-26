@@ -12,6 +12,7 @@ import {
   loadKeywordMatrix,
   markdownWordCount,
   htmlArticleBodyWordCount,
+  githubPagesArticleWordCount,
   hasMarkdownTable,
   collectInternalBlogLinks,
   blogPathExists,
@@ -78,6 +79,20 @@ function checkArticle({ filePath, data }) {
     if (!bodyHtml.includes('article-body') || renderedWords < MIN_RENDERED_BODY_WORDS) {
       fail(
         `${rel}: rendered article body has ${renderedWords} words (need ≥ ${MIN_RENDERED_BODY_WORDS}) in content/blog-source/${data.url_slug}/index.html`,
+      );
+    }
+  }
+  const deployedHtmlPath = path.join(ROOT, 'blog', data.url_slug, 'index.html');
+  if (!fs.existsSync(deployedHtmlPath)) {
+    fail(
+      `${rel}: missing deployed blog/${data.url_slug}/index.html (GitHub Pages) — run npm run export:blog-pages`,
+    );
+  } else {
+    const deployedHtml = fs.readFileSync(deployedHtmlPath, 'utf8');
+    const deployedWords = githubPagesArticleWordCount(deployedHtml);
+    if (!deployedHtml.includes('article-prose') || deployedWords < MIN_RENDERED_BODY_WORDS) {
+      fail(
+        `${rel}: deployed GitHub Pages article has ${deployedWords} visible words (need ≥ ${MIN_RENDERED_BODY_WORDS}) in blog/${data.url_slug}/index.html — run npm run export:blog-pages`,
       );
     }
   }
