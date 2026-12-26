@@ -4,16 +4,21 @@ on:
   pull_request:
     paths:
       - 'content/**'
+      - 'src/components/landing/pages/blog/posts.ts'
       - 'blog/**'
       - 'scripts/pseo-*.mjs'
       - 'scripts/check-pseo-articles.mjs'
       - 'scripts/build-pseo-blog.mjs'
+      - 'scripts/export-blog-to-github-pages.mjs'
+      - 'scripts/export-pass-to-github-pages.mjs'
+      - '_next/**'
       - 'sitemap.xml'
   push:
     branches:
       - main
     paths:
       - 'content/**'
+      - 'src/components/landing/pages/blog/posts.ts'
       - 'blog/**'
       - 'scripts/pseo-*.mjs'
 

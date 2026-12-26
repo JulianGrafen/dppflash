@@ -11,10 +11,16 @@ import {
   loadArticles,
   loadKeywordMatrix,
   markdownWordCount,
+  htmlArticleBodyWordCount,
+  githubPagesArticleWordCount,
   hasMarkdownTable,
   collectInternalBlogLinks,
   blogPathExists,
 } from './pseo-lib.mjs';
+
+const BLOG_SOURCE = path.join(ROOT, 'content', 'blog-source');
+/** Visible HTML body text; lower than markdown source (tables/formatting). Catches empty Next.js bodies. */
+const MIN_RENDERED_BODY_WORDS = 750;
 
 const errors = [];
 
@@ -62,6 +68,34 @@ function checkArticle({ filePath, data }) {
   if (data.url_slug && !/^[a-z0-9-]+$/.test(data.url_slug)) {
     fail(`${rel}: url_slug must be lowercase kebab-case`);
   }
+  const sourceHtmlPath = path.join(BLOG_SOURCE, data.url_slug, 'index.html');
+  if (!fs.existsSync(sourceHtmlPath)) {
+    fail(
+      `${rel}: missing content/blog-source/${data.url_slug}/index.html (Next.js article body) — run npm run build:pseo`,
+    );
+  } else {
+    const bodyHtml = fs.readFileSync(sourceHtmlPath, 'utf8');
+    const renderedWords = htmlArticleBodyWordCount(bodyHtml);
+    if (!bodyHtml.includes('article-body') || renderedWords < MIN_RENDERED_BODY_WORDS) {
+      fail(
+        `${rel}: rendered article body has ${renderedWords} words (need ≥ ${MIN_RENDERED_BODY_WORDS}) in content/blog-source/${data.url_slug}/index.html`,
+      );
+    }
+  }
+  const deployedHtmlPath = path.join(ROOT, 'blog', data.url_slug, 'index.html');
+  if (!fs.existsSync(deployedHtmlPath)) {
+    fail(
+      `${rel}: missing deployed blog/${data.url_slug}/index.html (GitHub Pages) — run npm run export:blog-pages`,
+    );
+  } else {
+    const deployedHtml = fs.readFileSync(deployedHtmlPath, 'utf8');
+    const deployedWords = githubPagesArticleWordCount(deployedHtml);
+    if (!deployedHtml.includes('article-prose') || deployedWords < MIN_RENDERED_BODY_WORDS) {
+      fail(
+        `${rel}: deployed GitHub Pages article has ${deployedWords} visible words (need ≥ ${MIN_RENDERED_BODY_WORDS}) in blog/${data.url_slug}/index.html — run npm run export:blog-pages`,
+      );
+    }
+  }
 }
 
 function checkMatrixAndArticles() {
@@ -98,7 +132,7 @@ function checkMatrixAndArticles() {
     const row = matrix.rows.find((r) => r.url_slug === entry.data.url_slug);
     if (row?.status === 'published' && !fs.existsSync(path.join(ROOT, 'blog', entry.data.url_slug, 'index.html'))) {
       fail(
-        `${entry.data.url_slug}: matrix status published but blog/${entry.data.url_slug}/index.html missing — run npm run build:pseo`,
+        `${entry.data.url_slug}: matrix status published but blog/${entry.data.url_slug}/index.html missing — run npm run export:blog-pages`,
       );
     }
   }

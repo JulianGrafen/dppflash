@@ -66,6 +66,60 @@ export function markdownWordCount(markdown) {
   return text.split(' ').filter(Boolean).length;
 }
 
+/** Inner HTML of the first `<div class="article-body…">` (handles nested divs). */
+function balancedElement(html, startIndex, tag) {
+  const re = new RegExp(`<${tag}\\b|</${tag}>`, 'gi');
+  re.lastIndex = startIndex;
+  let depth = 0;
+  for (let m = re.exec(html); m; m = re.exec(html)) {
+    depth += m[0].startsWith('</') ? -1 : 1;
+    if (depth === 0) return html.slice(startIndex, m.index + m[0].length);
+  }
+  return html.slice(startIndex);
+}
+
+export function extractArticleBodyHtml(pageHtml) {
+  const opener = /<div class="article-body[^"]*">/;
+  const match = opener.exec(pageHtml);
+  if (!match) return '';
+  const outer = balancedElement(pageHtml, match.index, 'div');
+  return outer.slice(outer.indexOf('>') + 1, outer.lastIndexOf('</'));
+}
+
+/** Word count of visible text inside the article body (legacy pSEO HTML in blog-source). */
+export function htmlArticleBodyWordCount(pageHtml) {
+  const body = extractArticleBodyHtml(pageHtml);
+  return visibleTextWordCount(body);
+}
+
+function visibleTextWordCount(htmlFragment) {
+  const text = htmlFragment
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!text) return 0;
+  return text.split(' ').filter(Boolean).length;
+}
+
+/** Inner HTML of `<article class="article-prose">` (GitHub Pages / Next static export). */
+export function extractGithubPagesArticleHtml(pageHtml) {
+  const opener = /<article\b[^>]*\bclass="[^"]*article-prose[^"]*"[^>]*>/i;
+  const match = opener.exec(pageHtml);
+  if (!match) return '';
+  const outer = balancedElement(pageHtml, match.index, 'article');
+  return outer.slice(outer.indexOf('>') + 1, outer.lastIndexOf('</'));
+}
+
+/** Visible word count inside the deployed blog/<slug>/index.html article. */
+export function githubPagesArticleWordCount(pageHtml) {
+  return visibleTextWordCount(extractGithubPagesArticleHtml(pageHtml));
+}
+
 export function hasMarkdownTable(markdown) {
   const lines = markdown.split('\n');
   for (let i = 0; i < lines.length - 1; i++) {
