@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Builds Next.js static export and copies pSEO blog pages into the GitHub Pages root (blog/<slug>/).
- * Merges _next/static so new chunks coexist with existing site assets.
+ * Builds Next.js static export and copies marketing HTML into the GitHub Pages repo root:
+ * landing (/), /experience, subpages, all pSEO blog/<slug>/, merged _next/.
  */
 import { access, cp, mkdir, readdir, rm, rename } from 'node:fs/promises';
 import path from 'node:path';
@@ -60,6 +60,24 @@ async function mergeDir(src, dest) {
   await cp(src, dest, { recursive: true, force: true });
 }
 
+/** Copy static export site tree except pSEO slugs (handled separately) and sample pass `/p`. */
+async function copyMarketingSiteFromExport(exportRoot) {
+  const skipDirs = new Set(['p', '_next']);
+  const entries = await readdir(exportRoot, { withFileTypes: true });
+  for (const ent of entries) {
+    if (skipDirs.has(ent.name)) continue;
+    const src = path.join(exportRoot, ent.name);
+    const dest = path.join(root, ent.name);
+    if (ent.isDirectory() && ent.name === 'blog') {
+      await cp(src, dest, { recursive: true, force: true });
+      console.log('Synced blog/ from static export (pSEO slugs overwritten next)');
+      continue;
+    }
+    await cp(src, dest, { recursive: true, force: true });
+    console.log(`Synced ${ent.name}${ent.isDirectory() ? '/' : ''} from static export`);
+  }
+}
+
 async function copyPseoBlogToRoot(exportRoot) {
   const articles = loadArticles();
   let copied = 0;
@@ -93,8 +111,11 @@ async function main() {
   try {
     run('npm', ['run', 'build:app'], { STATIC_EXPORT: '1' });
     const exportRoot = await resolveExportRoot();
+    await copyMarketingSiteFromExport(exportRoot);
     const n = await copyPseoBlogToRoot(exportRoot);
-    console.log(`\nDone: ${n} pSEO blog page(s) in repo root. Commit blog/ and _next/, then push.`);
+    console.log(
+      `\nDone: site + ${n} pSEO blog page(s) in repo root. Commit index/, blog/, experience/, _next/, then push.`,
+    );
   } finally {
     await restoreQrRoute();
   }
