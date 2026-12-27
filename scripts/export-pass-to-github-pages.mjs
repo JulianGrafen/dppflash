@@ -40,8 +40,21 @@ async function restoreQrRoute() {
   }
 }
 
+async function resolveExportRoot() {
+  const candidates = [path.join(root, '.next-export'), path.join(root, 'out')];
+  for (const dir of candidates) {
+    try {
+      await access(path.join(dir, 'p'));
+      return dir;
+    } catch {
+      /* try next */
+    }
+  }
+  throw new Error('Static export not found under .next-export/ or out/');
+}
+
 async function copyPassArtifacts() {
-  const out = path.join(root, 'out');
+  const out = await resolveExportRoot();
   const passDir = path.join(out, 'p');
 
   const entries = await readdir(passDir, { withFileTypes: true });
@@ -60,11 +73,14 @@ async function copyPassArtifacts() {
 
   await writeFile(path.join(root, '.nojekyll'), '');
 
-  await mkdir(path.join(root, 'images'), { recursive: true });
-  await cp(
-    path.join(root, 'public/images/volstride-720.jpeg'),
-    path.join(root, 'images/volstride-720.jpeg'),
-  );
+  const volstrideSrc = path.join(root, 'public/images/volstride-720.jpeg');
+  try {
+    await access(volstrideSrc);
+    await mkdir(path.join(root, 'images'), { recursive: true });
+    await cp(volstrideSrc, path.join(root, 'images/volstride-720.jpeg'));
+  } catch {
+    console.warn('Skipped images/volstride-720.jpeg (source missing)');
+  }
 
   const exportedAssets = path.join(out, 'assets');
   try {

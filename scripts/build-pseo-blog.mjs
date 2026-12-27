@@ -1,5 +1,6 @@
 /**
- * Renders content/blog/*.json to blog/<slug>/index.html, updates sitemap + blog index list.
+ * Renders content/blog/*.json to content/blog-source/<slug>/index.html (Next.js input).
+ * GitHub Pages blog/<slug>/ comes from `npm run export:blog-pages`, not this script.
  */
 import fs from 'fs';
 import path from 'path';
@@ -16,6 +17,8 @@ import {
 
 const SITE = 'https://dppflash.de';
 const BLOG_INDEX = path.join(ROOT, 'blog', 'index.html');
+/** Next.js pSEO loader reads article HTML from here (`posts.ts`). */
+const BLOG_SOURCE = path.join(ROOT, 'content', 'blog-source');
 const SITEMAP = path.join(ROOT, 'sitemap.xml');
 const LIST_START = '<!-- pseo:article-list -->';
 const LIST_END = '<!-- /pseo:article-list -->';
@@ -377,13 +380,13 @@ function main() {
   const articles = loadArticles();
   const publishedSlugs = existingPseoSlugs();
   for (const { data: article } of articles) {
-    const outDir = path.join(ROOT, 'blog', article.url_slug);
-    fs.mkdirSync(outDir, { recursive: true });
     const matrixRow = matrixRowBySlug(article.url_slug);
     const related = resolveRelatedLink(matrixRow, publishedSlugs);
     const html = renderArticlePage(article, related);
+    const outDir = path.join(BLOG_SOURCE, article.url_slug);
+    fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, 'index.html'), html);
-    console.log(`wrote blog/${article.url_slug}/index.html`);
+    console.log(`wrote content/blog-source/${article.url_slug}/index.html`);
   }
   updateBlogIndex(articles);
   updateSitemap(articles);

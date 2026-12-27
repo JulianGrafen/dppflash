@@ -6,6 +6,7 @@
 // So bleiben URLs und Inhalte identisch; nur die Darstellung wird neu.
 import fs from 'node:fs';
 import path from 'node:path';
+import { marked } from 'marked';
 import { cache } from 'react';
 
 const ROOT = process.cwd();
@@ -140,13 +141,23 @@ interface PseoJson {
   reading_time_minutes: number;
   category: string;
   date_published: string;
+  content_markdown: string;
   faq_schema: FaqItem[];
+}
+
+function pseoMarkdownToHtml(markdown: string): string {
+  marked.setOptions({ gfm: true, headerIds: false, mangle: false });
+  const html = marked.parse(markdown) as string;
+  return html.replace(/<table>/g, '<table class="compliance-table">');
 }
 
 function loadPseo(file: string): Post {
   const data = JSON.parse(fs.readFileSync(file, 'utf8')) as PseoJson;
   const html = read(path.join(BLOG_DIR, data.url_slug, 'index.html'));
-  const body = innerOf(html, /<div class="article-body[^"]*">/, 'div');
+  let body = innerOf(html, /<div class="article-body[^"]*">/, 'div');
+  if (!stripTags(body).length && data.content_markdown?.trim()) {
+    body = pseoMarkdownToHtml(data.content_markdown);
+  }
   return {
     kind: 'pseo',
     slug: data.url_slug,
