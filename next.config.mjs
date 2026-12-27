@@ -10,7 +10,9 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
-      { source: '/experience', destination: '/experience.html', permanent: false },
+      // Legacy-URL der alten statischen Demo → Enterprise-Demo (nur `next dev`; im Static Export ersetzt
+      // experience.html selbst die alte Seite, siehe src/app/experience/page.tsx).
+      { source: '/experience.html', destination: '/experience/', permanent: false },
     ];
   },
   // Nur `next dev`: statische Marketing-Unterseiten (Ordner mit index.html aus public/) erreichbar machen.
